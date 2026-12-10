@@ -1,0 +1,2694 @@
+[
+  {
+    "id": "q1",
+    "num": 1,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Sur le schéma introductif « Comprendre les agents IA », quels sont les quatre composants représentés autour du cerveau central ?",
+    "options": [
+      "Modèle de langage, mémoire à long terme, outils externes, accès aux connaissances",
+      "Capteurs physiques, base vectorielle, pare-feu, interface vocale",
+      "Algorithme génétique, mémoire cache, compilateur, moteur de règles",
+      "Système expert, base SQL, réseau de neurones, superviseur humain"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 1 : Mémoire à long terme, Modèle de langage, Outils externes, Accès aux connaissances.",
+    "slideRef": "1",
+    "isExtra": false,
+    "takeaway": "Les 4 composants du sch?ma : LLM, m?moire long terme, outils externes, acc?s aux connaissances.",
+    "pitfall": "Ne pas remplacer ces composants par des briques purement infra (pare-feu/SQL/cache)."
+  },
+  {
+    "id": "q2",
+    "num": 2,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Dans la pyramide « 7 Layers of AI », quelle affirmation distingue correctement la couche 5 (Generative AI), la couche 6 (Agentic AI) et la couche 7 (AGI) ?",
+    "options": [
+      "La couche 5 agit et planifie ; la couche 6 crée uniquement du contenu ; la couche 7 est déjà déployée en entreprise ? cette proposition m?lange des ?l?ments du cours",
+      "La couche 5 crée sans analyser (creates, not analyzes) ; la couche 6 agit, planifie et exécute (acts, plans, executes) ; la couche 7 n'est pas encore atteinte (not here yet)",
+      "La couche 5 correspond aux règles des années 1950 ; la couche 6 au Deep Learning ; la couche 7 aux agents conversationnels",
+      "La couche 6 regroupe uniquement les robots physiques, tandis que ChatGPT, Claude et Gemini appartiennent à la couche 4 ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 3 : Layer 5 Generative AI (creates, not analyzes), Layer 6 Agentic AI (acts, plans, executes), Layer 7 AGI (not here yet).",
+    "slideRef": "3",
+    "isExtra": false,
+    "takeaway": "L5 cr?e, L6 agit/planifie/ex?cute, L7 (AGI) pas encore atteinte.",
+    "pitfall": "Confondre Generative AI (contenu) avec Agentic AI (action orient?e objectif)."
+  },
+  {
+    "id": "q3",
+    "num": 3,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "D'après le cabinet de conseil français Wavestone (2025), quelle succession historique d'ères technologiques aboutit à l'IA agentique, et quels cadres réglementaires sont cités dès la conception ?",
+    "options": [
+      "IA symbolique -> IA quantique -> IA agentique ; cadres : ISO 27001, PCI-DSS, HIPAA",
+      "IA prédictive -> IA générative -> IA agentique ; cadres : CNIL, ANSSI, AI Act",
+      "IA réactive -> IA cognitive -> IA générale ; cadres : RGPD, DMA, DSA",
+      "Machine Learning -> Big Data -> IA agentique ; cadres : IEEE, W3C, NIST"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 6 : Succession IA prédictive -> IA générative -> IA agentique (Wavestone, 2025) ; conformité dès la conception : CNIL, ANSSI, AI Act.",
+    "slideRef": "6",
+    "isExtra": false
+  },
+  {
+    "id": "q4",
+    "num": 4,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Comment le cabinet Wavestone définit-il la notion d'« agentivité » ?",
+    "options": [
+      "La capacité d'un modèle à générer du texte sans hallucination à partir d'une base statique ? formulation qui ne correspond pas au cadre vu en cours",
+      "La capacité d'initiative permettant à des systèmes intégrés d'interagir de manière autonome au sein d'environnements complexes jusqu'à l'atteinte d'un objectif global",
+      "L'obligation légale d'associer un délégué à la protection des données (DPO) à chaque requête utilisateur",
+      "La vitesse d'inférence d'un grand modèle de langage mesurée en tokens par seconde ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 7 : Wavestone définit l'agentivité comme la capacité d'initiative pour interagir de manière autonome dans des environnements complexes jusqu'à l'atteinte du résultat.",
+    "slideRef": "7",
+    "isExtra": false
+  },
+  {
+    "id": "q5",
+    "num": 5,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Quelle différence fondamentale oppose un Assistant IA à un Agent IA selon le cours ?",
+    "options": [
+      "L'assistant IA agit directement dans le CRM sans validation, tandis que l'agent IA se contente de répondre à des FAQ",
+      "L'assistant IA se limite à des suggestions et nécessite l'utilisateur pour le guider, tandis que l'agent IA exécute directement les tâches et orchestre les processus métiers",
+      "L'assistant IA utilise un LLM, alors que l'agent IA repose exclusivement sur des arbres de décision des années 1950 ? formulation qui ne correspond pas au cadre vu en cours",
+      "L'assistant IA est toujours multi-agents, alors que l'agent IA est toujours mono-agent ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slides 8 & 14 : L'assistant se limite à des suggestions et nécessite le guidage humain, tandis que l'agent exécute directement les tâches et orchestre les processus.",
+    "slideRef": "8 & 14",
+    "isExtra": false
+  },
+  {
+    "id": "q6",
+    "num": 6,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Quels sont les trois attributs fondamentaux qui caractérisent un agent IA en entreprise ?",
+    "options": [
+      "Une liberté totale, une absence de logs et un apprentissage non supervisé continu ? formulation qui ne correspond pas au cadre vu en cours",
+      "Une autonomie encadrée, un objectif explicite (formalisé via SLA ou règles de décision) et la traçabilité des actions (journalisées et auditables)",
+      "Un hébergement sur cloud public, une interface vocale et une architecture fermée ? cette proposition m?lange des ?l?ments du cours",
+      "Une exécution synchrone, une mémoire exclusivement à court terme et une absence de règles de sortie"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 9 : 3 attributs fondamentaux : autonomie encadrée, objectif explicite (SLA), traçabilité des actions.",
+    "slideRef": "9",
+    "isExtra": false,
+    "takeaway": "Un agent utile en entreprise = autonome mais encadr?, pilot? par objectif, et tra?able.",
+    "pitfall": "Autonomie ne veut pas dire libert? totale."
+  },
+  {
+    "id": "q7",
+    "num": 7,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "En entreprise, comment la fiabilité et la gestion des erreurs d'un agent IA sont-elles assurées au quotidien ?",
+    "options": [
+      "En supprimant toute intervention humaine afin d'éviter de ralentir les flux ? formulation qui ne correspond pas au cadre vu en cours",
+      "Par des tests unitaires, des règles de sortie définies et des dispositifs de reprise avec intervention humaine (handover) lorsqu'une défaillance survient",
+      "En autorisant l'agent à modifier lui-même ses propres habilitations et seuils de décision",
+      "En redémarrant automatiquement le serveur ERP à chaque erreur détectée ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 10 : La fiabilité repose sur des tests unitaires, des règles de sortie et la reprise avec intervention humaine (handover).",
+    "slideRef": "10",
+    "isExtra": false
+  },
+  {
+    "id": "q8",
+    "num": 8,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Quelle affirmation décrit le mieux un « Chatbot scripté » par opposition à un « Chatbot IA » et un « Agent IA » ?",
+    "options": [
+      "Il comprend le langage naturel mais reste passif ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "Il prend des initiatives et met à jour le CRM en temps réel ? formulation qui ne correspond pas au cadre vu en cours",
+      "Il suit un script et une base de connaissances structurée (FAQ), a des réponses limitées, dépend de la modélisation des intentions (intents) et n'interagit pas avec les outils métiers",
+      "Il orchestre plusieurs agents spécialisés pour la vérification réglementaire (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Slides 12–13 : Le chatbot scripté repose sur des scripts/FAQ, dépend de la modélisation des intents et n'interagit pas avec les outils métiers.",
+    "slideRef": "12–13",
+    "isExtra": false
+  },
+  {
+    "id": "q9",
+    "num": 9,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Dans la « Pyramide de l'agent IA » (slide Résumé), quel est l'ordre exact des quatre strates, de la base vers le sommet ?",
+    "options": [
+      "Interface intuitive -> Accès aux données -> Automatisation des flux de travail -> Modèle de langage",
+      "Modèle de langage -> Automatisation des flux de travail -> Accès aux données -> Interface intuitive",
+      "Accès aux données -> Modèle de langage -> Interface intuitive -> Automatisation des flux de travail",
+      "Automatisation des flux de travail -> Interface intuitive -> Modèle de langage -> Accès aux données"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 16 : Pyramide de bas en haut : Modèle de langage -> Automatisation des flux de travail -> Accès aux données -> Interface intuitive.",
+    "slideRef": "16",
+    "isExtra": false
+  },
+  {
+    "id": "q10",
+    "num": 10,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Concernant le 1er garde-fou (« Périmètre étroit »), quelle est « la règle qui sauve » énoncée dans le cours ?",
+    "options": [
+      "Si le périmètre ne tient pas sur une présentation de 20 diapositives, le projet est sous-dimensionné ? cette proposition m?lange des ?l?ments du cours",
+      "Si on ne peut pas écrire le périmètre en cinq lignes, c'est qu'on ne sait pas encore ce qu'on veut : on ne lance pas (la frontière doit tenir sur une page)",
+      "Un agent doit toujours être autorisé à envoyer des emails au nom de l'entreprise sans relecture pour prouver son autonomie",
+      "Il faut d'abord déployer un agent généraliste qui « fait tout », puis restreindre son périmètre en production ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 23 : « Si on ne peut pas écrire le périmètre en cinq lignes, c'est qu'on ne sait pas encore ce qu'on veut. On ne lance pas. »",
+    "slideRef": "23",
+    "isExtra": false,
+    "takeaway": "Le p?rim?tre doit tenir en 5 lignes / 1 page.",
+    "pitfall": "Un p?rim?tre flou rend les tests et la responsabilit? impossibles."
+  },
+  {
+    "id": "q11",
+    "num": 11,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Concernant le 2e garde-fou (« Sources traçables »), que se passe-t-il en l'absence d'un RAG (Retrieval-Augmented Generation) propre ou d'une base interne tenue à jour ?",
+    "options": [
+      "L'agent refuse systématiquement de répondre et déclenche un handover ? cette proposition m?lange des ?l?ments du cours",
+      "L'agent bascule automatiquement en mode déterministe sans utiliser le LLM ? formulation qui ne correspond pas au cadre vu en cours",
+      "On hérite de toutes les hallucinations du modèle et on n'a aucun moyen de prouver l'origine d'une réponse (rédhibitoire en juridique, RH, santé)",
+      "Les données sensibles sont automatiquement chiffrées avant d'être envoyées sur le cloud public"
+    ],
+    "correctIndex": 2,
+    "explanation": "Slide 24 : Sans RAG propre ou base interne à jour, on hérite des hallucinations du modèle sans pouvoir prouver l'origine d'une réponse.",
+    "slideRef": "24",
+    "isExtra": false,
+    "takeaway": "RAG = r?ponses ancr?es dans des sources identifiables et ? jour.",
+    "pitfall": "Sans sources tra?ables, impossible de prouver l'origine d'une r?ponse."
+  },
+  {
+    "id": "q12",
+    "num": 12,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Concernant le 3e garde-fou (« Évaluation avant production »), quelle règle s'applique au taux d'échec accepté ?",
+    "options": [
+      "Il doit impérativement être fixé à 0 % avant toute mise en production ? cette proposition m?lange des ?l?ments du cours",
+      "Il faut définir un taux d'échec accepté (par exemple 5 % ou 10 %, jamais zéro) associé à une procédure de repli (escalade humaine, message d'attente, refus poli)",
+      "Il suffit de réussir un POC sur trois exemples soignés devant la direction ? formulation qui ne correspond pas au cadre vu en cours",
+      "Le taux d'échec n'est mesuré qu'après six mois d'utilisation en production"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 25 : Définir un taux d'échec accepté (5 %, 10 %, jamais zéro) et une procédure de repli (escalade humaine, attente, refus poli).",
+    "slideRef": "25",
+    "isExtra": false,
+    "takeaway": "D?finir un taux d'?chec acceptable (jamais z?ro) + proc?dure de repli.",
+    "pitfall": "Un POC de d?mo n'est pas une ?valuation de production."
+  },
+  {
+    "id": "q13",
+    "num": 13,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Quelle question test doit être posée en réunion pour valider le 4e garde-fou (« Humain dans la boucle ») ?",
+    "options": [
+      "« Quel fournisseur cloud offre le coût par million de tokens le plus bas ? »",
+      "« Si l'agent se trompe demain matin sur un client stratégique, qui est réveillé ou alerté, et que fait-on en moins de deux heures ? »",
+      "« Combien de développeurs faut-il pour réécrire le code COBOL en Python ? » ? formulation qui ne correspond pas au cadre vu en cours",
+      "« Le modèle utilisé est-il open source sous licence MIT ? » ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 26 : « Si l'agent se trompe demain matin sur un client stratégique, qui est réveillé ou alerté, et que fait-on en moins de deux heures ? »",
+    "slideRef": "26",
+    "isExtra": false
+  },
+  {
+    "id": "q14",
+    "num": 14,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Concernant le 5e garde-fou (« Journalisation »), quelle affirmation est FAUSSE ?",
+    "options": [
+      "Il faut enregistrer qui a demandé quoi, quand, avec quelle version du prompt et du modèle",
+      "Un bon log d'agent IA ressemble à un journal de bord : daté, signé, archivé",
+      "La journalisation est indispensable côté RH, juridique et conformité pour démontrer le comportement de l'agent en cas d'audit",
+      "Ces cinq garde-fous suffisent à remplacer le DPO (délégué à la protection des données) et la direction juridique"
+    ],
+    "correctIndex": 3,
+    "explanation": "Slide 28 : « Ces cinq garde-fous ne remplacent pas votre DPO ou votre direction juridique. »",
+    "slideRef": "28",
+    "isExtra": false,
+    "takeaway": "La journalisation prouve le comportement de l'agent en audit/incident.",
+    "pitfall": "Les garde-fous ne remplacent pas DPO/juridique."
+  },
+  {
+    "id": "q15",
+    "num": 15,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Quelles contraintes techniques et réglementaires s'appliquent aux agents conversationnels outillés et aux SMA selon les slides 19 à 22 ?",
+    "options": [
+      "Les agents conversationnels outillés s'intègrent via VoIP et ITSM, doivent respecter le principe « Chaque agent sa clé » (accès limité, pas de données sensibles sur cloud public), et les SMA doivent respecter l'AI Act (144 pages, 112 articles, 13 annexes)",
+      "Les agents conversationnels outillés ont tous un accès administrateur global aux bases Paie, Crédit et Clients (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "L'AI Act est une recommandation facultative de 12 pages qui ne s'applique pas aux systèmes multi-agents ? formulation qui ne correspond pas au cadre vu en cours",
+      "Les SMA interdisent l'usage d'un « Agent de contrôle » dédié à la réglementation ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slides 19–22 : Intégration VoIP/ITSM, principe « Chaque agent sa clé », et mention explicite de l'AI Act (144 pages, 112 articles, 13 annexes).",
+    "slideRef": "19–22",
+    "isExtra": false
+  },
+  {
+    "id": "q16",
+    "num": 16,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Quelles sont les quatre fonctions remplies en permanence par les agents intelligents dans le cycle de l'IA agentique ?",
+    "options": [
+      "Compiler, Exécuter, Déboguer, Archiver (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Percevoir (collecte de données), Raisonner (analyse et stratégie), Agir (exécution des décisions), Apprendre (optimisation continue)",
+      "Indexer, Vectoriser, Générer, Valider ? formulation qui ne correspond pas au cadre vu en cours",
+      "Écouter, Traduire, Résumer, Répondre ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 29 : Cycle de l'IA agentique en 4 fonctions : Percevoir, Raisonner, Agir, Apprendre.",
+    "slideRef": "29",
+    "isExtra": false
+  },
+  {
+    "id": "q17",
+    "num": 17,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Dans la définition formelle d'un système multi-agents <E, O, A, R, Op> + Lois de l'univers, quelle est la distinction exacte entre les objets O et les agents A ?",
+    "options": [
+      "Les objets O sont les entités actives qui prennent des décisions ; les agents A sont passifs ? formulation qui ne correspond pas au cadre vu en cours",
+      "Les objets O sont situés et passifs (ils peuvent être perçus, créés, détruits et modifiés par les agents), tandis que les agents A représentent les entités actives du système",
+      "Les objets O et les agents A sont tous deux passifs et uniquement modifiés par l'environnement E",
+      "L'ensemble R désigne les règles d'inhibition et Op les objectifs globaux de l'entreprise ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 30 : Objets O situés et passifs (perçus, créés, détruits, modifiés) ; Agents A = entités actives.",
+    "slideRef": "30",
+    "isExtra": false,
+    "takeaway": "Dans le formalisme SMA, O est passif et A est actif.",
+    "pitfall": "Inverser O/A est une erreur classique."
+  },
+  {
+    "id": "q18",
+    "num": 18,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Quelles sont les quatre caractéristiques fondamentales des Systèmes Multi-Agents (SMA) présentées sur le schéma « Caractéristiques des SMA » ?",
+    "options": [
+      "Contrôle centralisé unique, données centralisées, calculs synchrones, vision omnisciente",
+      "Informations et résolutions de problèmes limitées, pas de contrôle global, données décentralisées, calculs asynchrones",
+      "Mémoire infinie, exécution séquentielle stricte, absence de communication, homogénéité obligatoire",
+      "Déterminisme absolu, base de règles unique, latence nulle, supervision humaine permanente"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 31 : Informations et résolutions de problèmes limitées, Pas de contrôle global, Données décentralisées, Calculs asynchrones.",
+    "slideRef": "31",
+    "isExtra": false
+  },
+  {
+    "id": "q19",
+    "num": 19,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Dans la grille d'analyse d'un SMA (« Caractéristiques de différenciation des SMA »), quels sont les trois grands axes dont l'interaction produit des comportements émergents ?",
+    "options": [
+      "Modèle, Prompt, Température",
+      "Agents, Interactions, Environnement",
+      "Capteurs, Actionneurs, Base de données",
+      "Perception, Raisonnement, Journalisation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 32 : Agents + Interactions + Environnement -> Comportements émergents.",
+    "slideRef": "32",
+    "isExtra": false
+  },
+  {
+    "id": "q20",
+    "num": 20,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Quelles sont les cinq propriétés clés d'un agent intelligent présentées dans le cours ?",
+    "options": [
+      "Autonomie, Réactivité, Communication, Aptitude sociale, Pro-activité",
+      "Déterminisme, Rapidité, Centralisation, Passivité, Rigidité",
+      "Quantification, Vectorisation, Fine-tuning, Routage, Journalisation",
+      "Sérialisation, Compilation, Virtualisation, Chiffrement, Indexation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 39 : Autonomie, Réactivité, Communication, Aptitude sociale, Pro-activité.",
+    "slideRef": "39",
+    "isExtra": false,
+    "takeaway": "SMA = pas de contr?le global, donn?es d?centralis?es, calculs asynchrones.",
+    "pitfall": "Un orchestrateur central unique n'est pas la propri?t? d'un SMA pur."
+  },
+  {
+    "id": "q21",
+    "num": 21,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Au sein de la propriété « Aptitude sociale », comment le cours distingue-t-il la coopération de la compétition ?",
+    "options": [
+      "La coopération repose sur un objectif commun ; la compétition repose sur des objectifs opposés ou des ressources limitées",
+      "La coopération n'existe qu'entre humains ; la compétition n'existe qu'entre agents réactifs",
+      "La coopération implique un contrôle centralisé ; la compétition interdit toute communication",
+      "Les deux notions sont strictement synonymes dans les systèmes multi-agents ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 39 : Coopération = objectif commun ; Compétition = objectifs opposés / ressources limitées.",
+    "slideRef": "39",
+    "isExtra": false
+  },
+  {
+    "id": "q22",
+    "num": 22,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Dans l'étude de cas « Un agenda électronique est-il un agent intelligent ? », quel diagnostic exact est posé ?",
+    "options": [
+      "Il est réactif (oui), pro-actif (oui) et autonome (oui) ? formulation qui ne correspond pas au cadre vu en cours",
+      "Il est réactif (oui, il informe le manager lors d'une modification), mais il n'est ni pro-actif (non, pas d'alerte sans rappel explicite) ni autonome (non, décisions programmées sans raisonnement ni planification)",
+      "Il n'est ni réactif, ni pro-actif, ni autonome ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "Il est autonome et pro-actif, mais totalement dépourvu de réactivité (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 41 : L'agenda est réactif (oui), mais ni pro-actif (non) ni autonome (non).",
+    "slideRef": "41",
+    "isExtra": false
+  },
+  {
+    "id": "q23",
+    "num": 23,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Dans un système ouvert (exemple d'eBay ou Amazon Marketplace), quel rôle jouent l'« Entremetteur » (Broker) et l'« Annuaire » (Pages Jaunes) ?",
+    "options": [
+      "Ils bloquent l'entrée de tout nouvel agent vendeur sans validation manuelle sous 48h",
+      "Les nouveaux agents s'inscrivent dans l'annuaire pour déclarer leurs services, et l'entremetteur les associe dynamiquement aux acheteurs avant négociation/appels d'offres",
+      "Ils centralisent toutes les transactions financières sur un serveur COBOL unique ? formulation qui ne correspond pas au cadre vu en cours",
+      "Ils imposent un prix fixe unique afin d'empêcher toute négociation automatisée ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 42 : Dans un système ouvert (eBay/Amazon), l'agent s'inscrit dans l'annuaire (Pages Jaunes) et l'entremetteur (Broker) l'associe aux acheteurs.",
+    "slideRef": "42",
+    "isExtra": false
+  },
+  {
+    "id": "q24",
+    "num": 24,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Quelle association entre type de système distribué et exemple concret du cours est exacte ?",
+    "options": [
+      "Distribution géographique -> chaîne d'assemblage Usine 4.0 ; Distribution fonctionnelle -> gestion d'une flotte de VTC (Uber/Bolt)",
+      "Distribution géographique -> flotte de VTC (Uber/Bolt) ; Distribution fonctionnelle -> chaîne d'assemblage Usine 4.0 ; Distribution humaine -> gestion de crise (secours lors d'une inondation)",
+      "Distribution humaine -> robot aspirateur ; Distribution géographique -> système bancaire COBOL ? formulation qui ne correspond pas au cadre vu en cours",
+      "Distribution fonctionnelle -> simulation de 10 000 habitants d'un quartier ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 43 : Géographique (flotte VTC Uber/Bolt), fonctionnelle (chaîne d'assemblage Usine 4.0), humaine (secours lors d'une inondation).",
+    "slideRef": "43",
+    "isExtra": false
+  },
+  {
+    "id": "q25",
+    "num": 25,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Quel phénomène caractérise les « Systèmes complexes » (feux tricolores intelligents comme le Metis à Metz, essaims de 50 drones, simulation de quartier) ?",
+    "options": [
+      "Un super-ordinateur central pilote chaque micro-mouvement de chaque entité",
+      "Une multitude d'entités simples dont les interactions locales font émerger un comportement global intelligent sans contrôleur central",
+      "Chaque entité exécute un million de règles inférentielles rigides ? cette proposition m?lange des ?l?ments du cours",
+      "Les entités ne peuvent jamais communiquer ni coopérer entre elles ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 44 : Une multitude d'entités simples font émerger un comportement global intelligent sans super-ordinateur central.",
+    "slideRef": "44",
+    "isExtra": false
+  },
+  {
+    "id": "q26",
+    "num": 26,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "En quoi consiste l'« agentification » d'un système légataire (Legacy, par exemple un cœur bancaire en COBOL des années 1980) ?",
+    "options": [
+      "À réécrire intégralement le code COBOL en JavaScript moderne ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "À supprimer l'ancienne base de données et migrer l'historique vers un LLM (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "À greffer une capsule moderne (Wrapper) autour du vieux système pour traduire les requêtes modernes (API, JSON, Web) vers l'ancien langage sans modifier une seule ligne du vieux code",
+      "À remplacer les serveurs centraux par un essaim de drones physiques ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 2,
+    "explanation": "Slide 45 : L'agentification greffe une capsule moderne (Wrapper) traduisant API/JSON/Web vers le système COBOL sans réécrire le vieux code.",
+    "slideRef": "45",
+    "isExtra": false
+  },
+  {
+    "id": "q27",
+    "num": 27,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Quelle affirmation compare correctement les Systèmes Multi-Agents (SMA) aux Systèmes Experts (SE) ?",
+    "options": [
+      "Les systèmes experts sont pro-actifs, autonomes, adaptatifs et distribués, contrairement aux SMA ? formulation qui ne correspond pas au cadre vu en cours",
+      "Les systèmes experts fournissent des conseils et raisonnent mais n'agissent pas en perception/action, ne sont ni autonomes ni adaptatifs ni distribués ; l'évolution des SE vers les systèmes multi-experts fut à l'origine des SMA",
+      "Les agents d'un SMA ne peuvent jamais utiliser de règles inférentielles issues des systèmes experts (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Un système expert s'adapte en temps réel même lorsqu'une règle manque dans sa base ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 46 : Les SE conseillent et raisonnent sans percevoir ni agir, ne sont ni autonomes ni adaptatifs ni distribués ; ils sont à l'origine des SMA.",
+    "slideRef": "46",
+    "isExtra": false
+  },
+  {
+    "id": "q28",
+    "num": 28,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Quelle est la différence fondamentale entre un Objet (programmation orientée objet) et un Agent ?",
+    "options": [
+      "L'objet contrôle son comportement mais pas son état ; l'agent contrôle son état mais pas son comportement (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "L'objet contrôle son état mais pas son comportement (il répond directement à ses méthodes, refus impossible), alors que l'agent contrôle son comportement et a le pouvoir de négocier ou refuser les demandes",
+      "L'objet possède toujours son propre thread d'exécution, contrairement à l'agent ? formulation qui ne correspond pas au cadre vu en cours",
+      "Les langages à objets ne peuvent jamais servir à construire des agents ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slides 47–48 : L'objet contrôle son état mais pas son comportement (refus impossible), contrairement à l'agent qui peut négocier ou refuser.",
+    "slideRef": "47–48",
+    "isExtra": false
+  },
+  {
+    "id": "q29",
+    "num": 29,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Qu'apporte la notion d'« action persistante » chez un agent par rapport à un objet classique ?",
+    "options": [
+      "L'agent tente de manière répétée d'accomplir un objectif sans qu'il soit nécessaire de contrôler explicitement de l'extérieur le succès, l'échec ou les alternatives",
+      "L'agent sauvegarde automatiquement toutes ses variables dans un fichier texte après chaque méthode",
+      "L'agent refuse toute concurrence et bloque tous les autres threads du système ? formulation qui ne correspond pas au cadre vu en cours",
+      "L'agent exécute chaque méthode une seule fois puis se détruit ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 48 : L'action persistante tente de manière répétée d'accomplir un objectif sans contrôle externe explicite du succès/échec.",
+    "slideRef": "48",
+    "isExtra": false
+  },
+  {
+    "id": "q30",
+    "num": 30,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Comment se distinguent l'organisation et la communication entre agents cognitifs et agents réactifs ?",
+    "options": [
+      "Agents cognitifs : organisation implicite et communication via l'environnement ; Agents réactifs : organisation explicite et communication élaborée (formulation proche mais incorrecte selon le support)",
+      "Agents cognitifs : organisation explicite, buts/plans explicites (analogie avec les groupes en sociologie) et interaction explicite élaborée ; Agents réactifs : pas de représentation explicite, organisation implicite/induite et communication via l'environnement",
+      "Les deux types d'agents possèdent une représentation explicite détaillée d'eux-mêmes et des autres agents ? formulation qui ne correspond pas au cadre vu en cours",
+      "Aucun des deux types ne peut interagir avec son environnement ? cette proposition m?lange des ?l?ments du cours (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slides 37–38 : Cognitifs = organisation/plans explicites (sociologie) et interaction élaborée ; Réactifs = organisation implicite et communication via l'environnement.",
+    "slideRef": "37–38",
+    "isExtra": false
+  },
+  {
+    "id": "q31",
+    "num": 31,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Quels sont les modules de base d'un agent conversationnel représentés sur le schéma « Principe de base de l'agent conversationnel » ?",
+    "options": [
+      "Natural Language Understanding (NLU), Dialogue Manager (composé de State Tracking et Dialogue Policy), et Natural Language Generation (NLG)",
+      "Tokenization, Backpropagation, Quantization et Rendering ? formulation qui ne correspond pas au cadre vu en cours",
+      "Mailbox, Event Loop, Directory Facilitator et Kill Switch",
+      "Web Scraper, Vector Store, Fine-Tuner et Dashboard ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 18 : Natural Language Understanding, Dialogue Manager (State Tracking + Dialogue Policy), Natural Language Generation.",
+    "slideRef": "18",
+    "isExtra": false
+  },
+  {
+    "id": "q32",
+    "num": 32,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Dans la formalisation abstraite des architectures d'IA, quelle est la signature de la fonction Realiser pour un agent purement réactif par rapport à un agent général ?",
+    "options": [
+      "Agent purement réactif : Realiser : E* -> A ; Agent général : Realiser : E -> A",
+      "Agent purement réactif : Realiser : E -> A (réagit à l'état courant uniquement) ; Agent général : Realiser : E* -> A (prend en compte une séquence d'états)",
+      "Agent purement réactif : Realiser : A -> E ; Agent général : Realiser : P -> W ? formulation qui ne correspond pas au cadre vu en cours",
+      "Les deux ont exactement la même signature Realiser : W x P -> W ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 50 : Agent purement réactif : Realiser : E -> A ; Agent général : Realiser : E* -> A.",
+    "slideRef": "50",
+    "isExtra": false
+  },
+  {
+    "id": "q33",
+    "num": 33,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Avec l'ensemble des perceptions P et la fonction Capter : E -> P, quand dit-on que deux états e1 ∈ E et e2 ∈ E sont équivalents pour l'agent ?",
+    "options": [
+      "Lorsque e1 = e2 physiquement dans l'environnement",
+      "Lorsque l'agent les perçoit de façon unique, c'est-à-dire capter(e1) = capter(e2)",
+      "Lorsque Agir(e1) != Agir(e2) ? cette proposition m?lange des ?l?ments du cours",
+      "Lorsque l'agent ne dispose d'aucun capteur ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 51 : e1 ∈ E et e2 ∈ E sont équivalents pour l'agent ssi capter(e1) = capter(e2).",
+    "slideRef": "51",
+    "isExtra": false
+  },
+  {
+    "id": "q34",
+    "num": 34,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Pour un agent avec état interne W, quelles sont les signatures des fonctions Compiler (délibérer) et Agir, et quel est son cycle de fonctionnement ?",
+    "options": [
+      "Compiler : E -> P, Agir : P -> A ; cycle : agir – capter – compiler",
+      "Compiler : W x P -> W, Agir : W -> A ; cycle : capter – compiler – agir",
+      "Compiler : A x W -> P, Agir : E* -> W ; cycle : compiler – agir – capter",
+      "Compiler : P* -> A, Agir : W -> E ; cycle : percevoir – oublier – réagir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 51 : Compiler : W x P -> W, Agir : W -> A, nouveau cycle : capter – compiler – agir.",
+    "slideRef": "51",
+    "isExtra": false
+  },
+  {
+    "id": "q35",
+    "num": 35,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Quelle affirmation compare exactement l'Architecture Réactive et l'Architecture Délibérative ?",
+    "options": [
+      "L'architecture réactive maintient un modèle interne du monde et un historique complet ; l'architecture délibérative n'a aucune mémoire (formulation proche mais incorrecte selon le support)",
+      "L'architecture réactive fonctionne par stimulus-réponse direct, sans mémoire (ou très limitée), sans modèle du monde et de façon ultra-rapide ; l'architecture délibérative construit une représentation interne du monde, maintient un état/historique, planifie mais est plus lente",
+      "L'architecture délibérative est idéale pour le freinage d'urgence à 2 mètres d'un piéton grâce à son temps de calcul nul ? formulation qui ne correspond pas au cadre vu en cours",
+      "L'architecture réactive décompose les objectifs complexes via Plan-and-Execute ? cette proposition m?lange des ?l?ments du cours (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 34 : Tableau comparatif (réactif = stimulus-réponse, sans mémoire ni modèle, ultra-rapide ; délibératif = modèle interne, historique, planification, plus lent).",
+    "slideRef": "34",
+    "isExtra": false,
+    "takeaway": "BDI structure la d?cision autour de croyances, d?sirs et intentions.",
+    "pitfall": "Intention = d?sir s?lectionn? auquel l'agent s'engage."
+  },
+  {
+    "id": "q36",
+    "num": 36,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "En pratique, comment de nombreux Systèmes Multi-Agents combinent-ils les approches réactive et cognitive ?",
+    "options": [
+      "En utilisant une architecture hybride qui associe une couche réactive (pour la réponse rapide aux stimuli urgents) et une couche cognitive (pour la planification)",
+      "En supprimant la perception au profit de la seule planification à long terme ? cette proposition m?lange des ?l?ments du cours",
+      "En exécutant uniquement des règles aléatoires sans jamais évaluer les objectifs ? formulation qui ne correspond pas au cadre vu en cours",
+      "En réservant la couche cognitive aux thermostats et la couche réactive aux joueurs d'échecs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 33 : « Beaucoup de SMA combinent une couche réactive (réponse rapide) et une couche cognitive (planification). »",
+    "slideRef": "33",
+    "isExtra": false
+  },
+  {
+    "id": "q37",
+    "num": 37,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Dans l'algorithme agir(UnEtat) d'un agent logique (résolveur de théorèmes), que se passe-t-il si aucune action obligatoire ne peut être déduite à l'étape 1 (UnEtat |- Faire(a)) ?",
+    "options": [
+      "L'algorithme renvoie immédiatement null sans autre vérification ? formulation qui ne correspond pas au cadre vu en cours",
+      "Il passe à l'étape 2 (consistance logique) : il recherche une action autorisée qui ne contredit pas l'état courant (non UnEtat |- non Faire(a)), et ne renvoie null qu'à l'étape 3 si aucune action n'est valide",
+      "Il choisit une action au hasard parmi toutes les actions interdites (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Il redémarre le système d'exploitation de l'agent ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 53 : Étape 1 déduction (UnEtat |- Faire(a)) -> Étape 2 consistance (non UnEtat |- non Faire(a)) -> Étape 3 renvoyer null.",
+    "slideRef": "53",
+    "isExtra": false
+  },
+  {
+    "id": "q38",
+    "num": 38,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Dans la modélisation logique du « robot nettoyeur », quelle règle a la priorité la plus élevée ?",
+    "options": [
+      "R2 : si position(0,0) et orientation(nord) et non poussière(0,0) alors faire(avancer)",
+      "R1 : si position(X,Y) et poussière(X,Y) alors faire(aspirer)",
+      "Se déplacer aléatoirement quelle que soit la perception",
+      "Tourner sur place tant que la batterie est pleine"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 52 : R1 (si position(X,Y) et poussière(X,Y) alors faire(aspirer)) prime sur R2 (avancer).",
+    "slideRef": "52",
+    "isExtra": false
+  },
+  {
+    "id": "q39",
+    "num": 39,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Dans la formalisation d'un agent réactif à règles, que signifie l'écriture b1 I b2 (où I ⊆ R x R est une relation binaire d'ordre total) ?",
+    "options": [
+      "b1 et b2 s'exécutent toujours simultanément en parallèle",
+      "b1 inhibe b2, ce qui signifie que b1 est prioritaire sur b2",
+      "b2 supprime définitivement b1 de la base de règles",
+      "b1 et b2 sont des états équivalents de l'environnement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 55 : I ⊆ R x R est une relation d'ordre total ; b1 I b2 se lit « b1 inhibe b2 » (b1 prioritaire sur b2).",
+    "slideRef": "55",
+    "isExtra": false
+  },
+  {
+    "id": "q40",
+    "num": 40,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Dans l'algorithme agir(p: P) : A d'un agent réactif à règles, comment est défini l'ensemble activable à l'étape 1 ?",
+    "options": [
+      "activable := { (c,a) / (c,a) ∈ R et p ∈ c } (les règles dont l'ensemble de conditions c contient la perception courante p)",
+      "activable := { (c,a) / (c,a) ∈ R et p ∉ c } ? cette proposition m?lange des ?l?ments du cours",
+      "activable := R (toutes les règles de l'agent sans exception)",
+      "activable := ∅ dès qu'un obstacle est détecté ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 56 : activable := { (c,a) / (c,a) ∈ R et p ∈ c }.",
+    "slideRef": "56",
+    "isExtra": false
+  },
+  {
+    "id": "q41",
+    "num": 41,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Dans l'exemple de l'essaim de robots récoltant des pierres rares sur une planète distante (sans carte ni communication directe, guidés par le signal du vaisseau), quel est l'ordre décroissant exact des 5 règles de priorité ?",
+    "options": [
+      "R1 prendre pierres -> R2 déposer au vaisseau -> R3 obstacle -> R4 suivre signal -> R5 déplacement aléatoire (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "R1 obstacle détecté (changer direction) -> R2 pierres transportées et au vaisseau (déposer) -> R3 pierres transportées et pas au vaisseau (suivre signal) -> R4 tas de pierres détecté (prendre) -> R5 si vrai (se déplacer aléatoirement)",
+      "R1 déplacement aléatoire -> R2 suivre signal -> R3 obstacle -> R4 prendre pierres -> R5 déposer ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "R1 suivre signal -> R2 obstacle -> R3 prendre pierres -> R4 déplacement aléatoire -> R5 déposer ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 58 : R1 obstacle -> R2 déposer au vaisseau -> R3 suivre signal -> R4 prendre pierres -> R5 déplacement aléatoire.",
+    "slideRef": "58",
+    "isExtra": false
+  },
+  {
+    "id": "q42",
+    "num": 42,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Dans l'architecture BDI, que représentent respectivement les acronymes Believes, Desires et Intentions ?",
+    "options": [
+      "Believes = buts finaux ; Desires = capteurs physiques ; Intentions = erreurs système ? cette proposition m?lange des ?l?ments du cours",
+      "Believes = informations (faits) courantes sur l'environnement ; Desires = buts à réaliser si possible ; Intentions = plans (et donc buts) instanciés choisis pour une exécution",
+      "Believes = poids du réseau de neurones ; Desires = hyperparamètres ; Intentions = logs d'audit ? formulation qui ne correspond pas au cadre vu en cours",
+      "Believes = règles d'inhibition ; Desires = lois de l'univers ; Intentions = boîte aux lettres FIFO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 59 : Believes = faits courants, Desires = buts souhaités, Intentions = plans/buts instanciés choisis pour exécution.",
+    "slideRef": "59",
+    "isExtra": false
+  },
+  {
+    "id": "q43",
+    "num": 43,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Dans la fonction AGIR(P:P) : A de l'architecture BDI (selon Kinny), quel est l'ordre exact des opérations exécutées à chaque cycle ?",
+    "options": [
+      "Sélectionner les buts (I) -> Déterminer nouveaux buts (D) -> Réviser les croyances (B) -> Renvoyer action",
+      "Réviser les croyances (B) -> Déterminer de nouveaux buts (D) -> Sélectionner les buts à tenter (I) -> Renvoyer ACTION(UNPLAN(I))",
+      "Renvoyer action -> Réviser les croyances (B) -> Supprimer les désirs (D) -> Réinitialiser I ? formulation qui ne correspond pas au cadre vu en cours",
+      "Déterminer de nouveaux buts (D) -> Renvoyer null -> Réviser les croyances (B) ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 60 : Réviser croyances (B) -> Déterminer nouveaux buts (D) -> Sélectionner buts à tenter (I) -> Renvoyer ACTION(UNPLAN(I)).",
+    "slideRef": "60",
+    "isExtra": false
+  },
+  {
+    "id": "q44",
+    "num": 44,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Parmi les 6 grands types d'agents IA présentés dans la typologie progressive (R1 à C6), quel type utilise une fonction U(s,a) pour quantifier le désir d'un état et arbitrer des compromis (trade-offs) entre plusieurs objectifs ?",
+    "options": [
+      "L'agent réactif (R1)",
+      "L'agent basé sur le modèle (M2)",
+      "L'agent basé sur les objectifs (G3)",
+      "L'agent basé sur l'utilité (U4)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Slides 74 & 78 : L'agent basé sur l'utilité (U4) utilise U(s,a) et gère les compromis (trade-offs) entre objectifs.",
+    "slideRef": "74 & 78",
+    "isExtra": false
+  },
+  {
+    "id": "q45",
+    "num": 45,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Quel composant spécifique permet à un « Agent d'apprentissage (L5) » (ex: Reinforcement Learning) d'améliorer continuellement ses performances par feedback ?",
+    "options": [
+      "Un Directory Facilitator (pages jaunes) (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Un Critique qui évalue l'écart de performance / la récompense par rapport à l'environnement pour mettre à jour les connaissances",
+      "Un serveur MCP idempotent ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "Un script de filtrage One-Shot ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 79 : Le Critique mesure l'écart de performance / récompense pour mettre à jour les connaissances de l'agent L5.",
+    "slideRef": "79",
+    "isExtra": false
+  },
+  {
+    "id": "q46",
+    "num": 46,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Dans le cas d'étude « Vos vacances à Bali », comment s'organise la résolution du problème ?",
+    "options": [
+      "Un modèle monolithe unique gère seul les trains, les vols, les hôtels, les visas et les paiements sans communiquer",
+      "Un agent central de planification et délais (Orchestrateur) coordonne des agents spécialisés (Logistique & Transport, Hébergement, Gestion administrative, Activités & Tourisme, Finances & Paiement)",
+      "L'utilisateur doit négocier manuellement avec chaque API bancaire et consulaire ? cette proposition m?lange des ?l?ments du cours",
+      "Les agents s'exécutent uniquement de manière séquentielle sur une seule machine locale hors ligne ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 61 : Un agent Orchestrateur (Planification & délais) coordonne les agents spécialisés (transport, hébergement, administratif, activités, finances).",
+    "slideRef": "61",
+    "isExtra": false
+  },
+  {
+    "id": "q47",
+    "num": 47,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Quelles sont les quatre limites majeures d'une architecture « tout centralisé » (modèle Master-Worker) illustrées dans le cours ?",
+    "options": [
+      "Coût nul, absence de latence, tolérance infinie aux pannes, expertise locale parfaite ? cette proposition m?lange des ?l?ments du cours",
+      "Saturation (goulot d'étranglement), fragilité (Single Point of Failure), latence (temps de réponse), manque d'expertise locale",
+      "Trop grand parallélisme, perte du contrôle global, asynchronisme incontrôlable, excès d'autonomie",
+      "Impossibilité d'utiliser des bases de données SQL, absence de logs, dépendance aux GPU locaux"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 63 : Les 4 limites du tout centralisé : Saturation, Fragilité (Single Point of Failure), Latence, Manque d'expertise locale.",
+    "slideRef": "63",
+    "isExtra": false
+  },
+  {
+    "id": "q48",
+    "num": 48,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Quels sont les quatre piliers de l'IA distribuée (SMA) mis en avant dans le cours ?",
+    "options": [
+      "Centralisation, Déterminisme, Sérialisation, Monolithisme",
+      "Robustesse, Évolutivité, Parallélisme, Spécialisation",
+      "Quantification, Distillation, Compression, Fine-tuning",
+      "Synchronisation, Verrouillage, Priorisation, Supervision"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 64 : Les 4 piliers de l'IA distribuée : Robustesse, Évolutivité, Parallélisme, Spécialisation.",
+    "slideRef": "64",
+    "isExtra": false
+  },
+  {
+    "id": "q49",
+    "num": 49,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Quels sont les quatre facteurs qui rendent un problème « naturellement distribué » (« Le problème monstre de Bali ») ?",
+    "options": [
+      "Géographie éparpillée, spécialisation fragmentée, informations disjointes (cloisonnées), logique d'opérations étalées",
+      "Monopole central, base de données unique, langue unique, absence de contraintes temporelles",
+      "Réseau local filaire, mémoire partagée, processeur monocœur, données publiques ? formulation qui ne correspond pas au cadre vu en cours",
+      "Absence d'API, absence de sécurité, absence de budget, absence d'utilisateurs ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 65 : Géographie éparpillée, Spécialisation fragmentée, Informations disjointes, Logique d'opérations étalées.",
+    "slideRef": "65",
+    "isExtra": false
+  },
+  {
+    "id": "q50",
+    "num": 50,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Dans la couche transport (middleware) d'un SMA, quel est le rôle exact du Directory Facilitator (DF) ?",
+    "options": [
+      "Chiffrer les clés API dans un coffre-fort matériel ? formulation qui ne correspond pas au cadre vu en cours",
+      "Jouer le rôle des « pages jaunes » : les agents s'y enregistrent pour publier leurs compétences et les autres agents l'interrogent pour découvrir à qui router dynamiquement leurs messages",
+      "Supprimer les messages anciens de la boîte aux lettres lorsque la RAM est saturée (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Compiler le code C en langage machine ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 67 : Le Directory Facilitator (DF) est l'équivalent des « pages jaunes » pour l'enregistrement, la découverte et le routage dynamique.",
+    "slideRef": "67",
+    "isExtra": false
+  },
+  {
+    "id": "q51",
+    "num": 51,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Quelle est la chaîne architecturale utilisée par un agent dans un SMA pour gérer la réception asynchrone de dizaines de messages sans corrompre ses données ?",
+    "options": [
+      "Requête HTTP -> Serveur SQL -> Affichage écran ? cette proposition m?lange des ?l?ments du cours",
+      "Boîte aux lettres (Mailbox) -> Boucle d'événements (Event Loop) -> Comportement (Behavior)",
+      "Fine-tuning -> Réindexation RAG -> Évaluation LLM-as-a-judge",
+      "Capteur physique -> Interruptions matérielles -> Multi-threading massif"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 69 : Chaîne de gestion : Boîte aux lettres -> Boucle d'événements -> Comportement.",
+    "slideRef": "69",
+    "isExtra": false
+  },
+  {
+    "id": "q52",
+    "num": 52,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Quelles sont les propriétés techniques de la « Boîte aux lettres » (Mailbox) d'un agent dans un SMA ?",
+    "options": [
+      "Elle assure le découplage temporel (asynchronisme) et fonctionne comme une file d'attente de type FIFO (First In, First Out), souvent thread-safe",
+      "Elle impose à l'émetteur de bloquer son exécution jusqu'à réception d'un accusé de lecture ? formulation qui ne correspond pas au cadre vu en cours",
+      "Elle fonctionne uniquement en LIFO (Last In, First Out) et détruit les messages non lus après 10 ms",
+      "Elle est partagée en écriture libre sans contrôle entre tous les agents du réseau ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 69 : Découplage temporel (asynchronisme), file d'attente de type FIFO, souvent thread-safe.",
+    "slideRef": "69",
+    "isExtra": false
+  },
+  {
+    "id": "q53",
+    "num": 53,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Pourquoi un agent dans un framework SMA (comme JADE ou Mesa) utilise-t-il généralement un seul thread principal avec une boucle d'événements plutôt que de créer un thread par message entrant ?",
+    "options": [
+      "Parce que les langages modernes interdisent la création de plusieurs threads ? formulation qui ne correspond pas au cadre vu en cours",
+      "Pour éviter d'effondrer les performances de la machine avec des milliers d'agents et pour protéger l'état interne de l'agent contre toute corruption de données sur ses variables locales",
+      "Parce que les messages arrivent toujours de manière strictement synchrone un par un",
+      "Pour empêcher l'agent de communiquer avec le Directory Facilitator ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slides 70 & 73 : Évite la chute de performances liée à la création de milliers de threads et protège l'état interne de toute corruption de données.",
+    "slideRef": "70 & 73",
+    "isExtra": false
+  },
+  {
+    "id": "q54",
+    "num": 54,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Dans le pseudo-code de la boucle d'événements présenté en cours, que fait l'agent à l'étape 5 lorsque sa boîte aux lettres est vide (mailbox.est_vide()) ?",
+    "options": [
+      "Il s'arrête définitivement et quitte le système",
+      "Il exécute attendre_evenement_ou_timeout() afin d'éviter la saturation du CPU",
+      "Il envoie un message de diffusion (broadcast) à tous les agents pour réclamer du travail",
+      "Il vide sa mémoire à long terme"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 70 : Si mailbox.est_vide(): attendre_evenement_ou_timeout() pour éviter la saturation CPU.",
+    "slideRef": "70",
+    "isExtra": false
+  },
+  {
+    "id": "q55",
+    "num": 55,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Quels sont les trois types de comportements (Behaviors) non-bloquants présentés aux étudiants pour découper les tâches dans les frameworks SMA ?",
+    "options": [
+      "Static Behavior, Dynamic Behavior, Random Behavior ? formulation qui ne correspond pas au cadre vu en cours",
+      "One-Shot Behavior (exécuté une seule fois), Cyclic Behavior (exécuté à chaque tour de boucle), Sequential / Finite State Machine (FSM) Behavior (machine à états exécutant une étape par tour puis rendant la main)",
+      "Blocking Behavior, Infinite Behavior, Master Behavior (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Prompt Behavior, RAG Behavior, Token Behavior ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 71 : One-Shot Behavior, Cyclic Behavior, Sequential / Finite State Machine (FSM) Behavior.",
+    "slideRef": "71",
+    "isExtra": false
+  },
+  {
+    "id": "q56",
+    "num": 56,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Quel type de comportement non-bloquant faut-il choisir pour lire périodiquement des capteurs à chaque tour de la boucle d'événements ?",
+    "options": [
+      "One-Shot Behavior",
+      "Cyclic Behavior",
+      "FSM Behavior",
+      "Blocking Sleep Behavior"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 71 : Exemple explicite du cours pour le Cyclic Behavior : « S'exécute à chaque tour de boucle (ex: lire les capteurs) ».",
+    "slideRef": "71",
+    "isExtra": false
+  },
+  {
+    "id": "q57",
+    "num": 57,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Comment un agent évite-t-il de devoir traiter tous ses messages dans l'ordre strict d'arrivée lorsque des dizaines de messages s'accumulent dans sa boîte aux lettres ?",
+    "options": [
+      "En supprimant les messages qu'il ne comprend pas ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "En utilisant des filtres ou gabarits de messages (message templates), par exemple pour récupérer en priorité un message du protocole contract-net de type propose",
+      "En créant un nouveau thread parallèle pour chaque message urgent (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "En désactivant temporairement la couche transport ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 72 : Utilisation de filtres / gabarits de messages (message templates), ex: protocole contract-net et type propose.",
+    "slideRef": "72",
+    "isExtra": false
+  },
+  {
+    "id": "q58",
+    "num": 58,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Parmi les « 3 points clés à retenir » sur la concurrence dans un SMA, quelle affirmation est exacte ?",
+    "options": [
+      "L'asynchronisme protège le récepteur ; la boucle d'événements protège l'émetteur ? formulation qui ne correspond pas au cadre vu en cours",
+      "L'asynchronisme protège l'émetteur (envoi instantané sans attendre la réponse) ; la boucle d'événements protège le récepteur (traitement sériel à son rythme)",
+      "L'asynchronisme oblige l'émetteur à attendre ; la boucle d'événements parallélise l'écriture des variables locales",
+      "Aucun mécanisme ne protège ni l'émetteur ni le récepteur ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 73 : 1) L'asynchronisme protège l'émetteur ; 2) La boucle d'événements protège le récepteur ; 3) Le danger est le blocage.",
+    "slideRef": "73",
+    "isExtra": false
+  },
+  {
+    "id": "q59",
+    "num": 59,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Quel est le danger majeur dans le codage d'un comportement (Behavior) au sein d'un agent SMA mono-threadé ?",
+    "options": [
+      "L'utilisation de filtres de messages (message templates)",
+      "L'appel à une instruction bloquante comme sleep() ou une boucle infinie, qui paralyse l'agent tout entier et fait déborder sa boîte aux lettres",
+      "Le découpage d'un gros calcul en machine à états (FSM) ? formulation qui ne correspond pas au cadre vu en cours",
+      "La vérification de mailbox.est_vide() ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 73 : Un code mal écrit avec sleep() ou une boucle infinie paralyse l'agent tout entier.",
+    "slideRef": "73",
+    "isExtra": false
+  },
+  {
+    "id": "q60",
+    "num": 60,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Dans un SMA de gestion du trafic urbain par feux tricolores intelligents, comment se résout un embouteillage sur une avenue ?",
+    "options": [
+      "Le super-calculateur central de la ville coupe tous les feux pendant 10 minutes ? formulation qui ne correspond pas au cadre vu en cours",
+      "L'agent Carrefour A détecte le bouchon et coopère directement avec l'agent Carrefour B en amont pour adapter la durée du feu vert et fluidifier le trafic",
+      "Chaque voiture doit recalculer l'itinéraire de toutes les autres voitures ? cette proposition m?lange des ?l?ments du cours",
+      "Les agents attendent une validation humaine manuelle avant chaque changement de feu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 44 : L'agent Carrefour A coopère directement avec l'agent Carrefour B en amont pour fluidifier le trafic sans contrôleur central.",
+    "slideRef": "44",
+    "isExtra": false
+  },
+  {
+    "id": "q61",
+    "num": 61,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Concernant l'Expérience Utilisateur (UX) lors de la mise en place d'un agent IA en entreprise, que montre la comparaison « Sans humain vs Avec humain » ?",
+    "options": [
+      "Sans humain, l'adoption est maximale ; avec humain, l'outil est rejeté par les équipes (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Sans humain, il n'y a pas de validation humaine et une UX confuse entraîne des erreurs non corrigées et le rejet de l'outil ; avec humain, les utilisateurs sont impliqués, l'UX est intuitive et génère adoption + efficacité",
+      "L'UX n'a aucun impact tant que le modèle possède plus de 100 milliards de paramètres ? formulation qui ne correspond pas au cadre vu en cours",
+      "L'implication humaine ralentit systématiquement le ROI sans réduire les erreurs ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 81 : Sans humain = UX confuse et rejet par les équipes ; avec humain = implication humaine = adoption, efficacité et résultats.",
+    "slideRef": "81",
+    "isExtra": false
+  },
+  {
+    "id": "q62",
+    "num": 62,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Dans le « Point 2026 », comment un agent IA doit-il être managé sur le plan de la sécurité ?",
+    "options": [
+      "Comme un administrateur système disposant de tous les droits par défaut ? cette proposition m?lange des ?l?ments du cours",
+      "Comme un collaborateur « à risque », imposant une politique de privilèges minimaux (MoIP) et une traçabilité absolue de chacune de ses décisions",
+      "Comme un logiciel bureautique hors ligne ne nécessitant ni authentification ni logs ? formulation qui ne correspond pas au cadre vu en cours",
+      "En lui donnant accès sans restriction à toutes les bases de données de l'entreprise"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 82 : Managé comme un collaborateur « à risque » avec politique de privilèges minimaux (MoIP) et traçabilité absolue.",
+    "slideRef": "82",
+    "isExtra": false
+  },
+  {
+    "id": "q63",
+    "num": 63,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Quelles sont les quatre briques logicielles qui composent un agent IA au sens 2026 ?",
+    "options": [
+      "Un LLM (moteur de raisonnement), une boucle de planification, un ensemble d'outils exposés (RAG, API, code, base, mail) et une mémoire (court terme et long terme)",
+      "Un serveur Apache, une base MySQL, un script PHP et une feuille CSS ? formulation qui ne correspond pas au cadre vu en cours",
+      "Un compilateur C, un GPU local, un clavier et un écran ? cette proposition m?lange des ?l?ments du cours",
+      "Un arbre de décision statique, un fichier CSV, un client FTP et un pare-feu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 84 : 4 briques : LLM, boucle de planification, ensemble d'outils exposés, mémoire court et long terme.",
+    "slideRef": "84",
+    "isExtra": false
+  },
+  {
+    "id": "q64",
+    "num": 64,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Quels sont les trois niveaux de maturité des agents IA qui coexistent en entreprise selon le cours ?",
+    "options": [
+      "Niveau 1 : Chatbot scripté ; Niveau 2 : Système expert ; Niveau 3 : AGI ? formulation qui ne correspond pas au cadre vu en cours",
+      "Niveau 1 : Assistant conversationnel (RAG documentaire, pas d'action externe) ; Niveau 2 : Agent à outils (appels de fonctions Jira/CRM/mail, boucle à 1 ou 2 tours) ; Niveau 3 : Agent autonome (enchaîne plusieurs actions, planifie, se corrige, validation humaine sur actions sensibles)",
+      "Niveau 1 : Cloud managé ; Niveau 2 : Hybride ; Niveau 3 : On-premise ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "Niveau 1 : Fine-tuning ; Niveau 2 : Quantification ; Niveau 3 : Distillation (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 84 : Niveau 1 (Assistant RAG sans action externe), Niveau 2 (Agent à outils, 1–2 tours), Niveau 3 (Agent autonome multi-actions avec HITL).",
+    "slideRef": "84",
+    "isExtra": false
+  },
+  {
+    "id": "q65",
+    "num": 65,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Quel est l'ordre exact de la « Méthode en 7 étapes » utilisée pour mettre en place un agent IA en entreprise ?",
+    "options": [
+      "1. Choisir le LLM -> 2. Déployer -> 3. Cadrer -> 4. Cartographier -> 5. Mesurer -> 6. MCP -> 7. RAG ? cette proposition m?lange des ?l?ments du cours",
+      "1. Cadrer le cas d'usage -> 2. Cartographier les sources de données -> 3. Choisir le LLM -> 4. Décider RAG, fine-tuning ou hybride -> 5. Définir les outils via MCP -> 6. Déployer -> 7. Mesurer en continu",
+      "1. Fine-tuner un modèle -> 2. Acheter un cluster GPU -> 3. Cadrer le cas d'usage -> 4. Supprimer les logs -> 5. Ouvrir les droits ACL -> 6. Tester en prod -> 7. Rédiger le cahier des charges",
+      "1. Cartographier les données -> 2. Définir MCP -> 3. Choisir le LLM -> 4. Déployer -> 5. Cadrer -> 6. Mesurer -> 7. Fine-tuner ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 85 : Ordre exact : Cadrer -> Cartographier -> Choisir LLM -> RAG/Fine-tuning/Hybride -> Outils via MCP -> Déployer -> Mesurer.",
+    "slideRef": "85",
+    "isExtra": false
+  },
+  {
+    "id": "q66",
+    "num": 66,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "À l'étape 1 (« Cadrer le cas d'usage »), quel format doit respecter le livrable et combien de questions rigoureuses doit-il trancher ?",
+    "options": [
+      "Un cahier des charges de 150 pages répondant à 25 questions techniques ? formulation qui ne correspond pas au cadre vu en cours",
+      "Une seule page A4 répondant rigoureusement à 6 questions (utilisateur cible, tâche exacte, format de sortie, niveau d'autonomie, critère de succès, coût de l'erreur)",
+      "Un simple email de trois mots envoyé à l'équipe IT ? cette proposition m?lange des ?l?ments du cours",
+      "Une présentation commerciale de 50 diapositives sans indicateur chiffré"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 86 : Livrable sur une page A4 répondant rigoureusement à 6 questions.",
+    "slideRef": "86",
+    "isExtra": false
+  },
+  {
+    "id": "q67",
+    "num": 67,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "À l'étape 2 (« Cartographier les sources de données »), quelle règle impérative s'applique aux droits d'accès (ACL) de l'agent ?",
+    "options": [
+      "L'agent doit disposer d'un super-compte contournant les ACL pour répondre à toutes les questions",
+      "L'agent doit impérativement hériter des permissions d'accès (ACL) existantes de l'utilisateur et ne jamais les contourner",
+      "Toutes les données de l'entreprise doivent être rendues publiques avant indexation ? formulation qui ne correspond pas au cadre vu en cours",
+      "Les formats non structurés (PDF scannés, Word) sont automatiquement ignorés ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 87 : L'agent doit impérativement hériter des permissions d'accès (ACL) existantes et ne jamais les contourner.",
+    "slideRef": "87",
+    "isExtra": false
+  },
+  {
+    "id": "q68",
+    "num": 68,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "À l'étape 3 (« Choisir le LLM »), quelle association entre modèle frontière et cas d'usage recommandé est exacte ?",
+    "options": [
+      "Mistral (Large 2, Medium 3) -> choix souverain européen incontournable pour le secteur public et les industries régulées (SecNumCloud, HDS)",
+      "Claude Sonnet -> uniquement adapté aux tâches triviales de classification sans outils ? formulation qui ne correspond pas au cadre vu en cours",
+      "OpenAI GPT-5 -> modèle open source léger à installer sur un téléphone sans réseau ? cette proposition m?lange des ?l?ments du cours",
+      "Modèles Open Source (Llama, DeepSeek) -> ne nécessitent aucune expertise MLOps en production"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 88 : Mistral (Large 2, Medium 3) = choix souverain européen pour secteur public et industries régulées (SecNumCloud, HDS).",
+    "slideRef": "88",
+    "isExtra": false
+  },
+  {
+    "id": "q69",
+    "num": 69,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Toujours à l'étape 3, quel est l'intérêt économique d'utiliser un « routeur LLM léger » qui oriente les tâches simples (routage, classification) vers des modèles « Small » ?",
+    "options": [
+      "Cela divise la facture par 10 à 30 sans perte de qualité",
+      "Cela augmente la latence de 500 % mais améliore la créativité",
+      "Cela supprime le besoin d'avoir un modèle frontière pour les tâches complexes",
+      "Cela réduit la facture de 1 % uniquement"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 88 : L'usage de modèles légers (« Small ») via un routeur dynamique divise la facture par 10 à 30 sans perte de qualité.",
+    "slideRef": "88",
+    "isExtra": false
+  },
+  {
+    "id": "q70",
+    "num": 70,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Quelle est la « règle d'or » de l'étape 4 (« RAG, Fine-Tuning ou Hybride ») en 2026 ?",
+    "options": [
+      "Toujours commencer par le fine-tuning complet d'un grand modèle avant d'envisager le RAG (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Commencer par le RAG (idéal pour la connaissance factuelle évolutive car une mise à jour ne demande qu'une réindexation), et n'envisager le fine-tuning que si un manque précis est mesuré (style/format spécifique ou transfert de compétence vers un petit modèle)",
+      "Ne jamais combiner RAG et fine-tuning dans une même architecture hybride ? formulation qui ne correspond pas au cadre vu en cours",
+      "Réentraîner le modèle chaque nuit dès qu'un contrat PDF est modifié ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 89 : Règle d'or 2026 : commencer par le RAG (simple réindexation) ; n'envisager le fine-tuning que pour un manque précis (style/format ou petit modèle).",
+    "slideRef": "89",
+    "isExtra": false
+  },
+  {
+    "id": "q71",
+    "num": 71,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "À l'étape 5, quel protocole open source consacre la standardisation de la découverte et de l'appel d'outils externes en 2026, et à quel protocole du monde du développement est-il comparé ?",
+    "options": [
+      "Le protocole MCP (Model Context Protocol), comparé au protocole LSP (Language Server Protocol) pour le code",
+      "Le protocole FTP, comparé au protocole SMTP ? cette proposition m?lange des ?l?ments du cours",
+      "Le protocole SOAP, comparé au protocole TELNET",
+      "Le protocole IRC, comparé au protocole ICMP ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 90 : Le Model Context Protocol (MCP) est comparé au protocole LSP pour le code.",
+    "slideRef": "90",
+    "isExtra": false
+  },
+  {
+    "id": "q72",
+    "num": 72,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Parmi les 4 principes de sécurité des intégrations MCP (étape 5), que signifie l'exigence d'« outils idempotents » et de « périmètre minimal » ?",
+    "options": [
+      "Outils idempotents = une tentative dupliquée ou coupure réseau ne doit jamais générer deux fois la même transaction (ex: double facturation) ; Périmètre minimal = appliquer la règle « un outil = une intention »",
+      "Outils idempotents = outils qui s'autodétruisent après usage ; Périmètre minimal = un seul outil généraliste qui fait tout",
+      "Outils idempotents = outils qui ne journalisent rien ; Périmètre minimal = suppression de toute validation humaine ? cette proposition m?lange des ?l?ments du cours",
+      "Outils idempotents = outils fonctionnant uniquement hors ligne ; Périmètre minimal = limitation à 10 tokens par appel ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 90 : Outils idempotents = pas de double transaction en cas de coupure/doublon ; Périmètre minimal = « un outil = une intention ».",
+    "slideRef": "90",
+    "isExtra": false
+  },
+  {
+    "id": "q73",
+    "num": 73,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "À l'étape 6 (« Déployer »), quelle architecture est choisie par défaut par 80 % des PME et scale-ups, et quel est l'ordre de grandeur du coût d'entrée d'une infrastructure On-premise ?",
+    "options": [
+      "On-premise pour 80 % des PME ; coût d'entrée cloud managé : 500 k€ ? formulation qui ne correspond pas au cadre vu en cours",
+      "Cloud managé (AWS / GCP / Azure) pour 80 % des PME et scale-ups ; coût d'entrée On-premise : un cluster GPU à 50 – 150 k€ (ou abonnement cloud privé équivalent)",
+      "Hybride pour 80 % des PME ; coût d'entrée On-premise : 500 € ? cette proposition m?lange des ?l?ments du cours",
+      "Cloud public gratuit pour les secteurs de la défense et de la santé HDS strict"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 91 : Cloud managé = choix par défaut pour 80 % des PME/scale-ups ; On-premise = cluster GPU à 50–150 k€ (vLLM / TGI).",
+    "slideRef": "91",
+    "isExtra": false
+  },
+  {
+    "id": "q74",
+    "num": 74,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Quel dispositif de sécurité critique doit être prévu dès le départ à l'étape 6 pour couper un agent en cas de dérive constatée ?",
+    "options": [
+      "Un kill switch permettant de couper l'agent en 30 secondes (accompagné d'un environnement staging, d'un secret manager comme HashiCorp Vault/AWS Secrets Manager et d'une observability stack comme LangSmith/Langfuse/Helicone)",
+      "Une demande écrite envoyée par courrier postal au fournisseur du LLM avec un préavis de 30 jours (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Le stockage des clés API en clair dans le code source front-end ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "La suppression de l'environnement de staging pour tester directement en production ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 91 : Prévoir dès le départ staging, secret manager, observability stack et un kill switch pour couper l'agent en 30 secondes.",
+    "slideRef": "91",
+    "isExtra": false
+  },
+  {
+    "id": "q75",
+    "num": 75,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "À l'étape 7 (« Mesurer en continu »), quels outils et volumes sont recommandés pour l'évaluation en pré-production et en production ?",
+    "options": [
+      "3 tests manuels en pré-prod ; 100 % du trafic évalué manuellement en production sur Excel (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "50 à 500 cas de tests automatisés en pré-prod (via Promptfoo, DeepEval, Ragas) ; échantillonnage de 1 à 5 % du trafic réel en prod noté par un « LLM juge » (Claude Opus 4.5 ou GPT-5) + revue humaine hebdomadaire, centralisés sur Grafana, Metabase ou Looker",
+      "10 000 tests manuels par heure ; aucun KPI métier suivi ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "Évaluation uniquement basée sur l'intuition des développeurs ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 92 : 50–500 tests pré-prod (Promptfoo, DeepEval, Ragas) ; 1–5 % trafic prod noté par LLM juge (Claude Opus 4.5 / GPT-5) ; dashboard Grafana/Metabase/Looker.",
+    "slideRef": "92",
+    "isExtra": false
+  },
+  {
+    "id": "q76",
+    "num": 76,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Quelle est la progression pédagogique en 4 niveaux des familles d'outils d'agents IA étudiée en L3 Informatique ?",
+    "options": [
+      "Niveau 1 : Programmation système (C) -> Niveau 2 : Workflows (n8n) -> Niveau 3 : Mistral Console -> Niveau 4 : GPT4All",
+      "Niveau 1 : Agent local et privé (GPT4All) -> Niveau 2 : No-code & Prompt engineering (Mistral AI Console) -> Niveau 3 : Workflows et graphes (Langflow / n8n) -> Niveau 4 : Programmation système en C (llama.cpp / C)",
+      "Niveau 1 : Excel -> Niveau 2 : PowerPoint -> Niveau 3 : Word -> Niveau 4 : Access ? cette proposition m?lange des ?l?ments du cours",
+      "Niveau 1 : Cloud AWS -> Niveau 2 : Kubernetes -> Niveau 3 : COBOL -> Niveau 4 : Assembleur ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 93 : Niveau 1 GPT4All -> Niveau 2 Mistral AI Console -> Niveau 3 Langflow/n8n -> Niveau 4 llama.cpp / C.",
+    "slideRef": "93",
+    "isExtra": false
+  },
+  {
+    "id": "q77",
+    "num": 77,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Quelle affirmation concernant GPT4All est exacte selon le cours ?",
+    "options": [
+      "C'est un logiciel propriétaire payant nécessitant obligatoirement une carte graphique NVIDIA haut de gamme et une connexion Internet permanente (formulation proche mais incorrecte selon le support)",
+      "Il est distribué sous licence MIT, gratuit, multiplateforme (Linux, macOS, Windows), permet de discuter avec ses documents locaux (LocalDocs, 1 base = 1 dossier) sans appel API ni GPU, mais dépend de la RAM disponible et n'est plus maintenu",
+      "Il permet uniquement d'interroger des modèles via des clés API payantes sans aucun téléchargement local ? formulation qui ne correspond pas au cadre vu en cours",
+      "Il est maintenu activement par OpenAI comme produit phare en 2026 ? cette proposition m?lange des ?l?ments du cours (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slides 94–98 : Licence MIT, gratuit, multiplateforme, LocalDocs (1 base = 1 dossier), dépend de la RAM, n'est plus maintenu.",
+    "slideRef": "94–98",
+    "isExtra": false
+  },
+  {
+    "id": "q78",
+    "num": 78,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Lors de l'installation de GPT4All sous Linux (ex: Ubuntu / Pop!_OS), quel piège est signalé et quelles alternatives maintenues sont proposées dans le TD ?",
+    "options": [
+      "Il faut obligatoirement lancer l'installateur avec sudo ; alternatives : Photoshop et Excel (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Il ne faut jamais installer GPT4All avec les privilèges administrateur (sudo, qui échoue à cause des bibliothèques Qt), mais utiliser chmod u+x gpt4all-installer-linux.Run puis ./gpt4all-installer-linux.Run ; alternatives proposées : Jan.ai et LM Studio",
+      "GPT4All n'existe pas sous Linux ; alternatives : Notepad++ et VLC ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "Il faut recompiler le noyau Linux avant d'exécuter le fichier .Run ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slides 95 & 101 : Ne pas installer avec sudo sous Linux (erreur Qt), utiliser chmod u+x et ./gpt4all-installer-linux.Run ; alternatives : Jan.ai et LM Studio.",
+    "slideRef": "95 & 101",
+    "isExtra": false
+  },
+  {
+    "id": "q79",
+    "num": 79,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Dans l'interface de discussion Mistral AI (chat.mistral.ai), quelles commandes permettent de désactiver puis de réactiver l'agent nommé algoexpert ?",
+    "options": [
+      "--stop algoexpert et --start algoexpert",
+      "/desactiver algoexpert et /activer algoexpert",
+      "sudo kill algoexpert et sudo run algoexpert",
+      "{{ disable('algoexpert') }} et {{ enable('algoexpert') }}"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 105 : /desactiver algoexpert et /activer algoexpert.",
+    "slideRef": "105",
+    "isExtra": false
+  },
+  {
+    "id": "q80",
+    "num": 80,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Dans Mistral Studio (console.mistral.ai), comment agissent les paramètres temperature et max_tokens ?",
+    "options": [
+      "temperature < 0.5 favorise les mots les plus probables (déterministe), proche de 1 favorise la créativité ; max_tokens limite la longueur de la réponse (1 token ≈ 4 caractères en moyenne)",
+      "temperature contrôle la température physique du processeur en degrés Celsius ; max_tokens fixe le nombre maximum d'utilisateurs connectés",
+      "temperature proche de 0 rend le modèle totalement aléatoire ; 1 token correspond exactement à 100 mots ? formulation qui ne correspond pas au cadre vu en cours",
+      "max_tokens définit la taille de la RAM allouée au navigateur web ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 107 : temperature < 0.5 = mots les plus probables, proche de 1 = plus créatif ; max_tokens = limite réponse (1 token ≈ 4 caractères).",
+    "slideRef": "107",
+    "isExtra": false
+  },
+  {
+    "id": "q81",
+    "num": 81,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Dans Mistral Studio, comment fonctionne le paramètre top_p (probabilité cumulative) avec l'exemple du cours (top_p = 0.9, « le canapé » = 0.5, « le tapis » = 0.3) ?",
+    "options": [
+      "Le modèle s'arrête immédiatement dès le premier mot (« le canapé », 0.5) car il dépasse 0.4 (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Le modèle additionne les probabilités des mots les plus probables (0.5 + 0.3 = 0.8 < 0.9) et continue l'analyse des mots suivants jusqu'à atteindre le seuil cumulatif de 0.9 (le cours conseille de le laisser à 1)",
+      "Le modèle multiplie 0.5 x 0.3 = 0.15 et rejette tous les mots ? formulation qui ne correspond pas au cadre vu en cours",
+      "Le paramètre top_p désactive le system prompt de l'agent ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 107 : Somme cumulative 0.5 + 0.3 = 0.8 < 0.9, donc le modèle continue jusqu'à atteindre 0.9 (conseillé de laisser à 1).",
+    "slideRef": "107",
+    "isExtra": false
+  },
+  {
+    "id": "q82",
+    "num": 82,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Comment le cours compare-t-il Sim.ai et n8n, et quel est le statut d'AgentKit (GPT) mentionné sur la diapositive ?",
+    "options": [
+      "Sim.ai est recommandé pour la puissance, flexibilité et contrôle total ; n8n est abandonné depuis 2020 (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "n8n est recommandé si l'on recherche puissance, flexibilité et contrôle total ; Sim.ai est une solution open-source visuelle rapide et centrée sur l'IA ; AgentKit (GPT) est indiqué comme abandonné (11/2026)",
+      "Sim.ai et n8n sont deux compilateurs C destinés aux systèmes embarqués ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "n8n fonctionne uniquement sur macOS et interdit tout déploiement local ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 110 : n8n = puissance/flexibilité/contrôle total ; Sim.ai = rapide/intuitif/centré IA ; AgentKit (GPT) abandonné en 11/2026.",
+    "slideRef": "110",
+    "isExtra": false
+  },
+  {
+    "id": "q83",
+    "num": 83,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Quelle séquence d'étapes permet d'installer et de lancer n8n en local sur sa machine ?",
+    "options": [
+      "Installer Python 2.7 -> pip install n8n -> ouvrir http://localhost:80 ? cette proposition m?lange des ?l?ments du cours",
+      "Télécharger Node.js (version LTS) -> installer globalement via sudo npm install -g n8n -> lancer avec n8n start -> ouvrir son navigateur sur http://localhost:5678",
+      "Télécharger un fichier .iso -> démarrer sur clé USB -> ouvrir http://127.0.0.1:22",
+      "Installer Java JDK 8 -> lancer java -jar n8n.jar -> ouvrir http://localhost:8080 ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 111 : Node.js LTS -> sudo npm install -g n8n -> n8n start -> http://localhost:5678.",
+    "slideRef": "111",
+    "isExtra": false
+  },
+  {
+    "id": "q84",
+    "num": 84,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Dans le TD 1 sous n8n (liaison dynamique entre le nœud Edit Fields contenant user_question et le nœud Basic LLM Chain), quel piège de syntaxe et quelle bonne pratique sont enseignés ?",
+    "options": [
+      "Écrire {{ $json.User_question }} peut renvoyer undefined à la conception ; la bonne pratique (syntaxe absolue) est d'écrire {{ $('Edit Fields').item.json.user_question }}",
+      "Il est impossible de relier deux nœuds dynamiquement dans n8n ; il faut copier-coller le texte à la main à chaque exécution",
+      "La syntaxe absolue s'écrit en SQL pur : SELECT user_question FROM Edit_Fields; ? cette proposition m?lange des ?l?ments du cours",
+      "Il faut toujours laisser le champ Prompt vide pour que Mistral devine la question ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 114 : {{ $json.User_question }} peut renvoyer undefined ; bonne pratique : {{ $('Edit Fields').item.json.user_question }}.",
+    "slideRef": "114",
+    "isExtra": false
+  },
+  {
+    "id": "q85",
+    "num": 85,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Dans le TP 1 sous n8n (agent pour répondre automatiquement aux emails via Gmail), quelles deux précautions de sécurité Google sont indispensables pour connecter n8n sans clé API complexe ?",
+    "options": [
+      "Désactiver tous les mots de passe du compte Google et rendre la boîte mail publique (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Activer la validation en deux étapes sur le compte Google, générer un Mot de passe d'application (App Password) et supprimer les espaces de cette clé avant de l'insérer dans n8n",
+      "Utiliser uniquement le protocole HTTP non chiffré sur le port 25 ? formulation qui ne correspond pas au cadre vu en cours",
+      "Créer un serveur SMTP local en langage C ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 119 : Activer la validation en deux étapes Google, créer un App Password et supprimer les espaces avant de le coller dans n8n.",
+    "slideRef": "119",
+    "isExtra": false
+  },
+  {
+    "id": "q86",
+    "num": 86,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Quelle est l'architecture logique du workflow n8n dans le TP 1 pour différencier les messages provenant de @univ-lorraine.fr et de @gmail.com ?",
+    "options": [
+      "Nœud Email Read (Trigger) -> nœud d'aiguillage logique IF -> Branche TRUE (réponse automatique « Université » : je vous réponds dans la journée) / Branche FALSE (réponse automatique « Externe » : j'essaie de traiter votre demande rapidement)",
+      "Nœud Basic LLM Chain -> suppression automatique de tous les emails entrants ? formulation qui ne correspond pas au cadre vu en cours",
+      "Nœud Edit Fields -> envoi d'un SMS via VoIP sans lire l'expéditeur ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "Nœud Directory Facilitator -> transfert de tous les emails vers un serveur COBOL (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slides 116 & 120 : Email Read (Trigger) -> nœud IF -> Branche TRUE (@univ-lorraine.fr) / Branche FALSE (@gmail.com).",
+    "slideRef": "116 & 120",
+    "isExtra": false
+  },
+  {
+    "id": "q87",
+    "num": 87,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Dans le TD de programmation en C (L3 Informatique), quel est l'objectif pédagogique et quelles sont les deux bibliothèques standards imposées pour éviter des milliers de lignes de code boilerplate ?",
+    "options": [
+      "Démystifier le fonctionnement d'un agent (formater une requête HTTP JSON, l'envoyer à un serveur local, parser la réponse JSON) en utilisant libcurl (pour le réseau) et cJSON (pour manipuler le JSON)",
+      "Créer une interface graphique 3D en utilisant OpenGL et SDL2 ? formulation qui ne correspond pas au cadre vu en cours",
+      "Écrire un pilote noyau Linux en assembleur x86 sans aucune bibliothèque externe (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Remplacer le langage C par du code no-code sous Sim.ai ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 121 : Utiliser libcurl (réseau HTTP) et cJSON (manipulation JSON) pour démystifier le fonctionnement d'un agent en C.",
+    "slideRef": "121",
+    "isExtra": false
+  },
+  {
+    "id": "q88",
+    "num": 88,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Quelle définition exacte du terme parsing (ou analyse syntaxique) est donnée dans le TD de programmation en C ?",
+    "options": [
+      "L'opération qui consiste à compresser un modèle de langage de 70 milliards de paramètres en 4 bits (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Le processus qui consiste à analyser un texte brut ou un flux de données pour le découper, vérifier sa structure selon des règles précises et le transformer en un format compréhensible et exploitable par une machine, comme un arbre de données ou du code",
+      "Le chiffrement asymétrique des clés d'API avant leur envoi sur le réseau ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "La mesure du taux de satisfaction client (CSAT) après déploiement en production ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 121 : Définition textuelle du parsing (analyse syntaxique) donnée au 3e point de la diapositive.",
+    "slideRef": "121",
+    "isExtra": false
+  },
+  {
+    "id": "q89",
+    "num": 89,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Dans le projet CLion du TD 1 Agent Code (traducteur technique français -> anglais/espagnol), quelle est l'organisation exacte des fichiers du projet ?",
+    "options": [
+      "Un unique fichier main.c compilé à la main avec gcc main.c sans fichier d'en-tête (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Les fichiers réutilisables agent_api.c et agent_api.h (contenant la fonction boîte noire query_llm et la gestion mémoire dynamique MemoryBuffer / realloc), le fichier principal nommé agent_simple.c (et non main.c), et un fichier CMakeLists.txt",
+      "Un projet Java Maven avec pom.xml et Main.java ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "Un script Python agent.py utilisant uniquement requests ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 123 : agent_api.c et agent_api.h (query_llm, MemoryBuffer / realloc), fichier principal agent_simple.c (et non main.c), CMakeLists.txt.",
+    "slideRef": "123",
+    "isExtra": false
+  },
+  {
+    "id": "q90",
+    "num": 90,
+    "module": 6,
+    "moduleTitle": "OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C",
+    "question": "Quel moteur local et quel modèle léger sont utilisés dans le TD 1 Agent Code en C, et comment modifie-t-on la langue cible de traduction ?",
+    "options": [
+      "GPT-5 via l'API cloud d'OpenAI ; il faut recompiler libcurl pour changer de langue ? formulation qui ne correspond pas au cadre vu en cours",
+      "Ollama en local avec le modèle qwen2.5:1.5b ; pour changer la langue de sortie, il suffit de modifier le prompt système formaté via snprintf (ex: remplacer anglais par espagnol technique avec la règle stricte de ne donner que la traduction)",
+      "GPT4All avec un modèle de 120 Go ; il faut entraîner un nouveau modèle par fine-tuning pour chaque langue (formulation proche mais incorrecte selon le support)",
+      "Mistral Large 2 sur un cluster GPU à 150 k€ ? cette proposition m?lange des ?l?ments du cours (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Slide 124 : Ollama local avec qwen2.5:1.5b et modification du prompt système via snprintf.",
+    "slideRef": "124",
+    "isExtra": false
+  },
+  {
+    "id": "e1",
+    "num": 91,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Quel énoncé résume le mieux la différence entre un assistant IA et un agent IA ?",
+    "options": [
+      "L'assistant se limite à des suggestions et nécessite le guidage humain ; l'agent exécute directement les tâches et orchestre les processus métier.",
+      "L'assistant agit directement dans le CRM sans validation ; l'agent se contente de répondre à des FAQ. ? formulation qui ne correspond pas au cadre vu en cours",
+      "L'assistant est toujours multi-agents ; l'agent est toujours mono-agent. ? cette proposition m?lange des ?l?ments du cours",
+      "L'assistant utilise un LLM, tandis que l'agent repose exclusivement sur des arbres de décision des années 1950."
+    ],
+    "correctIndex": 0,
+    "explanation": "Slides 8 & 14 : L'assistant se limite à des suggestions et nécessite le guidage humain, tandis que l'agent exécute directement les tâches et orchestre les processus.",
+    "slideRef": "8 & 14",
+    "isExtra": true
+  },
+  {
+    "id": "e2",
+    "num": 92,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Dans la pyramide « 7 Layers of AI », quelle couche correspond à « agit, planifie et exécute » et quelle couche n'est pas encore atteinte ?",
+    "options": [
+      "Couche 6 : Agentic AI (agit, planifie, exécute) ; Couche 7 : AGI (not here yet).",
+      "Couche 5 : Generative AI (agit, planifie, exécute) ; Couche 6 : AGI (not here yet).",
+      "Couche 4 : Deep Learning (agit, planifie, exécute) ; Couche 5 : Agentic AI (not here yet).",
+      "Couche 6 : AGI (agit, planifie, exécute) ; Couche 7 : Generative AI (not here yet)."
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 3 : Layer 5 Generative AI (creates, not analyzes), Layer 6 Agentic AI (acts, plans, executes), Layer 7 AGI (not here yet).",
+    "slideRef": "3",
+    "isExtra": true
+  },
+  {
+    "id": "e3",
+    "num": 93,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Selon le cours (Wavestone, 2025), quelle est la bonne succession d'ères menant à l'IA agentique et quels cadres sont cités dès la conception ?",
+    "options": [
+      "IA prédictive -> IA générative -> IA agentique ; cadres : CNIL, ANSSI, AI Act.",
+      "IA symbolique -> IA quantique -> IA agentique ; cadres : ISO 27001, PCI-DSS, HIPAA.",
+      "Machine Learning -> Big Data -> IA agentique ; cadres : IEEE, W3C, NIST.",
+      "IA réactive -> IA cognitive -> IA générale ; cadres : RGPD, DMA, DSA."
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 6 : Succession IA prédictive -> IA générative -> IA agentique (Wavestone, 2025) ; conformité dès la conception : CNIL, ANSSI, AI Act.",
+    "slideRef": "6",
+    "isExtra": true
+  },
+  {
+    "id": "e4",
+    "num": 94,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "À propos du 1er garde-fou (« Périmètre étroit »), quelle règle le cours donne-t-il avant de lancer un agent ?",
+    "options": [
+      "Si on ne peut pas écrire le périmètre en cinq lignes, c'est qu'on ne sait pas encore ce qu'on veut : on ne lance pas (la frontière doit tenir sur une page).",
+      "Il faut d'abord déployer un agent généraliste qui « fait tout », puis restreindre son périmètre en production. ? formulation qui ne correspond pas au cadre vu en cours",
+      "Un agent doit toujours pouvoir envoyer des emails au nom de l'entreprise sans relecture pour prouver son autonomie.",
+      "Si le périmètre ne tient pas sur une présentation de 20 diapositives, le projet est sous-dimensionné. ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 23 : « Si on ne peut pas écrire le périmètre en cinq lignes, c'est qu'on ne sait pas encore ce qu'on veut. On ne lance pas. »",
+    "slideRef": "23",
+    "isExtra": true
+  },
+  {
+    "id": "e5",
+    "num": 95,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "question": "Les cinq garde-fous du cours suffisent-ils à remplacer le DPO ou la direction juridique ?",
+    "options": [
+      "Non. Le cours précise explicitement : « Ces cinq garde-fous ne remplacent pas votre DPO ou votre direction juridique. »",
+      "Oui, la journalisation remplace entièrement le rôle du DPO. ? formulation qui ne correspond pas au cadre vu en cours",
+      "Oui, dès lors qu'un kill switch est en place. ? cette proposition m?lange des ?l?ments du cours",
+      "Oui, mais uniquement pour les agents de niveau 1 (assistant conversationnel)."
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 28 : « Ces cinq garde-fous ne remplacent pas votre DPO ou votre direction juridique. »",
+    "slideRef": "28",
+    "isExtra": true
+  },
+  {
+    "id": "e6",
+    "num": 96,
+    "module": 2,
+    "moduleTitle": "SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS",
+    "question": "Dans un système ouvert type marketplace (ex. eBay/Amazon), quel rôle jouent l'annuaire (Pages Jaunes) et l'entremetteur (Broker) ?",
+    "options": [
+      "Les agents s'inscrivent dans l'annuaire pour déclarer leurs services ; l'entremetteur les associe dynamiquement aux acheteurs avant négociation/appels d'offres.",
+      "Ils centralisent toutes les transactions sur un serveur COBOL unique. ? formulation qui ne correspond pas au cadre vu en cours",
+      "Ils bloquent l'entrée de tout nouvel agent vendeur sans validation manuelle sous 48h.",
+      "Ils imposent un prix fixe unique pour empêcher toute négociation. ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 42 : Dans un système ouvert, l'agent s'inscrit dans l'annuaire (Pages Jaunes) et l'entremetteur (Broker) l'associe aux acheteurs.",
+    "slideRef": "42",
+    "isExtra": true
+  },
+  {
+    "id": "e7",
+    "num": 97,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Quelle est la différence de signature entre un agent purement réactif et un agent général (capable de tenir compte d'une séquence d'états) ?",
+    "options": [
+      "B ? BRF(P, B) ; D ? options(B, I) ; I ? filter(B, D, I)",
+      "P ? BRF(B, D) ; B ? options(I, P) ; D ? filter(P, B, I)",
+      "I ? BRF(D, I) ; B ? options(P, D) ; P ? filter(I, B, D)",
+      "D ? BRF(I, P) ; I ? options(D, B) ; B ? filter(D, P, I)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 50 : Agent purement réactif : Realiser : E -> A (état courant) ; Agent général : Realiser : E* -> A (séquence d'états).",
+    "slideRef": "50",
+    "isExtra": true
+  },
+  {
+    "id": "e8",
+    "num": 98,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE",
+    "question": "Dans l'architecture BDI (fonction AGIR de Kinny), quel est l'ordre correct des opérations à chaque cycle ?",
+    "options": [
+      "Réviser les croyances (B) -> Déterminer de nouveaux buts (D) -> Sélectionner les buts à tenter (I) -> Renvoyer ACTION(UNPLAN(I)).",
+      "Sélectionner les buts (I) -> Déterminer nouveaux buts (D) -> Réviser les croyances (B) -> Renvoyer action.",
+      "Déterminer de nouveaux buts (D) -> Renvoyer null -> Réviser les croyances (B). ? cette proposition m?lange des ?l?ments du cours",
+      "Renvoyer action -> Réviser les croyances (B) -> Supprimer les désirs (D) -> Réinitialiser I. ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 60 : Réviser croyances (B) -> Déterminer nouveaux buts (D) -> Sélectionner buts à tenter (I) -> Renvoyer ACTION(UNPLAN(I)).",
+    "slideRef": "60",
+    "isExtra": true
+  },
+  {
+    "id": "e9",
+    "num": 99,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Concernant la concurrence dans un SMA, quelle affirmation correspond aux « 3 points clés à retenir » du cours ?",
+    "options": [
+      "L'asynchronisme protège l'émetteur (envoi instantané sans attendre la réponse) ; la boucle d'événements protège le récepteur (traitement sériel à son rythme) ; le danger est le blocage.",
+      "L'asynchronisme protège le récepteur ; la boucle d'événements protège l'émetteur ; aucun danger de blocage. ? formulation qui ne correspond pas au cadre vu en cours",
+      "L'asynchronisme oblige l'émetteur à attendre ; la boucle d'événements parallélise l'écriture des variables locales.",
+      "La boîte aux lettres protège l'émetteur et le récepteur, donc le blocage est impossible. ? cette proposition m?lange des ?l?ments du cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 73 : 1) L'asynchronisme protège l'émetteur ; 2) La boucle d'événements protège le récepteur ; 3) Le danger est le blocage.",
+    "slideRef": "73",
+    "isExtra": true
+  },
+  {
+    "id": "e10",
+    "num": 100,
+    "module": 4,
+    "moduleTitle": "SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE",
+    "question": "Quelles sont les propriétés techniques correctes de la boîte aux lettres (Mailbox) d'un agent dans un SMA ?",
+    "options": [
+      "Découplage temporel (asynchronisme) et file d'attente de type FIFO (First In, First Out), souvent thread-safe.",
+      "Fonctionnement LIFO et destruction des messages non lus après 10 ms. ? cette proposition m?lange des ?l?ments du cours",
+      "Elle impose à l'émetteur de bloquer son exécution jusqu'à réception d'un accusé de lecture.",
+      "Elle est partagée en écriture libre sans contrôle entre tous les agents. ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 69 : Découplage temporel (asynchronisme), file d'attente de type FIFO, souvent thread-safe.",
+    "slideRef": "69",
+    "isExtra": true
+  },
+  {
+    "id": "e11",
+    "num": 101,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Quelle est la « règle d'or » 2026 pour choisir entre RAG et fine-tuning ?",
+    "options": [
+      "Commencer par le RAG (connaissance factuelle évolutive, mise à jour par réindexation) ; n'envisager le fine-tuning que pour un manque précis (style/format spécifique ou transfert de compétence vers un petit modèle).",
+      "Toujours commencer par le fine-tuning complet d'un grand modèle avant d'envisager le RAG. (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Réentraîner le modèle chaque nuit dès qu'un contrat PDF est modifié. ? cette proposition m?lange des ?l?ments du cours (formulation proche mais incorrecte selon le support)",
+      "Ne jamais combiner RAG et fine-tuning dans une même architecture hybride. ? formulation qui ne correspond pas au cadre vu en cours"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 89 : Règle d'or 2026 : commencer par le RAG (simple réindexation) ; n'envisager le fine-tuning que pour un manque précis (style/format ou petit modèle).",
+    "slideRef": "89",
+    "isExtra": true
+  },
+  {
+    "id": "e12",
+    "num": 102,
+    "module": 5,
+    "moduleTitle": "DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES",
+    "question": "Lors du déploiement (Étape 6), quel dispositif de sécurité critique faut-il prévoir dès le départ pour couper un agent en cas de dérive ?",
+    "options": [
+      "Un kill switch permettant de couper l'agent en 30 secondes (avec staging, secret manager et observability stack).",
+      "Une demande écrite envoyée par courrier postal au fournisseur du LLM avec un préavis de 30 jours.",
+      "Le stockage des clés API en clair dans le code source front-end. ? cette proposition m?lange des ?l?ments du cours",
+      "La suppression de l'environnement de staging pour tester directement en production."
+    ],
+    "correctIndex": 0,
+    "explanation": "Slide 91 : Prévoir dès le départ staging, secret manager, observability stack et un kill switch pour couper l'agent en 30 secondes.",
+    "slideRef": "91",
+    "isExtra": true
+  },
+  {
+    "id": "q103",
+    "num": 103,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "type": "tf",
+    "question": "Un agent IA peut modifier ses propres habilitations si cela l'aide ? atteindre son objectif plus vite.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 1,
+    "explanation": "Faux. Le garde-fou du p?rim?tre interdit notamment de laisser l'agent modifier ses propres habilitations ou seuils de d?cision. L'autonomie doit rester encadr?e.",
+    "slideRef": "18",
+    "isExtra": true
+  },
+  {
+    "id": "q104",
+    "num": 104,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "type": "multi",
+    "question": "Quels ?l?ments font partie des 5 garde-fous pr?sent?s dans le cours ? (plusieurs r?ponses)",
+    "options": [
+      "P?rim?tre ?troit",
+      "Sources tra?ables",
+      "?valuation avant production",
+      "Humain dans la boucle",
+      "Remplacer le DPO par un prompt syst?me"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Les 5 garde-fous sont : p?rim?tre ?troit, sources tra?ables, ?valuation avant production, humain dans la boucle, journalisation. Les garde-fous ne remplacent pas le DPO ni la direction juridique.",
+    "slideRef": "18-23",
+    "isExtra": true
+  },
+  {
+    "id": "q105",
+    "num": 105,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "type": "fill",
+    "question": "Compl?te la r?gle du garde-fou 1 : si on ne peut pas ?crire le p?rim?tre en _____ lignes, on ne lance pas.",
+    "options": [],
+    "acceptedAnswers": [
+      "5",
+      "cinq",
+      "5 lignes",
+      "cinq lignes"
+    ],
+    "explanation": "La r?gle qui sauve : si on ne peut pas ?crire le p?rim?tre en cinq lignes, c'est qu'on ne sait pas encore ce qu'on veut. La fronti?re doit tenir sur une page.",
+    "slideRef": "18",
+    "isExtra": true
+  },
+  {
+    "id": "q106",
+    "num": 106,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "type": "single",
+    "question": "Selon le cours, quel est le bon ordre historique menant ? l'IA agentique ?",
+    "options": [
+      "IA pr?dictive ? IA g?n?rative ? IA agentique",
+      "IA g?n?rative ? IA pr?dictive ? IA agentique",
+      "IA symbolique ? IA agentique ? IA g?n?rative",
+      "IA r?active ? IA g?n?rative ? IA pr?dictive"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wavestone situe l'IA agentique comme succ?dant ? l'IA pr?dictive puis ? l'IA g?n?rative.",
+    "slideRef": "6",
+    "isExtra": false
+  },
+  {
+    "id": "q107",
+    "num": 107,
+    "module": 2,
+    "moduleTitle": "SYST?MES MULTI-AGENTS (SMA), PROPRI?T?S ET COMPARAISONS",
+    "type": "tf",
+    "question": "Dans un SMA, les agents disposent d'une vision globale compl?te du syst?me et d'un contr?le centralis?.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 1,
+    "explanation": "Faux. Les SMA se caract?risent par l'absence de contr?le global, des donn?es d?centralis?es, des calculs asynchrones et des informations/r?solutions de probl?mes limit?es pour chaque agent.",
+    "slideRef": "27",
+    "isExtra": false
+  },
+  {
+    "id": "q108",
+    "num": 108,
+    "module": 2,
+    "moduleTitle": "SYST?MES MULTI-AGENTS (SMA), PROPRI?T?S ET COMPARAISONS",
+    "type": "multi",
+    "question": "Quelles propri?t?s caract?risent un agent intelligent selon le cours ? (plusieurs r?ponses)",
+    "options": [
+      "Autonomie",
+      "R?activit?",
+      "Pro-activit? (prise d'initiative)",
+      "Capacit? sociale (communication/interaction)",
+      "Ex?cution strictement s?quentielle impos?e par un ma?tre"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Un agent intelligent est autonome, r?actif, pro-actif et dot? de capacit? sociale. Il n'est pas d?fini par une ex?cution strictement centralis?e.",
+    "slideRef": "39-43",
+    "isExtra": false
+  },
+  {
+    "id": "q109",
+    "num": 109,
+    "module": 2,
+    "moduleTitle": "SYST?MES MULTI-AGENTS (SMA), PROPRI?T?S ET COMPARAISONS",
+    "type": "fill",
+    "question": "Dans la d?finition formelle d'un SMA, l'ensemble E repr?sente l'__________.",
+    "options": [],
+    "acceptedAnswers": [
+      "environnement",
+      "environment"
+    ],
+    "explanation": "Un SMA est d?fini comme <E, O, A, R, Op> + Lois de l'univers, o? E est l'environnement.",
+    "slideRef": "26",
+    "isExtra": false
+  },
+  {
+    "id": "q110",
+    "num": 110,
+    "module": 2,
+    "moduleTitle": "SYST?MES MULTI-AGENTS (SMA), PROPRI?T?S ET COMPARAISONS",
+    "type": "single",
+    "question": "Quelle diff?rence d?crit le mieux un agent cognitif par rapport ? un agent r?actif ?",
+    "options": [
+      "L'agent cognitif poss?de une repr?sentation explicite, des buts/plans et raisonne ; l'agent r?actif agit par r?gles stimulus-r?ponse",
+      "L'agent cognitif n'a aucune m?moire alors que l'agent r?actif planifie ? long terme (formulation proche mais incorrecte selon le support)",
+      "L'agent r?actif utilise toujours BDI tandis que l'agent cognitif ne communique jamais",
+      "Les deux sont identiques, seule la vitesse d'ex?cution change (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le cours oppose agents cognitifs (repr?sentation explicite, buts, plans, communication ?labor?e) aux agents r?actifs (pas de repr?sentation explicite, comportement stimulus-r?ponse, intelligence pouvant ?merger).",
+    "slideRef": "30-37",
+    "isExtra": false
+  },
+  {
+    "id": "q111",
+    "num": 111,
+    "module": 2,
+    "moduleTitle": "SYST?MES MULTI-AGENTS (SMA), PROPRI?T?S ET COMPARAISONS",
+    "type": "tf",
+    "question": "Une architecture r?active est g?n?ralement plus rapide et fiable pour des situations d'urgence qu'une architecture purement d?lib?rative.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vrai. L'architecture r?active a un temps de r?ponse imm?diat et une grande fiabilit? sur des r?gles connues ; l'architecture d?lib?rative est plus flexible mais plus co?teuse et plus lente.",
+    "slideRef": "31-33",
+    "isExtra": false
+  },
+  {
+    "id": "q112",
+    "num": 112,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES, CYCLE BDI, M?MOIRE, COMMUNICATION ET ALGORITHMES",
+    "type": "single",
+    "question": "Dans l'architecture BDI, que signifie le sigle BDI ?",
+    "options": [
+      "Beliefs, Desires, Intentions",
+      "Behavior, Data, Interface",
+      "Build, Deploy, Integrate",
+      "Base, Decision, Inference"
+    ],
+    "correctIndex": 0,
+    "explanation": "BDI = Beliefs (croyances), Desires (d?sirs/objectifs), Intentions (engagements/plan choisi).",
+    "slideRef": "49-54",
+    "isExtra": false
+  },
+  {
+    "id": "q113",
+    "num": 113,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES, CYCLE BDI, M?MOIRE, COMMUNICATION ET ALGORITHMES",
+    "type": "fill",
+    "question": "Dans le cycle BDI du cours, la mise ? jour des croyances se note B ? __________(P, B).",
+    "options": [],
+    "acceptedAnswers": [
+      "brf",
+      "BRF",
+      "belief revision function"
+    ],
+    "explanation": "Le cycle BDI inclut B ? BRF(P,B) : la Belief Revision Function met ? jour les croyances ? partir des perceptions P.",
+    "slideRef": "54",
+    "isExtra": false
+  },
+  {
+    "id": "q114",
+    "num": 114,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES, CYCLE BDI, M?MOIRE, COMMUNICATION ET ALGORITHMES",
+    "type": "multi",
+    "question": "Quels sont des exemples de strat?gies de coordination cit?s dans le cours ? (plusieurs r?ponses)",
+    "options": [
+      "Auctions (ench?res)",
+      "N?gociation",
+      "Votes",
+      "Planification distribu?e (PDDL/STRIPS)",
+      "Compilation statique du CSS"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Le cours cite ench?res, n?gociation, votes et planification distribu?e comme strat?gies de coordination.",
+    "slideRef": "78-80",
+    "isExtra": false
+  },
+  {
+    "id": "q115",
+    "num": 115,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES, CYCLE BDI, M?MOIRE, COMMUNICATION ET ALGORITHMES",
+    "type": "tf",
+    "question": "Le pattern ReAct alterne raisonnement (Thought) et actions (Action/Observation) dans une boucle.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vrai. ReAct combine reasoning and acting : l'agent r?fl?chit, agit via un outil, observe le r?sultat, puis continue.",
+    "slideRef": "104-107",
+    "isExtra": false
+  },
+  {
+    "id": "q116",
+    "num": 116,
+    "module": 4,
+    "moduleTitle": "SMA AVANC?, M?MOIRE PARTAG?E, CONCURRENCE ET MOD?LES",
+    "type": "single",
+    "question": "? quoi sert un mutex dans un contexte de concurrence ?",
+    "options": [
+      "Garantir qu'une seule ressource critique est acc?d?e ? la fois par un thread/agent",
+      "Acc?l?rer le GPU pour l'inf?rence",
+      "Remplacer la m?moire partag?e par un cache HTTP",
+      "Compresser les prompts avant envoi au LLM"
+    ],
+    "correctIndex": 0,
+    "explanation": "Un mutex (exclusion mutuelle) prot?ge une section critique pour ?viter les acc?s concurrents conflictuels.",
+    "slideRef": "70-73",
+    "isExtra": false
+  },
+  {
+    "id": "q117",
+    "num": 117,
+    "module": 4,
+    "moduleTitle": "SMA AVANC?, M?MOIRE PARTAG?E, CONCURRENCE ET MOD?LES",
+    "type": "tf",
+    "question": "En asynchrone, l'?metteur est prot?g? (il ne bloque pas), mais la responsabilit? de gestion incombe au r?cepteur (file pleine, boucle satur?e).",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vrai. Le cours souligne que l'asynchrone prot?ge l'?metteur, mais la mailbox/boucle c?t? r?cepteur doit ?tre g?r?e (backpressure, saturation).",
+    "slideRef": "65-67",
+    "isExtra": false
+  },
+  {
+    "id": "q118",
+    "num": 118,
+    "module": 4,
+    "moduleTitle": "SMA AVANC?, M?MOIRE PARTAG?E, CONCURRENCE ET MOD?LES",
+    "type": "multi",
+    "question": "Quelles affirmations correspondent au paradigme Acteur vu en cours ? (plusieurs r?ponses)",
+    "options": [
+      "Communication par messages asynchrones",
+      "Mailbox (bo?te aux lettres) par acteur",
+      "Pas de m?moire partag?e mutable entre acteurs",
+      "Un acteur traite les messages via une boucle (event loop/behavior)",
+      "Les acteurs partagent directement les m?mes variables globales sans synchronisation"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Le mod?le Acteur repose sur messages async, mailbox, isolation (pas de m?moire mutable partag?e), et traitement s?quentiel des messages par l'acteur.",
+    "slideRef": "64-67",
+    "isExtra": false
+  },
+  {
+    "id": "q119",
+    "num": 119,
+    "module": 5,
+    "moduleTitle": "M?THODOLOGIE DE D?PLOIEMENT EN 7 ?TAPES ET ?VALUATION",
+    "type": "single",
+    "question": "Quelle est la r?gle d'or 2026 donn?e dans le cours pour RAG vs fine-tuning ?",
+    "options": [
+      "Commencer par le RAG, et n'envisager le fine-tuning que pour un style/format stable ou quand le RAG atteint ses limites",
+      "Toujours fine-tuner d'abord, puis ajouter le RAG si besoin (formulation proche mais incorrecte selon le support)",
+      "Ne jamais utiliser le RAG en entreprise (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Utiliser uniquement du prompting sans donn?es ni ?valuation"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le cours indique : commencer par le RAG ; fine-tuning quand le comportement/format doit ?tre tr?s stable ou quand le RAG montre ses limites. Une approche hybride est souvent pertinente.",
+    "slideRef": "95",
+    "isExtra": false,
+    "takeaway": "R?gle 2026 : commencer par RAG ; FT pour style/format stable ou limites du RAG.",
+    "pitfall": "Fine-tuning n'apporte pas des faits m?tier frais par magie."
+  },
+  {
+    "id": "q120",
+    "num": 120,
+    "module": 5,
+    "moduleTitle": "M?THODOLOGIE DE D?PLOIEMENT EN 7 ?TAPES ET ?VALUATION",
+    "type": "fill",
+    "question": "Le protocole MCP est compar? dans le cours au LSP pour le _____.",
+    "options": [],
+    "acceptedAnswers": [
+      "code",
+      "d?veloppement",
+      "developpement",
+      "dev",
+      "le code"
+    ],
+    "explanation": "Le cours compare MCP ? LSP : de m?me que LSP standardise l'acc?s des IDE au code, MCP standardise l'acc?s des mod?les aux outils/contexte.",
+    "slideRef": "97-98",
+    "isExtra": false
+  },
+  {
+    "id": "q121",
+    "num": 121,
+    "module": 5,
+    "moduleTitle": "M?THODOLOGIE DE D?PLOIEMENT EN 7 ?TAPES ET ?VALUATION",
+    "type": "multi",
+    "question": "Quels ?l?ments font partie des bonnes pratiques de d?ploiement/?valuation vues en cours ? (plusieurs r?ponses)",
+    "options": [
+      "Golden set / jeux de tests",
+      "Stack d'observabilit? (traces, co?ts, latence)",
+      "Kill switch",
+      "Donner un acc?s root non journalis? ? l'agent pour aller plus vite"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Le cours recommande golden set, observabilit? (ex. LangSmith/Langfuse/OpenTelemetry) et kill switch. L'acc?s non contr?l? contredit les garde-fous.",
+    "slideRef": "99-101",
+    "isExtra": false
+  },
+  {
+    "id": "q122",
+    "num": 122,
+    "module": 5,
+    "moduleTitle": "M?THODOLOGIE DE D?PLOIEMENT EN 7 ?TAPES ET ?VALUATION",
+    "type": "tf",
+    "question": "L'?tape 'Mesurer' arrive apr?s le d?ploiement et sert ? suivre qualit?, co?t, latence et s?curit? en continu.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vrai. L'?tape 7 (Mesurer) cl?t la boucle : m?triques, traces, alertes, am?lioration continue.",
+    "slideRef": "99-101",
+    "isExtra": false
+  },
+  {
+    "id": "q123",
+    "num": 123,
+    "module": 6,
+    "moduleTitle": "OUTILS, LANGAGES, PROTOCOLES ET IMPL?MENTATION PRATIQUE (LABS & C)",
+    "type": "single",
+    "question": "Quel r?le joue le MCP (Model Context Protocol) dans un syst?me agentique ?",
+    "options": [
+      "Standardiser la connexion entre un mod?le/agent et des outils ou sources de contexte externes",
+      "Remplacer le mod?le de langage par une base SQL (formulation proche mais incorrecte selon le support)",
+      "Compiler le code C en WebAssembly (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Chiffrer automatiquement toutes les bases de donn?es"
+    ],
+    "correctIndex": 0,
+    "explanation": "MCP standardise la d?couverte et l'appel d'outils/contexte par les mod?les, ? la mani?re d'une interface commune.",
+    "slideRef": "97-98, 115-118",
+    "isExtra": false,
+    "takeaway": "MCP standardise l'acc?s aux outils/contexte.",
+    "pitfall": "MCP != A2A (communication entre agents)."
+  },
+  {
+    "id": "q124",
+    "num": 124,
+    "module": 6,
+    "moduleTitle": "OUTILS, LANGAGES, PROTOCOLES ET IMPL?MENTATION PRATIQUE (LABS & C)",
+    "type": "tf",
+    "question": "JSON-RPC est utilis? comme m?canisme d'?change de messages dans les exemples/protocoles vus autour des outils/MCP.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vrai. Les ?changes MCP s'appuient sur des messages structur?s (JSON-RPC) pour les appels/outils/r?ponses.",
+    "slideRef": "118-121",
+    "isExtra": false
+  },
+  {
+    "id": "q125",
+    "num": 125,
+    "module": 6,
+    "moduleTitle": "OUTILS, LANGAGES, PROTOCOLES ET IMPL?MENTATION PRATIQUE (LABS & C)",
+    "type": "multi",
+    "question": "Quels ?l?ments sont typiquement associ?s aux labs/outils du cours ? (plusieurs r?ponses)",
+    "options": [
+      "LangGraph / graphes d'?tats pour orchestrer des agents",
+      "A2A pour l'interop?rabilit? agent-?-agent",
+      "MCP pour exposer des outils",
+      "Un tableur hors ligne sans aucune int?gration comme unique architecture cible"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Le cours mentionne des frameworks/orchestrateurs (LangGraph, etc.), A2A et MCP. Un tableur isol? n'est pas l'architecture agentique ?tudi?e.",
+    "slideRef": "110-124",
+    "isExtra": false
+  },
+  {
+    "id": "q126",
+    "num": 126,
+    "module": 6,
+    "moduleTitle": "OUTILS, LANGAGES, PROTOCOLES ET IMPL?MENTATION PRATIQUE (LABS & C)",
+    "type": "fill",
+    "question": "Dans un syst?me multi-agents, le protocole A2A sert ? la communication _____ ? _____.",
+    "options": [],
+    "acceptedAnswers": [
+      "agent a agent",
+      "agent ? agent",
+      "d'agent a agent",
+      "d'agent ? agent",
+      "agent-agent"
+    ],
+    "explanation": "A2A (Agent-to-Agent) vise l'interop?rabilit? et la communication entre agents.",
+    "slideRef": "116-118",
+    "isExtra": false
+  },
+  {
+    "id": "q127",
+    "num": 127,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "type": "single",
+    "question": "Dans le sch?ma ? Comprendre les agents IA ?, quel ?l?ment joue le r?le central de raisonnement/orchestration ?",
+    "options": [
+      "Le mod?le de langage (LLM)",
+      "Le pare-feu r?seau",
+      "La base SQL transactionnelle",
+      "Le capteur IoT"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le sch?ma place le mod?le de langage au centre, connect? ? la m?moire ? long terme, aux outils externes et ? l'acc?s aux connaissances.",
+    "slideRef": "1",
+    "isExtra": false,
+    "takeaway": "Le LLM est le moteur de raisonnement, mais il a besoin de m?moire, d'outils et de connaissances pour agir utilement.",
+    "pitfall": "Ne pas confondre le LLM (centre) avec les composants p?riph?riques (m?moire/outils/connaissances)."
+  },
+  {
+    "id": "q128",
+    "num": 128,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "type": "tf",
+    "question": "Selon le cours, un agent IA en entreprise peut ?tre d?ploy? sans garde-fous tant que le mod?le est performant.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 1,
+    "explanation": "Faux. Le d?ploiement exige cadrage, garde-fous, gouvernance des donn?es et conformit? (CNIL/ANSSI/AI Act) d?s la conception.",
+    "slideRef": "6,18-23",
+    "isExtra": false,
+    "takeaway": "La performance du mod?le ne remplace jamais les garde-fous organisationnels et techniques.",
+    "pitfall": "Un bon score de d?mo ne prouve pas la s?curit? en production."
+  },
+  {
+    "id": "q129",
+    "num": 129,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "type": "multi",
+    "question": "Quelles affirmations correspondent au garde-fou ? Humain dans la boucle ? ? (plusieurs r?ponses)",
+    "options": [
+      "D?finir qui valide les sorties ? risque",
+      "Pr?voir une proc?dure en moins de deux heures en cas d'erreur sur un dossier important",
+      "Laisser l'agent d?cider seul des actions engageantes sans responsable",
+      "Documenter la proc?dure d'escalade/handover"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Le garde-fou 4 impose un responsable clair, un d?lai de r?action et une proc?dure d'escalade/handover test?e.",
+    "slideRef": "21",
+    "isExtra": false,
+    "takeaway": "Human-in-the-loop = responsabilit? humaine explicite + proc?dure de repli.",
+    "pitfall": "? On verra ? l'usage ? est justement l'anti-pattern signal? par le cours."
+  },
+  {
+    "id": "q130",
+    "num": 130,
+    "module": 1,
+    "moduleTitle": "FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE",
+    "type": "fill",
+    "question": "Compl?te : en entreprise, les actions d'un agent doivent ?tre journalis?es, tra?ables et ________.",
+    "options": [],
+    "acceptedAnswers": [
+      "auditables",
+      "auditable"
+    ],
+    "explanation": "Le 3e attribut fondamental est la tra?abilit? des actions : enregistr?es, journalis?es et auditables.",
+    "slideRef": "10",
+    "isExtra": false,
+    "takeaway": "Tra?abilit? = enregistrer + journaliser + pouvoir auditer.",
+    "pitfall": "Des logs incomplets emp?chent de prouver le comportement de l'agent en cas d'incident."
+  },
+  {
+    "id": "q131",
+    "num": 131,
+    "module": 2,
+    "moduleTitle": "SYST?MES MULTI-AGENTS (SMA), PROPRI?T?S ET COMPARAISONS",
+    "type": "single",
+    "question": "Dans la d?finition formelle <E, O, A, R, Op>, que repr?sente Op ?",
+    "options": [
+      "L'ensemble des op?rations permettant aux agents de percevoir, produire, consommer, transformer et manipuler les objets",
+      "L'ensemble des objectifs politiques de l'entreprise",
+      "Les op?rateurs humains de supervision uniquement (formulation proche mais incorrecte selon le support)",
+      "Le protocole r?seau utilis? par Internet (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Op d?signe les op?rations de perception/manipulation sur les objets de l'environnement ; les lois de l'univers d?crivent la r?action du monde ? ces op?rations.",
+    "slideRef": "26",
+    "isExtra": false,
+    "takeaway": "E=environnement, O=objets passifs, A=agents actifs, R=relations, Op=op?rations.",
+    "pitfall": "Ne pas confondre Op (op?rations) avec les lois de l'univers (dynamique/r?action du syst?me)."
+  },
+  {
+    "id": "q132",
+    "num": 132,
+    "module": 2,
+    "moduleTitle": "SYST?MES MULTI-AGENTS (SMA), PROPRI?T?S ET COMPARAISONS",
+    "type": "tf",
+    "question": "Un syst?me multi-agent implique n?cessairement que chaque agent poss?de une repr?sentation compl?te de tout l'environnement.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 1,
+    "explanation": "Faux. Les SMA supposent au contraire des informations limit?es, une vision locale et une r?solution de probl?mes distribu?e.",
+    "slideRef": "27",
+    "isExtra": false,
+    "takeaway": "Vision locale + coordination = comportement global.",
+    "pitfall": "L'intelligence collective n'exige pas une omniscience individuelle."
+  },
+  {
+    "id": "q133",
+    "num": 133,
+    "module": 2,
+    "moduleTitle": "SYST?MES MULTI-AGENTS (SMA), PROPRI?T?S ET COMPARAISONS",
+    "type": "multi",
+    "question": "Quels exemples illustrent des syst?mes distribu?s/ouverts/complexes vus en cours ? (plusieurs r?ponses)",
+    "options": [
+      "March? en ligne avec acheteurs/vendeurs/entremetteur",
+      "Flotte de VTC coordonn?e g?ographiquement",
+      "Feux tricolores adaptatifs coop?rant localement",
+      "Un seul script central sans interaction ni environnement"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Le cours utilise le march? en ligne (syst?me ouvert), la flotte VTC/usine/crise (distribution), et les feux tricolores/essaims (syst?mes complexes).",
+    "slideRef": "44-47",
+    "isExtra": false,
+    "takeaway": "Le bon type de SMA d?pend de la nature du probl?me (ouvert, distribu?, complexe, legacy).",
+    "pitfall": "Un SMA n'est pas juste \"plusieurs programmes\" : il faut environnement, interactions et autonomie."
+  },
+  {
+    "id": "q134",
+    "num": 134,
+    "module": 2,
+    "moduleTitle": "SYST?MES MULTI-AGENTS (SMA), PROPRI?T?S ET COMPARAISONS",
+    "type": "fill",
+    "question": "Dans un SMA, les objets sont passifs tandis que les ______ sont les entit?s actives.",
+    "options": [],
+    "acceptedAnswers": [
+      "agents",
+      "agent"
+    ],
+    "explanation": "La d?finition formelle distingue O (objets passifs situ?s) et A (agents actifs).",
+    "slideRef": "26",
+    "isExtra": false,
+    "takeaway": "O = passif, A = actif.",
+    "pitfall": "C'est un pi?ge de d?finition tr?s fr?quent."
+  },
+  {
+    "id": "q135",
+    "num": 135,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES, CYCLE BDI, M?MOIRE, COMMUNICATION ET ALGORITHMES",
+    "type": "single",
+    "question": "Quel encha?nement correspond au cycle BDI pr?sent? ?",
+    "options": [
+      "Percevoir ? mettre ? jour les croyances ? g?n?rer des d?sirs/options ? filtrer une intention ? agir/planifier",
+      "Agir ? supprimer les croyances ? geler les objectifs ? red?marrer",
+      "Percevoir ? compiler ? d?ployer ? monitorer (formulation proche mais incorrecte selon le support)",
+      "Collecter ? chiffrer ? stocker ? archiver (ce choix ne correspond pas au m?canisme d?crit par le cours)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le cycle BDI met ? jour les croyances (BRF), d?rive les d?sirs/options, s?lectionne une intention puis ex?cute un plan/action.",
+    "slideRef": "54",
+    "isExtra": false,
+    "takeaway": "BDI = une boucle de d?cision : belief update puis choix d'intention puis action.",
+    "pitfall": "Ne pas confondre BDI (architecture cognitive) avec la m?thode de d?ploiement en 7 ?tapes."
+  },
+  {
+    "id": "q136",
+    "num": 136,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES, CYCLE BDI, M?MOIRE, COMMUNICATION ET ALGORITHMES",
+    "type": "tf",
+    "question": "Dans un tableau noir (blackboard), les agents coop?rent en lisant/?crivant sur un espace partag? de r?solution.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vrai. Le tableau noir est un mod?le de coordination o? des agents sp?cialistes contribuent via un espace commun.",
+    "slideRef": "55-60",
+    "isExtra": false,
+    "takeaway": "Blackboard = coordination indirecte via espace partag?.",
+    "pitfall": "Ce n'est pas la m?me chose que du message passing point-?-point."
+  },
+  {
+    "id": "q137",
+    "num": 137,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES, CYCLE BDI, M?MOIRE, COMMUNICATION ET ALGORITHMES",
+    "type": "multi",
+    "question": "Quels m?canismes de communication/coordination multi-agents sont cit?s dans le cours ? (plusieurs r?ponses)",
+    "options": [
+      "Message passing",
+      "Publish/Subscribe",
+      "Tableau noir",
+      "Speech acts (KQML/FIPA-ACL)",
+      "DMA direct vers le BIOS"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Le cours couvre plusieurs modes : messages, publish/subscribe, tableau noir, actes de langage agent (KQML/FIPA-ACL), etc.",
+    "slideRef": "55-63,78-80",
+    "isExtra": false,
+    "takeaway": "Choisir le m?canisme selon couplage, scalabilit? et besoin de coordination.",
+    "pitfall": "Confondre un protocole agent (FIPA-ACL) avec un protocole bas niveau mat?riel."
+  },
+  {
+    "id": "q138",
+    "num": 138,
+    "module": 3,
+    "moduleTitle": "ARCHITECTURES, CYCLE BDI, M?MOIRE, COMMUNICATION ET ALGORITHMES",
+    "type": "fill",
+    "question": "Dans ReAct, l'agent alterne Thought, Action et ________.",
+    "options": [],
+    "acceptedAnswers": [
+      "observation",
+      "observations"
+    ],
+    "explanation": "Le pattern ReAct alterne raisonnement (Thought), action (Action) et observation du r?sultat (Observation).",
+    "slideRef": "104-107",
+    "isExtra": false,
+    "takeaway": "ReAct = raisonner ? agir ? observer ? r?p?ter.",
+    "pitfall": "Sans observation, l'agent ne peut pas corriger sa trajectoire."
+  },
+  {
+    "id": "q139",
+    "num": 139,
+    "module": 4,
+    "moduleTitle": "SMA AVANC?, M?MOIRE PARTAG?E, CONCURRENCE ET MOD?LES",
+    "type": "single",
+    "question": "Lequel de ces probl?mes d?crit une situation de deadlock (interblocage) ?",
+    "options": [
+      "Deux agents attendent chacun une ressource d?tenue par l'autre et aucun ne progresse",
+      "Un agent re?oit trop de messages mais continue de r?pondre",
+      "Un agent termine plus vite que pr?vu",
+      "Un message est dupliqu? mais trait? une seule fois"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le deadlock est un blocage circulaire : chaque processus/agent attend une ressource tenue par un autre.",
+    "slideRef": "70-73",
+    "isExtra": false,
+    "takeaway": "Deadlock = attente circulaire + blocage total.",
+    "pitfall": "Ne pas confondre deadlock (blocage) avec famine (privation prolong?e)."
+  },
+  {
+    "id": "q140",
+    "num": 140,
+    "module": 4,
+    "moduleTitle": "SMA AVANC?, M?MOIRE PARTAG?E, CONCURRENCE ET MOD?LES",
+    "type": "tf",
+    "question": "Une famine (starvation) signifie qu'un agent n'obtient jamais l'acc?s ? une ressource, m?me si le syst?me continue globalement de fonctionner.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vrai. Contrairement au deadlock, le syst?me peut avancer, mais un agent est injustement priv? de ressource.",
+    "slideRef": "70-73",
+    "isExtra": false,
+    "takeaway": "Famine = injustice d'ordonnancement / acc?s.",
+    "pitfall": "Un syst?me 'qui tourne' peut quand m?me ?tre injuste."
+  },
+  {
+    "id": "q141",
+    "num": 141,
+    "module": 4,
+    "moduleTitle": "SMA AVANC?, M?MOIRE PARTAG?E, CONCURRENCE ET MOD?LES",
+    "type": "multi",
+    "question": "Quels m?canismes servent ? g?rer la concurrence/coordination d'acc?s aux ressources ? (plusieurs r?ponses)",
+    "options": [
+      "Mutex",
+      "S?maphore",
+      "Barri?re de synchronisation",
+      "Copier-coller le prompt dans un fichier texte"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Mutex, s?maphores et barri?res sont des m?canismes classiques de synchronisation/concurrence.",
+    "slideRef": "70-73",
+    "isExtra": false,
+    "takeaway": "Mutex = 1 acc?s ; s?maphore = N acc?s ; barri?re = rendez-vous de threads/agents.",
+    "pitfall": "Choisir le mauvais primitive peut cr?er deadlock ou famine."
+  },
+  {
+    "id": "q142",
+    "num": 142,
+    "module": 4,
+    "moduleTitle": "SMA AVANC?, M?MOIRE PARTAG?E, CONCURRENCE ET MOD?LES",
+    "type": "fill",
+    "question": "Dans le mod?le Acteur, la file de messages d'un agent est appel?e ________.",
+    "options": [],
+    "acceptedAnswers": [
+      "mailbox",
+      "boite aux lettres",
+      "bo?te aux lettres",
+      "message queue"
+    ],
+    "explanation": "Chaque acteur poss?de une mailbox (file de messages) et traite les messages via sa boucle de traitement.",
+    "slideRef": "64-67",
+    "isExtra": false,
+    "takeaway": "Acteur = isolation + mailbox + messages asynchrones.",
+    "pitfall": "La mailbox n'implique pas un acc?s direct ? la m?moire d'un autre acteur."
+  },
+  {
+    "id": "q143",
+    "num": 143,
+    "module": 5,
+    "moduleTitle": "M?THODOLOGIE DE D?PLOIEMENT EN 7 ?TAPES ET ?VALUATION",
+    "type": "single",
+    "question": "Quel est le bon ordre des 7 ?tapes de d?ploiement d'un agent ?",
+    "options": [
+      "Cadrer ? Cartographier ? Choisir le LLM ? RAG/FT/Hybride ? Outils & int?grations via MCP ? D?ployer ? Mesurer",
+      "Choisir le LLM ? D?ployer ? Cadrer ? Mesurer ? MCP ? RAG ? Cartographier",
+      "RAG ? Fine-tuning ? Prompting ? Docker ? KPI ? RGPD ? Fin",
+      "Mesurer ? D?ployer ? Cadrer ? Choisir le LLM ? Cartographier ? MCP ? RAG"
+    ],
+    "correctIndex": 0,
+    "explanation": "La m?thode suit 7 ?tapes dans l'ordre : cadrage, cartographie, choix du LLM, strat?gie donn?es (RAG/FT/hybride), outils MCP, d?ploiement, mesure.",
+    "slideRef": "81-101",
+    "isExtra": false,
+    "takeaway": "Le cadrage vient avant le choix technique ; la mesure ferme la boucle.",
+    "pitfall": "Commencer par le mod?le/outillage sans cadrage m?ne souvent ? un POC non industrialisable."
+  },
+  {
+    "id": "q144",
+    "num": 144,
+    "module": 5,
+    "moduleTitle": "M?THODOLOGIE DE D?PLOIEMENT EN 7 ?TAPES ET ?VALUATION",
+    "type": "tf",
+    "question": "Un golden set sert ? ?valuer un agent sur un jeu de cas repr?sentatifs, y compris des cas pi?ges.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vrai. L'?valuation avant production doit inclure des cas r?els anonymis?s, ambigu?t?s, hors p?rim?tre et cas pi?ges.",
+    "slideRef": "20,99-101",
+    "isExtra": false,
+    "takeaway": "Golden set = base de tests de non-r?gression pour l'agent.",
+    "pitfall": "Tester uniquement 3 exemples ? propres ? donne une fausse confiance."
+  },
+  {
+    "id": "q145",
+    "num": 145,
+    "module": 5,
+    "moduleTitle": "M?THODOLOGIE DE D?PLOIEMENT EN 7 ?TAPES ET ?VALUATION",
+    "type": "multi",
+    "question": "Quels choix rel?vent de l'?tape ? RAG, fine-tuning ou hybride ? ? (plusieurs r?ponses)",
+    "options": [
+      "Utiliser un RAG pour des connaissances fra?ches et tra?ables",
+      "Fine-tuner pour stabiliser un style/format de sortie",
+      "Combiner RAG et fine-tuning dans une approche hybride",
+      "Choisir la couleur du logo de l'application"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "L'?tape 4 arbitre la strat?gie de connaissance/comportement : RAG, fine-tuning ou hybride selon besoin.",
+    "slideRef": "95-96",
+    "isExtra": false,
+    "takeaway": "RAG = connaissance externe tra?able ; FT = comportement/style ; hybride = fr?quent.",
+    "pitfall": "Le fine-tuning n'est pas une source fiable de v?rit? m?tier ? jour."
+  },
+  {
+    "id": "q146",
+    "num": 146,
+    "module": 5,
+    "moduleTitle": "M?THODOLOGIE DE D?PLOIEMENT EN 7 ?TAPES ET ?VALUATION",
+    "type": "fill",
+    "question": "Un ________ permet de couper rapidement un agent en cas de d?rive en production.",
+    "options": [],
+    "acceptedAnswers": [
+      "kill switch",
+      "killswitch",
+      "kill-switch"
+    ],
+    "explanation": "Le cours recommande un kill switch pour stopper l'agent en cas de comportement dangereux ou d?rive.",
+    "slideRef": "99-101",
+    "isExtra": false,
+    "takeaway": "Kill switch = m?canisme d'arr?t d'urgence.",
+    "pitfall": "Sans arr?t d'urgence, un incident agentique peut s'amplifier rapidement."
+  },
+  {
+    "id": "q147",
+    "num": 147,
+    "module": 6,
+    "moduleTitle": "OUTILS, LANGAGES, PROTOCOLES ET IMPL?MENTATION PRATIQUE (LABS & C)",
+    "type": "single",
+    "question": "Quel ?nonc? d?crit le mieux A2A ?",
+    "options": [
+      "Un protocole/approche d'interop?rabilit? pour faire communiquer des agents entre eux",
+      "Un format de compression d'images (ce choix ne correspond pas au m?canisme d?crit par le cours)",
+      "Une m?thode de fine-tuning de LLM (formulation proche mais incorrecte selon le support)",
+      "Un type de base de donn?es relationnelle"
+    ],
+    "correctIndex": 0,
+    "explanation": "A2A (Agent-to-Agent) vise la communication et l'interop?rabilit? entre agents.",
+    "slideRef": "116-118",
+    "isExtra": false,
+    "takeaway": "A2A = agent ? agent ; MCP = agent/mod?le ? outils/contexte.",
+    "pitfall": "Ne pas confondre A2A avec MCP."
+  },
+  {
+    "id": "q148",
+    "num": 148,
+    "module": 6,
+    "moduleTitle": "OUTILS, LANGAGES, PROTOCOLES ET IMPL?MENTATION PRATIQUE (LABS & C)",
+    "type": "tf",
+    "question": "MCP standardise la mani?re dont un mod?le d?couvre et appelle des outils externes.",
+    "options": [
+      "Vrai",
+      "Faux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vrai. Le cours pr?sente MCP comme une standardisation de l'acc?s aux outils/contexte, compar?e ? LSP pour le code.",
+    "slideRef": "97-98",
+    "isExtra": false,
+    "takeaway": "MCP r?duit le co?t d'int?gration N?M entre mod?les et outils.",
+    "pitfall": "MCP ne garantit pas ? lui seul la pertinence m?tier des r?ponses."
+  },
+  {
+    "id": "q149",
+    "num": 149,
+    "module": 6,
+    "moduleTitle": "OUTILS, LANGAGES, PROTOCOLES ET IMPL?MENTATION PRATIQUE (LABS & C)",
+    "type": "multi",
+    "question": "Quels ?l?ments sont coh?rents avec une architecture agentique outill?e vue en cours/labs ? (plusieurs r?ponses)",
+    "options": [
+      "Serveur MCP exposant des outils",
+      "Orchestrateur/graph d'?tats (ex. LangGraph)",
+      "Logs/tra?abilit? des actions",
+      "Acc?s root sans authentification ni journalisation"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Une architecture s?rieuse combine outils expos?s proprement, orchestration, et observabilit?/tra?abilit?. Un acc?s root non journalis? contredit les garde-fous.",
+    "slideRef": "97-101,110-124",
+    "isExtra": false,
+    "takeaway": "Outillage + orchestration + observabilit? = socle agentique exploitable.",
+    "pitfall": "L'absence de logs rend l'audit impossible."
+  },
+  {
+    "id": "q150",
+    "num": 150,
+    "module": 6,
+    "moduleTitle": "OUTILS, LANGAGES, PROTOCOLES ET IMPL?MENTATION PRATIQUE (LABS & C)",
+    "type": "fill",
+    "question": "MCP est souvent compar? ? ______, mais pour les outils/contexte des mod?les.",
+    "options": [],
+    "acceptedAnswers": [
+      "lsp",
+      "language server protocol"
+    ],
+    "explanation": "Le cours compare MCP ? LSP : LSP standardise l'acc?s des IDE au code, MCP standardise l'acc?s des mod?les aux outils/contexte.",
+    "slideRef": "97-98",
+    "isExtra": false,
+    "takeaway": "Analogie utile : LSP ? code / MCP ? outils-contexte.",
+    "pitfall": "Analogie ne veut pas dire identique : les objets standardis?s sont diff?rents."
+  }
+]

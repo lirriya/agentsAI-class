@@ -1,0 +1,669 @@
+================================================================================
+QCM COMPLET DE RÉVISION — AGENTS IA & SYSTÈMES MULTI-AGENTS (L3 INFORMATIQUE)
+Couverture 100 % du support de cours (124 diapositives) — 90 Questions + Corrigé
+================================================================================
+
+--------------------------------------------------------------------------------
+MODULE 1 : FONDEMENTS, IA AGENTIQUE ET GARDE-FOUS EN ENTREPRISE (Q1 – Q15)
+--------------------------------------------------------------------------------
+
+Q1. Sur le schéma introductif « Comprendre les agents IA », quels sont les quatre composants représentés autour du cerveau central ?
+A) Modèle de langage, mémoire à long terme, outils externes, accès aux connaissances
+B) Capteurs physiques, base vectorielle, pare-feu, interface vocale
+C) Algorithme génétique, mémoire cache, compilateur, moteur de règles
+D) Système expert, base SQL, réseau de neurones, superviseur humain
+
+Q2. Dans la pyramide « 7 Layers of AI », quelle affirmation distingue correctement la couche 5 (Generative AI), la couche 6 (Agentic AI) et la couche 7 (AGI) ?
+A) La couche 5 agit et planifie ; la couche 6 crée uniquement du contenu ; la couche 7 est déjà déployée en entreprise
+B) La couche 5 crée sans analyser (creates, not analyzes) ; la couche 6 agit, planifie et exécute (acts, plans, executes) ; la couche 7 n'est pas encore atteinte (not here yet)
+C) La couche 5 correspond aux règles des années 1950 ; la couche 6 au Deep Learning ; la couche 7 aux agents conversationnels
+D) La couche 6 regroupe uniquement les robots physiques, tandis que ChatGPT, Claude et Gemini appartiennent à la couche 4
+
+Q3. D'après le cabinet de conseil français Wavestone (2025), quelle succession historique d'ères technologiques aboutit à l'IA agentique, et quels cadres réglementaires sont cités dès la conception ?
+A) IA symbolique -> IA quantique -> IA agentique ; cadres : ISO 27001, PCI-DSS, HIPAA
+B) IA prédictive -> IA générative -> IA agentique ; cadres : CNIL, ANSSI, AI Act
+C) IA réactive -> IA cognitive -> IA générale ; cadres : RGPD, DMA, DSA
+D) Machine Learning -> Big Data -> IA agentique ; cadres : IEEE, W3C, NIST
+
+Q4. Comment le cabinet Wavestone définit-il la notion d'« agentivité » ?
+A) La capacité d'un modèle à générer du texte sans hallucination à partir d'une base statique
+B) La capacité d'initiative permettant à des systèmes intégrés d'interagir de manière autonome au sein d'environnements complexes jusqu'à l'atteinte d'un objectif global
+C) L'obligation légale d'associer un délégué à la protection des données (DPO) à chaque requête utilisateur
+D) La vitesse d'inférence d'un grand modèle de langage mesurée en tokens par seconde
+
+Q5. Quelle différence fondamentale oppose un Assistant IA à un Agent IA selon le cours ?
+A) L'assistant IA agit directement dans le CRM sans validation, tandis que l'agent IA se contente de répondre à des FAQ
+B) L'assistant IA se limite à des suggestions et nécessite l'utilisateur pour le guider, tandis que l'agent IA exécute directement les tâches et orchestre les processus métiers
+C) L'assistant IA utilise un LLM, alors que l'agent IA repose exclusivement sur des arbres de décision des années 1950
+D) L'assistant IA est toujours multi-agents, alors que l'agent IA est toujours mono-agent
+
+Q6. Quels sont les trois attributs fondamentaux qui caractérisent un agent IA en entreprise ?
+A) Une liberté totale, une absence de logs et un apprentissage non supervisé continu
+B) Une autonomie encadrée, un objectif explicite (formalisé via SLA ou règles de décision) et la traçabilité des actions (journalisées et auditables)
+C) Un hébergement sur cloud public, une interface vocale et une architecture fermée
+D) Une exécution synchrone, une mémoire exclusivement à court terme et une absence de règles de sortie
+
+Q7. En entreprise, comment la fiabilité et la gestion des erreurs d'un agent IA sont-elles assurées au quotidien ?
+A) En supprimant toute intervention humaine afin d'éviter de ralentir les flux
+B) Par des tests unitaires, des règles de sortie définies et des dispositifs de reprise avec intervention humaine (handover) lorsqu'une défaillance survient
+C) En autorisant l'agent à modifier lui-même ses propres habilitations et seuils de décision
+D) En redémarrant automatiquement le serveur ERP à chaque erreur détectée
+
+Q8. Quelle affirmation décrit le mieux un « Chatbot scripté » par opposition à un « Chatbot IA » et un « Agent IA » ?
+A) Il comprend le langage naturel mais reste passif
+B) Il prend des initiatives et met à jour le CRM en temps réel
+C) Il suit un script et une base de connaissances structurée (FAQ), a des réponses limitées, dépend de la modélisation des intentions (intents) et n'interagit pas avec les outils métiers
+D) Il orchestre plusieurs agents spécialisés pour la vérification réglementaire
+
+Q9. Dans la « Pyramide de l'agent IA » (slide Résumé), quel est l'ordre exact des quatre strates, de la base vers le sommet ?
+A) Interface intuitive -> Accès aux données -> Automatisation des flux de travail -> Modèle de langage
+B) Modèle de langage -> Automatisation des flux de travail -> Accès aux données -> Interface intuitive
+C) Accès aux données -> Modèle de langage -> Interface intuitive -> Automatisation des flux de travail
+D) Automatisation des flux de travail -> Interface intuitive -> Modèle de langage -> Accès aux données
+
+Q10. Concernant le 1er garde-fou (« Périmètre étroit »), quelle est « la règle qui sauve » énoncée dans le cours ?
+A) Si le périmètre ne tient pas sur une présentation de 20 diapositives, le projet est sous-dimensionné
+B) Si on ne peut pas écrire le périmètre en cinq lignes, c'est qu'on ne sait pas encore ce qu'on veut : on ne lance pas (la frontière doit tenir sur une page)
+C) Un agent doit toujours être autorisé à envoyer des emails au nom de l'entreprise sans relecture pour prouver son autonomie
+D) Il faut d'abord déployer un agent généraliste qui « fait tout », puis restreindre son périmètre en production
+
+Q11. Concernant le 2e garde-fou (« Sources traçables »), que se passe-t-il en l'absence d'un RAG (Retrieval-Augmented Generation) propre ou d'une base interne tenue à jour ?
+A) L'agent refuse systématiquement de répondre et déclenche un handover
+B) L'agent bascule automatiquement en mode déterministe sans utiliser le LLM
+C) On hérite de toutes les hallucinations du modèle et on n'a aucun moyen de prouver l'origine d'une réponse (rédhibitoire en juridique, RH, santé)
+D) Les données sensibles sont automatiquement chiffrées avant d'être envoyées sur le cloud public
+
+Q12. Concernant le 3e garde-fou (« Évaluation avant production »), quelle règle s'applique au taux d'échec accepté ?
+A) Il doit impérativement être fixé à 0 % avant toute mise en production
+B) Il faut définir un taux d'échec accepté (par exemple 5 % ou 10 %, jamais zéro) associé à une procédure de repli (escalade humaine, message d'attente, refus poli)
+C) Il suffit de réussir un POC sur trois exemples soignés devant la direction
+D) Le taux d'échec n'est mesuré qu'après six mois d'utilisation en production
+
+Q13. Quelle question test doit être posée en réunion pour valider le 4e garde-fou (« Humain dans la boucle ») ?
+A) « Quel fournisseur cloud offre le coût par million de tokens le plus bas ? »
+B) « Si l'agent se trompe demain matin sur un client stratégique, qui est réveillé ou alerté, et que fait-on en moins de deux heures ? »
+C) « Combien de développeurs faut-il pour réécrire le code COBOL en Python ? »
+D) « Le modèle utilisé est-il open source sous licence MIT ? »
+
+Q14. Concernant le 5e garde-fou (« Journalisation »), quelle affirmation est FAUSSE ?
+A) Il faut enregistrer qui a demandé quoi, quand, avec quelle version du prompt et du modèle
+B) Un bon log d'agent IA ressemble à un journal de bord : daté, signé, archivé
+C) La journalisation est indispensable côté RH, juridique et conformité pour démontrer le comportement de l'agent en cas d'audit
+D) Ces cinq garde-fous suffisent à remplacer le DPO (délégué à la protection des données) et la direction juridique
+
+Q15. Quelles contraintes techniques et réglementaires s'appliquent aux agents conversationnels outillés et aux SMA selon les slides 19 à 22 ?
+A) Les agents conversationnels outillés s'intègrent via VoIP et ITSM, doivent respecter le principe « Chaque agent sa clé » (accès limité, pas de données sensibles sur cloud public), et les SMA doivent respecter l'AI Act (144 pages, 112 articles, 13 annexes)
+B) Les agents conversationnels outillés ont tous un accès administrateur global aux bases Paie, Crédit et Clients
+C) L'AI Act est une recommandation facultative de 12 pages qui ne s'applique pas aux systèmes multi-agents
+D) Les SMA interdisent l'usage d'un « Agent de contrôle » dédié à la réglementation
+
+
+--------------------------------------------------------------------------------
+MODULE 2 : SYSTÈMES MULTI-AGENTS (SMA), PROPRIÉTÉS ET COMPARAISONS (Q16 – Q30)
+--------------------------------------------------------------------------------
+
+Q16. Quelles sont les quatre fonctions remplies en permanence par les agents intelligents dans le cycle de l'IA agentique ?
+A) Compiler, Exécuter, Déboguer, Archiver
+B) Percevoir (collecte de données), Raisonner (analyse et stratégie), Agir (exécution des décisions), Apprendre (optimisation continue)
+C) Indexer, Vectoriser, Générer, Valider
+D) Écouter, Traduire, Résumer, Répondre
+
+Q17. Dans la définition formelle d'un système multi-agents <E, O, A, R, Op> + Lois de l'univers, quelle est la distinction exacte entre les objets O et les agents A ?
+A) Les objets O sont les entités actives qui prennent des décisions ; les agents A sont passifs
+B) Les objets O sont situés et passifs (ils peuvent être perçus, créés, détruits et modifiés par les agents), tandis que les agents A représentent les entités actives du système
+C) Les objets O et les agents A sont tous deux passifs et uniquement modifiés par l'environnement E
+D) L'ensemble R désigne les règles d'inhibition et Op les objectifs globaux de l'entreprise
+
+Q18. Quelles sont les quatre caractéristiques fondamentales des Systèmes Multi-Agents (SMA) présentées sur le schéma « Caractéristiques des SMA » ?
+A) Contrôle centralisé unique, données centralisées, calculs synchrones, vision omnisciente
+B) Informations et résolutions de problèmes limitées, pas de contrôle global, données décentralisées, calculs asynchrones
+C) Mémoire infinie, exécution séquentielle stricte, absence de communication, homogénéité obligatoire
+D) Déterminisme absolu, base de règles unique, latence nulle, supervision humaine permanente
+
+Q19. Dans la grille d'analyse d'un SMA (« Caractéristiques de différenciation des SMA »), quels sont les trois grands axes dont l'interaction produit des comportements émergents ?
+A) Modèle, Prompt, Température
+B) Agents, Interactions, Environnement
+C) Capteurs, Actionneurs, Base de données
+D) Perception, Raisonnement, Journalisation
+
+Q20. Quelles sont les cinq propriétés clés d'un agent intelligent présentées dans le cours ?
+A) Autonomie, Réactivité, Communication, Aptitude sociale, Pro-activité
+B) Déterminisme, Rapidité, Centralisation, Passivité, Rigidité
+C) Quantification, Vectorisation, Fine-tuning, Routage, Journalisation
+D) Sérialisation, Compilation, Virtualisation, Chiffrement, Indexation
+
+Q21. Au sein de la propriété « Aptitude sociale », comment le cours distingue-t-il la coopération de la compétition ?
+A) La coopération repose sur un objectif commun ; la compétition repose sur des objectifs opposés ou des ressources limitées
+B) La coopération n'existe qu'entre humains ; la compétition n'existe qu'entre agents réactifs
+C) La coopération implique un contrôle centralisé ; la compétition interdit toute communication
+D) Les deux notions sont strictement synonymes dans les systèmes multi-agents
+
+Q22. Dans l'étude de cas « Un agenda électronique est-il un agent intelligent ? », quel diagnostic exact est posé ?
+A) Il est réactif (oui), pro-actif (oui) et autonome (oui)
+B) Il est réactif (oui, il informe le manager lors d'une modification), mais il n'est ni pro-actif (non, pas d'alerte sans rappel explicite) ni autonome (non, décisions programmées sans raisonnement ni planification)
+C) Il n'est ni réactif, ni pro-actif, ni autonome
+D) Il est autonome et pro-actif, mais totalement dépourvu de réactivité
+
+Q23. Dans un système ouvert (exemple d'eBay ou Amazon Marketplace), quel rôle jouent l'« Entremetteur » (Broker) et l'« Annuaire » (Pages Jaunes) ?
+A) Ils bloquent l'entrée de tout nouvel agent vendeur sans validation manuelle sous 48h
+B) Les nouveaux agents s'inscrivent dans l'annuaire pour déclarer leurs services, et l'entremetteur les associe dynamiquement aux acheteurs avant négociation/appels d'offres
+C) Ils centralisent toutes les transactions financières sur un serveur COBOL unique
+D) Ils imposent un prix fixe unique afin d'empêcher toute négociation automatisée
+
+Q24. Quelle association entre type de système distribué et exemple concret du cours est exacte ?
+A) Distribution géographique -> chaîne d'assemblage Usine 4.0 ; Distribution fonctionnelle -> gestion d'une flotte de VTC (Uber/Bolt)
+B) Distribution géographique -> flotte de VTC (Uber/Bolt) ; Distribution fonctionnelle -> chaîne d'assemblage Usine 4.0 ; Distribution humaine -> gestion de crise (secours lors d'une inondation)
+C) Distribution humaine -> robot aspirateur ; Distribution géographique -> système bancaire COBOL
+D) Distribution fonctionnelle -> simulation de 10 000 habitants d'un quartier
+
+Q25. Quel phénomène caractérise les « Systèmes complexes » (feux tricolores intelligents comme le Metis à Metz, essaims de 50 drones, simulation de quartier) ?
+A) Un super-ordinateur central pilote chaque micro-mouvement de chaque entité
+B) Une multitude d'entités simples dont les interactions locales font émerger un comportement global intelligent sans contrôleur central
+C) Chaque entité exécute un million de règles inférentielles rigides
+D) Les entités ne peuvent jamais communiquer ni coopérer entre elles
+
+Q26. En quoi consiste l'« agentification » d'un système légataire (Legacy, par exemple un cœur bancaire en COBOL des années 1980) ?
+A) À réécrire intégralement le code COBOL en JavaScript moderne
+B) À supprimer l'ancienne base de données et migrer l'historique vers un LLM
+C) À greffer une capsule moderne (Wrapper) autour du vieux système pour traduire les requêtes modernes (API, JSON, Web) vers l'ancien langage sans modifier une seule ligne du vieux code
+D) À remplacer les serveurs centraux par un essaim de drones physiques
+
+Q27. Quelle affirmation compare correctement les Systèmes Multi-Agents (SMA) aux Systèmes Experts (SE) ?
+A) Les systèmes experts sont pro-actifs, autonomes, adaptatifs et distribués, contrairement aux SMA
+B) Les systèmes experts fournissent des conseils et raisonnent mais n'agissent pas en perception/action, ne sont ni autonomes ni adaptatifs ni distribués ; l'évolution des SE vers les systèmes multi-experts fut à l'origine des SMA
+C) Les agents d'un SMA ne peuvent jamais utiliser de règles inférentielles issues des systèmes experts
+D) Un système expert s'adapte en temps réel même lorsqu'une règle manque dans sa base
+
+Q28. Quelle est la différence fondamentale entre un Objet (programmation orientée objet) et un Agent ?
+A) L'objet contrôle son comportement mais pas son état ; l'agent contrôle son état mais pas son comportement
+B) L'objet contrôle son état mais pas son comportement (il répond directement à ses méthodes, refus impossible), alors que l'agent contrôle son comportement et a le pouvoir de négocier ou refuser les demandes
+C) L'objet possède toujours son propre thread d'exécution, contrairement à l'agent
+D) Les langages à objets ne peuvent jamais servir à construire des agents
+
+Q29. Qu'apporte la notion d'« action persistante » chez un agent par rapport à un objet classique ?
+A) L'agent tente de manière répétée d'accomplir un objectif sans qu'il soit nécessaire de contrôler explicitement de l'extérieur le succès, l'échec ou les alternatives
+B) L'agent sauvegarde automatiquement toutes ses variables dans un fichier texte après chaque méthode
+C) L'agent refuse toute concurrence et bloque tous les autres threads du système
+D) L'agent exécute chaque méthode une seule fois puis se détruit
+
+Q30. Comment se distinguent l'organisation et la communication entre agents cognitifs et agents réactifs ?
+A) Agents cognitifs : organisation implicite et communication via l'environnement ; Agents réactifs : organisation explicite et communication élaborée
+B) Agents cognitifs : organisation explicite, buts/plans explicites (analogie avec les groupes en sociologie) et interaction explicite élaborée ; Agents réactifs : pas de représentation explicite, organisation implicite/induite et communication via l'environnement
+C) Les deux types d'agents possèdent une représentation explicite détaillée d'eux-mêmes et des autres agents
+D) Aucun des deux types ne peut interagir avec son environnement
+
+
+--------------------------------------------------------------------------------
+MODULE 3 : ARCHITECTURES FORMELLES, ALGORITHMES ET TYPOLOGIE (Q31 – Q45)
+--------------------------------------------------------------------------------
+
+Q31. Quels sont les modules de base d'un agent conversationnel représentés sur le schéma « Principe de base de l'agent conversationnel » ?
+A) Natural Language Understanding (NLU), Dialogue Manager (composé de State Tracking et Dialogue Policy), et Natural Language Generation (NLG)
+B) Tokenization, Backpropagation, Quantization et Rendering
+C) Mailbox, Event Loop, Directory Facilitator et Kill Switch
+D) Web Scraper, Vector Store, Fine-Tuner et Dashboard
+
+Q32. Dans la formalisation abstraite des architectures d'IA, quelle est la signature de la fonction Realiser pour un agent purement réactif par rapport à un agent général ?
+A) Agent purement réactif : Realiser : E* -> A ; Agent général : Realiser : E -> A
+B) Agent purement réactif : Realiser : E -> A (réagit à l'état courant uniquement) ; Agent général : Realiser : E* -> A (prend en compte une séquence d'états)
+C) Agent purement réactif : Realiser : A -> E ; Agent général : Realiser : P -> W
+D) Les deux ont exactement la même signature Realiser : W x P -> W
+
+Q33. Avec l'ensemble des perceptions P et la fonction Capter : E -> P, quand dit-on que deux états e1 ∈ E et e2 ∈ E sont équivalents pour l'agent ?
+A) Lorsque e1 = e2 physiquement dans l'environnement
+B) Lorsque l'agent les perçoit de façon unique, c'est-à-dire capter(e1) = capter(e2)
+C) Lorsque Agir(e1) != Agir(e2)
+D) Lorsque l'agent ne dispose d'aucun capteur
+
+Q34. Pour un agent avec état interne W, quelles sont les signatures des fonctions Compiler (délibérer) et Agir, et quel est son cycle de fonctionnement ?
+A) Compiler : E -> P, Agir : P -> A ; cycle : agir – capter – compiler
+B) Compiler : W x P -> W, Agir : W -> A ; cycle : capter – compiler – agir
+C) Compiler : A x W -> P, Agir : E* -> W ; cycle : compiler – agir – capter
+D) Compiler : P* -> A, Agir : W -> E ; cycle : percevoir – oublier – réagir
+
+Q35. Quelle affirmation compare exactement l'Architecture Réactive et l'Architecture Délibérative ?
+A) L'architecture réactive maintient un modèle interne du monde et un historique complet ; l'architecture délibérative n'a aucune mémoire
+B) L'architecture réactive fonctionne par stimulus-réponse direct, sans mémoire (ou très limitée), sans modèle du monde et de façon ultra-rapide ; l'architecture délibérative construit une représentation interne du monde, maintient un état/historique, planifie mais est plus lente
+C) L'architecture délibérative est idéale pour le freinage d'urgence à 2 mètres d'un piéton grâce à son temps de calcul nul
+D) L'architecture réactive décompose les objectifs complexes via Plan-and-Execute
+
+Q36. En pratique, comment de nombreux Systèmes Multi-Agents combinent-ils les approches réactive et cognitive ?
+A) En utilisant une architecture hybride qui associe une couche réactive (pour la réponse rapide aux stimuli urgents) et une couche cognitive (pour la planification)
+B) En supprimant la perception au profit de la seule planification à long terme
+C) En exécutant uniquement des règles aléatoires sans jamais évaluer les objectifs
+D) En réservant la couche cognitive aux thermostats et la couche réactive aux joueurs d'échecs
+
+Q37. Dans l'algorithme agir(UnEtat) d'un agent logique (résolveur de théorèmes), que se passe-t-il si aucune action obligatoire ne peut être déduite à l'étape 1 (UnEtat |- Faire(a)) ?
+A) L'algorithme renvoie immédiatement null sans autre vérification
+B) Il passe à l'étape 2 (consistance logique) : il recherche une action autorisée qui ne contredit pas l'état courant (non UnEtat |- non Faire(a)), et ne renvoie null qu'à l'étape 3 si aucune action n'est valide
+C) Il choisit une action au hasard parmi toutes les actions interdites
+D) Il redémarre le système d'exploitation de l'agent
+
+Q38. Dans la modélisation logique du « robot nettoyeur », quelle règle a la priorité la plus élevée ?
+A) R2 : si position(0,0) et orientation(nord) et non poussière(0,0) alors faire(avancer)
+B) R1 : si position(X,Y) et poussière(X,Y) alors faire(aspirer)
+C) Se déplacer aléatoirement quelle que soit la perception
+D) Tourner sur place tant que la batterie est pleine
+
+Q39. Dans la formalisation d'un agent réactif à règles, que signifie l'écriture b1 I b2 (où I ⊆ R x R est une relation binaire d'ordre total) ?
+A) b1 et b2 s'exécutent toujours simultanément en parallèle
+B) b1 inhibe b2, ce qui signifie que b1 est prioritaire sur b2
+C) b2 supprime définitivement b1 de la base de règles
+D) b1 et b2 sont des états équivalents de l'environnement
+
+Q40. Dans l'algorithme agir(p: P) : A d'un agent réactif à règles, comment est défini l'ensemble activable à l'étape 1 ?
+A) activable := { (c,a) / (c,a) ∈ R et p ∈ c } (les règles dont l'ensemble de conditions c contient la perception courante p)
+B) activable := { (c,a) / (c,a) ∈ R et p ∉ c }
+C) activable := R (toutes les règles de l'agent sans exception)
+D) activable := ∅ dès qu'un obstacle est détecté
+
+Q41. Dans l'exemple de l'essaim de robots récoltant des pierres rares sur une planète distante (sans carte ni communication directe, guidés par le signal du vaisseau), quel est l'ordre décroissant exact des 5 règles de priorité ?
+A) R1 prendre pierres -> R2 déposer au vaisseau -> R3 obstacle -> R4 suivre signal -> R5 déplacement aléatoire
+B) R1 obstacle détecté (changer direction) -> R2 pierres transportées et au vaisseau (déposer) -> R3 pierres transportées et pas au vaisseau (suivre signal) -> R4 tas de pierres détecté (prendre) -> R5 si vrai (se déplacer aléatoirement)
+C) R1 déplacement aléatoire -> R2 suivre signal -> R3 obstacle -> R4 prendre pierres -> R5 déposer
+D) R1 suivre signal -> R2 obstacle -> R3 prendre pierres -> R4 déplacement aléatoire -> R5 déposer
+
+Q42. Dans l'architecture BDI, que représentent respectivement les acronymes Believes, Desires et Intentions ?
+A) Believes = buts finaux ; Desires = capteurs physiques ; Intentions = erreurs système
+B) Believes = informations (faits) courantes sur l'environnement ; Desires = buts à réaliser si possible ; Intentions = plans (et donc buts) instanciés choisis pour une exécution
+C) Believes = poids du réseau de neurones ; Desires = hyperparamètres ; Intentions = logs d'audit
+D) Believes = règles d'inhibition ; Desires = lois de l'univers ; Intentions = boîte aux lettres FIFO
+
+Q43. Dans la fonction AGIR(P:P) : A de l'architecture BDI (selon Kinny), quel est l'ordre exact des opérations exécutées à chaque cycle ?
+A) Sélectionner les buts (I) -> Déterminer nouveaux buts (D) -> Réviser les croyances (B) -> Renvoyer action
+B) Réviser les croyances (B) -> Déterminer de nouveaux buts (D) -> Sélectionner les buts à tenter (I) -> Renvoyer ACTION(UNPLAN(I))
+C) Renvoyer action -> Réviser les croyances (B) -> Supprimer les désirs (D) -> Réinitialiser I
+D) Déterminer de nouveaux buts (D) -> Renvoyer null -> Réviser les croyances (B)
+
+Q44. Parmi les 6 grands types d'agents IA présentés dans la typologie progressive (R1 à C6), quel type utilise une fonction U(s,a) pour quantifier le désir d'un état et arbitrer des compromis (trade-offs) entre plusieurs objectifs ?
+A) L'agent réactif (R1)
+B) L'agent basé sur le modèle (M2)
+C) L'agent basé sur les objectifs (G3)
+D) L'agent basé sur l'utilité (U4)
+
+Q45. Quel composant spécifique permet à un « Agent d'apprentissage (L5) » (ex: Reinforcement Learning) d'améliorer continuellement ses performances par feedback ?
+A) Un Directory Facilitator (pages jaunes)
+B) Un Critique qui évalue l'écart de performance / la récompense par rapport à l'environnement pour mettre à jour les connaissances
+C) Un serveur MCP idempotent
+D) Un script de filtrage One-Shot
+
+
+--------------------------------------------------------------------------------
+MODULE 4 : SMA AVANCÉ — ARCHITECTURE DISTRIBUÉE, TRANSPORT ET CONCURRENCE (Q46 – Q60)
+--------------------------------------------------------------------------------
+
+Q46. Dans le cas d'étude « Vos vacances à Bali », comment s'organise la résolution du problème ?
+A) Un modèle monolithe unique gère seul les trains, les vols, les hôtels, les visas et les paiements sans communiquer
+B) Un agent central de planification et délais (Orchestrateur) coordonne des agents spécialisés (Logistique & Transport, Hébergement, Gestion administrative, Activités & Tourisme, Finances & Paiement)
+C) L'utilisateur doit négocier manuellement avec chaque API bancaire et consulaire
+D) Les agents s'exécutent uniquement de manière séquentielle sur une seule machine locale hors ligne
+
+Q47. Quelles sont les quatre limites majeures d'une architecture « tout centralisé » (modèle Master-Worker) illustrées dans le cours ?
+A) Coût nul, absence de latence, tolérance infinie aux pannes, expertise locale parfaite
+B) Saturation (goulot d'étranglement), fragilité (Single Point of Failure), latence (temps de réponse), manque d'expertise locale
+C) Trop grand parallélisme, perte du contrôle global, asynchronisme incontrôlable, excès d'autonomie
+D) Impossibilité d'utiliser des bases de données SQL, absence de logs, dépendance aux GPU locaux
+
+Q48. Quels sont les quatre piliers de l'IA distribuée (SMA) mis en avant dans le cours ?
+A) Centralisation, Déterminisme, Sérialisation, Monolithisme
+B) Robustesse, Évolutivité, Parallélisme, Spécialisation
+C) Quantification, Distillation, Compression, Fine-tuning
+D) Synchronisation, Verrouillage, Priorisation, Supervision
+
+Q49. Quels sont les quatre facteurs qui rendent un problème « naturellement distribué » (« Le problème monstre de Bali ») ?
+A) Géographie éparpillée, spécialisation fragmentée, informations disjointes (cloisonnées), logique d'opérations étalées
+B) Monopole central, base de données unique, langue unique, absence de contraintes temporelles
+C) Réseau local filaire, mémoire partagée, processeur monocœur, données publiques
+D) Absence d'API, absence de sécurité, absence de budget, absence d'utilisateurs
+
+Q50. Dans la couche transport (middleware) d'un SMA, quel est le rôle exact du Directory Facilitator (DF) ?
+A) Chiffrer les clés API dans un coffre-fort matériel
+B) Jouer le rôle des « pages jaunes » : les agents s'y enregistrent pour publier leurs compétences et les autres agents l'interrogent pour découvrir à qui router dynamiquement leurs messages
+C) Supprimer les messages anciens de la boîte aux lettres lorsque la RAM est saturée
+D) Compiler le code C en langage machine
+
+Q51. Quelle est la chaîne architecturale utilisée par un agent dans un SMA pour gérer la réception asynchrone de dizaines de messages sans corrompre ses données ?
+A) Requête HTTP -> Serveur SQL -> Affichage écran
+B) Boîte aux lettres (Mailbox) -> Boucle d'événements (Event Loop) -> Comportement (Behavior)
+C) Fine-tuning -> Réindexation RAG -> Évaluation LLM-as-a-judge
+D) Capteur physique -> Interruptions matérielles -> Multi-threading massif
+
+Q52. Quelles sont les propriétés techniques de la « Boîte aux lettres » (Mailbox) d'un agent dans un SMA ?
+A) Elle assure le découplage temporel (asynchronisme) et fonctionne comme une file d'attente de type FIFO (First In, First Out), souvent thread-safe
+B) Elle impose à l'émetteur de bloquer son exécution jusqu'à réception d'un accusé de lecture
+C) Elle fonctionne uniquement en LIFO (Last In, First Out) et détruit les messages non lus après 10 ms
+D) Elle est partagée en écriture libre sans contrôle entre tous les agents du réseau
+
+Q53. Pourquoi un agent dans un framework SMA (comme JADE ou Mesa) utilise-t-il généralement un seul thread principal avec une boucle d'événements plutôt que de créer un thread par message entrant ?
+A) Parce que les langages modernes interdisent la création de plusieurs threads
+B) Pour éviter d'effondrer les performances de la machine avec des milliers d'agents et pour protéger l'état interne de l'agent contre toute corruption de données sur ses variables locales
+C) Parce que les messages arrivent toujours de manière strictement synchrone un par un
+D) Pour empêcher l'agent de communiquer avec le Directory Facilitator
+
+Q54. Dans le pseudo-code de la boucle d'événements présenté en cours, que fait l'agent à l'étape 5 lorsque sa boîte aux lettres est vide (mailbox.est_vide()) ?
+A) Il s'arrête définitivement et quitte le système
+B) Il exécute attendre_evenement_ou_timeout() afin d'éviter la saturation du CPU
+C) Il envoie un message de diffusion (broadcast) à tous les agents pour réclamer du travail
+D) Il vide sa mémoire à long terme
+
+Q55. Quels sont les trois types de comportements (Behaviors) non-bloquants présentés aux étudiants pour découper les tâches dans les frameworks SMA ?
+A) Static Behavior, Dynamic Behavior, Random Behavior
+B) One-Shot Behavior (exécuté une seule fois), Cyclic Behavior (exécuté à chaque tour de boucle), Sequential / Finite State Machine (FSM) Behavior (machine à états exécutant une étape par tour puis rendant la main)
+C) Blocking Behavior, Infinite Behavior, Master Behavior
+D) Prompt Behavior, RAG Behavior, Token Behavior
+
+Q56. Quel type de comportement non-bloquant faut-il choisir pour lire périodiquement des capteurs à chaque tour de la boucle d'événements ?
+A) One-Shot Behavior
+B) Cyclic Behavior
+C) FSM Behavior
+D) Blocking Sleep Behavior
+
+Q57. Comment un agent évite-t-il de devoir traiter tous ses messages dans l'ordre strict d'arrivée lorsque des dizaines de messages s'accumulent dans sa boîte aux lettres ?
+A) En supprimant les messages qu'il ne comprend pas
+B) En utilisant des filtres ou gabarits de messages (message templates), par exemple pour récupérer en priorité un message du protocole contract-net de type propose
+C) En créant un nouveau thread parallèle pour chaque message urgent
+D) En désactivant temporairement la couche transport
+
+Q58. Parmi les « 3 points clés à retenir » sur la concurrence dans un SMA, quelle affirmation est exacte ?
+A) L'asynchronisme protège le récepteur ; la boucle d'événements protège l'émetteur
+B) L'asynchronisme protège l'émetteur (envoi instantané sans attendre la réponse) ; la boucle d'événements protège le récepteur (traitement sériel à son rythme)
+C) L'asynchronisme oblige l'émetteur à attendre ; la boucle d'événements parallélise l'écriture des variables locales
+D) Aucun mécanisme ne protège ni l'émetteur ni le récepteur
+
+Q59. Quel est le danger majeur dans le codage d'un comportement (Behavior) au sein d'un agent SMA mono-threadé ?
+A) L'utilisation de filtres de messages (message templates)
+B) L'appel à une instruction bloquante comme sleep() ou une boucle infinie, qui paralyse l'agent tout entier et fait déborder sa boîte aux lettres
+C) Le découpage d'un gros calcul en machine à états (FSM)
+D) La vérification de mailbox.est_vide()
+
+Q60. Dans un SMA de gestion du trafic urbain par feux tricolores intelligents, comment se résout un embouteillage sur une avenue ?
+A) Le super-calculateur central de la ville coupe tous les feux pendant 10 minutes
+B) L'agent Carrefour A détecte le bouchon et coopère directement avec l'agent Carrefour B en amont pour adapter la durée du feu vert et fluidifier le trafic
+C) Chaque voiture doit recalculer l'itinéraire de toutes les autres voitures
+D) Les agents attendent une validation humaine manuelle avant chaque changement de feu
+
+
+--------------------------------------------------------------------------------
+MODULE 5 : DÉPLOIEMENT EN ENTREPRISE — MÉTHODE EN 7 ÉTAPES (Q61 – Q75)
+--------------------------------------------------------------------------------
+
+Q61. Concernant l'Expérience Utilisateur (UX) lors de la mise en place d'un agent IA en entreprise, que montre la comparaison « Sans humain vs Avec humain » ?
+A) Sans humain, l'adoption est maximale ; avec humain, l'outil est rejeté par les équipes
+B) Sans humain, il n'y a pas de validation humaine et une UX confuse entraîne des erreurs non corrigées et le rejet de l'outil ; avec humain, les utilisateurs sont impliqués, l'UX est intuitive et génère adoption + efficacité
+C) L'UX n'a aucun impact tant que le modèle possède plus de 100 milliards de paramètres
+D) L'implication humaine ralentit systématiquement le ROI sans réduire les erreurs
+
+Q62. Dans le « Point 2026 », comment un agent IA doit-il être managé sur le plan de la sécurité ?
+A) Comme un administrateur système disposant de tous les droits par défaut
+B) Comme un collaborateur « à risque », imposant une politique de privilèges minimaux (MoIP) et une traçabilité absolue de chacune de ses décisions
+C) Comme un logiciel bureautique hors ligne ne nécessitant ni authentification ni logs
+D) En lui donnant accès sans restriction à toutes les bases de données de l'entreprise
+
+Q63. Quelles sont les quatre briques logicielles qui composent un agent IA au sens 2026 ?
+A) Un LLM (moteur de raisonnement), une boucle de planification, un ensemble d'outils exposés (RAG, API, code, base, mail) et une mémoire (court terme et long terme)
+B) Un serveur Apache, une base MySQL, un script PHP et une feuille CSS
+C) Un compilateur C, un GPU local, un clavier et un écran
+D) Un arbre de décision statique, un fichier CSV, un client FTP et un pare-feu
+
+Q64. Quels sont les trois niveaux de maturité des agents IA qui coexistent en entreprise selon le cours ?
+A) Niveau 1 : Chatbot scripté ; Niveau 2 : Système expert ; Niveau 3 : AGI
+B) Niveau 1 : Assistant conversationnel (RAG documentaire, pas d'action externe) ; Niveau 2 : Agent à outils (appels de fonctions Jira/CRM/mail, boucle à 1 ou 2 tours) ; Niveau 3 : Agent autonome (enchaîne plusieurs actions, planifie, se corrige, validation humaine sur actions sensibles)
+C) Niveau 1 : Cloud managé ; Niveau 2 : Hybride ; Niveau 3 : On-premise
+D) Niveau 1 : Fine-tuning ; Niveau 2 : Quantification ; Niveau 3 : Distillation
+
+Q65. Quel est l'ordre exact de la « Méthode en 7 étapes » utilisée pour mettre en place un agent IA en entreprise ?
+A) 1. Choisir le LLM -> 2. Déployer -> 3. Cadrer -> 4. Cartographier -> 5. Mesurer -> 6. MCP -> 7. RAG
+B) 1. Cadrer le cas d'usage -> 2. Cartographier les sources de données -> 3. Choisir le LLM -> 4. Décider RAG, fine-tuning ou hybride -> 5. Définir les outils via MCP -> 6. Déployer -> 7. Mesurer en continu
+C) 1. Fine-tuner un modèle -> 2. Acheter un cluster GPU -> 3. Cadrer le cas d'usage -> 4. Supprimer les logs -> 5. Ouvrir les droits ACL -> 6. Tester en prod -> 7. Rédiger le cahier des charges
+D) 1. Cartographier les données -> 2. Définir MCP -> 3. Choisir le LLM -> 4. Déployer -> 5. Cadrer -> 6. Mesurer -> 7. Fine-tuner
+
+Q66. À l'étape 1 (« Cadrer le cas d'usage »), quel format doit respecter le livrable et combien de questions rigoureuses doit-il trancher ?
+A) Un cahier des charges de 150 pages répondant à 25 questions techniques
+B) Une seule page A4 répondant rigoureusement à 6 questions (utilisateur cible, tâche exacte, format de sortie, niveau d'autonomie, critère de succès, coût de l'erreur)
+C) Un simple email de trois mots envoyé à l'équipe IT
+D) Une présentation commerciale de 50 diapositives sans indicateur chiffré
+
+Q67. À l'étape 2 (« Cartographier les sources de données »), quelle règle impérative s'applique aux droits d'accès (ACL) de l'agent ?
+A) L'agent doit disposer d'un super-compte contournant les ACL pour répondre à toutes les questions
+B) L'agent doit impérativement hériter des permissions d'accès (ACL) existantes de l'utilisateur et ne jamais les contourner
+C) Toutes les données de l'entreprise doivent être rendues publiques avant indexation
+D) Les formats non structurés (PDF scannés, Word) sont automatiquement ignorés
+
+Q68. À l'étape 3 (« Choisir le LLM »), quelle association entre modèle frontière et cas d'usage recommandé est exacte ?
+A) Mistral (Large 2, Medium 3) -> choix souverain européen incontournable pour le secteur public et les industries régulées (SecNumCloud, HDS)
+B) Claude Sonnet -> uniquement adapté aux tâches triviales de classification sans outils
+C) OpenAI GPT-5 -> modèle open source léger à installer sur un téléphone sans réseau
+D) Modèles Open Source (Llama, DeepSeek) -> ne nécessitent aucune expertise MLOps en production
+
+Q69. Toujours à l'étape 3, quel est l'intérêt économique d'utiliser un « routeur LLM léger » qui oriente les tâches simples (routage, classification) vers des modèles « Small » ?
+A) Cela divise la facture par 10 à 30 sans perte de qualité
+B) Cela augmente la latence de 500 % mais améliore la créativité
+C) Cela supprime le besoin d'avoir un modèle frontière pour les tâches complexes
+D) Cela réduit la facture de 1 % uniquement
+
+Q70. Quelle est la « règle d'or » de l'étape 4 (« RAG, Fine-Tuning ou Hybride ») en 2026 ?
+A) Toujours commencer par le fine-tuning complet d'un grand modèle avant d'envisager le RAG
+B) Commencer par le RAG (idéal pour la connaissance factuelle évolutive car une mise à jour ne demande qu'une réindexation), et n'envisager le fine-tuning que si un manque précis est mesuré (style/format spécifique ou transfert de compétence vers un petit modèle)
+C) Ne jamais combiner RAG et fine-tuning dans une même architecture hybride
+D) Réentraîner le modèle chaque nuit dès qu'un contrat PDF est modifié
+
+Q71. À l'étape 5, quel protocole open source consacre la standardisation de la découverte et de l'appel d'outils externes en 2026, et à quel protocole du monde du développement est-il comparé ?
+A) Le protocole MCP (Model Context Protocol), comparé au protocole LSP (Language Server Protocol) pour le code
+B) Le protocole FTP, comparé au protocole SMTP
+C) Le protocole SOAP, comparé au protocole TELNET
+D) Le protocole IRC, comparé au protocole ICMP
+
+Q72. Parmi les 4 principes de sécurité des intégrations MCP (étape 5), que signifie l'exigence d'« outils idempotents » et de « périmètre minimal » ?
+A) Outils idempotents = une tentative dupliquée ou coupure réseau ne doit jamais générer deux fois la même transaction (ex: double facturation) ; Périmètre minimal = appliquer la règle « un outil = une intention »
+B) Outils idempotents = outils qui s'autodétruisent après usage ; Périmètre minimal = un seul outil généraliste qui fait tout
+C) Outils idempotents = outils qui ne journalisent rien ; Périmètre minimal = suppression de toute validation humaine
+D) Outils idempotents = outils fonctionnant uniquement hors ligne ; Périmètre minimal = limitation à 10 tokens par appel
+
+Q73. À l'étape 6 (« Déployer »), quelle architecture est choisie par défaut par 80 % des PME et scale-ups, et quel est l'ordre de grandeur du coût d'entrée d'une infrastructure On-premise ?
+A) On-premise pour 80 % des PME ; coût d'entrée cloud managé : 500 k€
+B) Cloud managé (AWS / GCP / Azure) pour 80 % des PME et scale-ups ; coût d'entrée On-premise : un cluster GPU à 50 – 150 k€ (ou abonnement cloud privé équivalent)
+C) Hybride pour 80 % des PME ; coût d'entrée On-premise : 500 €
+D) Cloud public gratuit pour les secteurs de la défense et de la santé HDS strict
+
+Q74. Quel dispositif de sécurité critique doit être prévu dès le départ à l'étape 6 pour couper un agent en cas de dérive constatée ?
+A) Un kill switch permettant de couper l'agent en 30 secondes (accompagné d'un environnement staging, d'un secret manager comme HashiCorp Vault/AWS Secrets Manager et d'une observability stack comme LangSmith/Langfuse/Helicone)
+B) Une demande écrite envoyée par courrier postal au fournisseur du LLM avec un préavis de 30 jours
+C) Le stockage des clés API en clair dans le code source front-end
+D) La suppression de l'environnement de staging pour tester directement en production
+
+Q75. À l'étape 7 (« Mesurer en continu »), quels outils et volumes sont recommandés pour l'évaluation en pré-production et en production ?
+A) 3 tests manuels en pré-prod ; 100 % du trafic évalué manuellement en production sur Excel
+B) 50 à 500 cas de tests automatisés en pré-prod (via Promptfoo, DeepEval, Ragas) ; échantillonnage de 1 à 5 % du trafic réel en prod noté par un « LLM juge » (Claude Opus 4.5 ou GPT-5) + revue humaine hebdomadaire, centralisés sur Grafana, Metabase ou Looker
+C) 10 000 tests manuels par heure ; aucun KPI métier suivi
+D) Évaluation uniquement basée sur l'intuition des développeurs
+
+
+--------------------------------------------------------------------------------
+MODULE 6 : OUTILS PRATIQUES, LABS (TD/TP) ET PROGRAMMATION EN C (Q76 – Q90)
+--------------------------------------------------------------------------------
+
+Q76. Quelle est la progression pédagogique en 4 niveaux des familles d'outils d'agents IA étudiée en L3 Informatique ?
+A) Niveau 1 : Programmation système (C) -> Niveau 2 : Workflows (n8n) -> Niveau 3 : Mistral Console -> Niveau 4 : GPT4All
+B) Niveau 1 : Agent local et privé (GPT4All) -> Niveau 2 : No-code & Prompt engineering (Mistral AI Console) -> Niveau 3 : Workflows et graphes (Langflow / n8n) -> Niveau 4 : Programmation système en C (llama.cpp / C)
+C) Niveau 1 : Excel -> Niveau 2 : PowerPoint -> Niveau 3 : Word -> Niveau 4 : Access
+D) Niveau 1 : Cloud AWS -> Niveau 2 : Kubernetes -> Niveau 3 : COBOL -> Niveau 4 : Assembleur
+
+Q77. Quelle affirmation concernant GPT4All est exacte selon le cours ?
+A) C'est un logiciel propriétaire payant nécessitant obligatoirement une carte graphique NVIDIA haut de gamme et une connexion Internet permanente
+B) Il est distribué sous licence MIT, gratuit, multiplateforme (Linux, macOS, Windows), permet de discuter avec ses documents locaux (LocalDocs, 1 base = 1 dossier) sans appel API ni GPU, mais dépend de la RAM disponible et n'est plus maintenu
+C) Il permet uniquement d'interroger des modèles via des clés API payantes sans aucun téléchargement local
+D) Il est maintenu activement par OpenAI comme produit phare en 2026
+
+Q78. Lors de l'installation de GPT4All sous Linux (ex: Ubuntu / Pop!_OS), quel piège est signalé et quelles alternatives maintenues sont proposées dans le TD ?
+A) Il faut obligatoirement lancer l'installateur avec sudo ; alternatives : Photoshop et Excel
+B) Il ne faut jamais installer GPT4All avec les privilèges administrateur (sudo, qui échoue à cause des bibliothèques Qt), mais utiliser chmod u+x gpt4all-installer-linux.Run puis ./gpt4all-installer-linux.Run ; alternatives proposées : Jan.ai et LM Studio
+C) GPT4All n'existe pas sous Linux ; alternatives : Notepad++ et VLC
+D) Il faut recompiler le noyau Linux avant d'exécuter le fichier .Run
+
+Q79. Dans l'interface de discussion Mistral AI (chat.mistral.ai), quelles commandes permettent de désactiver puis de réactiver l'agent nommé algoexpert ?
+A) --stop algoexpert et --start algoexpert
+B) /desactiver algoexpert et /activer algoexpert
+C) sudo kill algoexpert et sudo run algoexpert
+D) {{ disable('algoexpert') }} et {{ enable('algoexpert') }}
+
+Q80. Dans Mistral Studio (console.mistral.ai), comment agissent les paramètres temperature et max_tokens ?
+A) temperature < 0.5 favorise les mots les plus probables (déterministe), proche de 1 favorise la créativité ; max_tokens limite la longueur de la réponse (1 token ≈ 4 caractères en moyenne)
+B) temperature contrôle la température physique du processeur en degrés Celsius ; max_tokens fixe le nombre maximum d'utilisateurs connectés
+C) temperature proche de 0 rend le modèle totalement aléatoire ; 1 token correspond exactement à 100 mots
+D) max_tokens définit la taille de la RAM allouée au navigateur web
+
+Q81. Dans Mistral Studio, comment fonctionne le paramètre top_p (probabilité cumulative) avec l'exemple du cours (top_p = 0.9, « le canapé » = 0.5, « le tapis » = 0.3) ?
+A) Le modèle s'arrête immédiatement dès le premier mot (« le canapé », 0.5) car il dépasse 0.4
+B) Le modèle additionne les probabilités des mots les plus probables (0.5 + 0.3 = 0.8 < 0.9) et continue l'analyse des mots suivants jusqu'à atteindre le seuil cumulatif de 0.9 (le cours conseille de le laisser à 1)
+C) Le modèle multiplie 0.5 x 0.3 = 0.15 et rejette tous les mots
+D) Le paramètre top_p désactive le system prompt de l'agent
+
+Q82. Comment le cours compare-t-il Sim.ai et n8n, et quel est le statut d'AgentKit (GPT) mentionné sur la diapositive ?
+A) Sim.ai est recommandé pour la puissance, flexibilité et contrôle total ; n8n est abandonné depuis 2020
+B) n8n est recommandé si l'on recherche puissance, flexibilité et contrôle total ; Sim.ai est une solution open-source visuelle rapide et centrée sur l'IA ; AgentKit (GPT) est indiqué comme abandonné (11/2026)
+C) Sim.ai et n8n sont deux compilateurs C destinés aux systèmes embarqués
+D) n8n fonctionne uniquement sur macOS et interdit tout déploiement local
+
+Q83. Quelle séquence d'étapes permet d'installer et de lancer n8n en local sur sa machine ?
+A) Installer Python 2.7 -> pip install n8n -> ouvrir http://localhost:80
+B) Télécharger Node.js (version LTS) -> installer globalement via sudo npm install -g n8n -> lancer avec n8n start -> ouvrir son navigateur sur http://localhost:5678
+C) Télécharger un fichier .iso -> démarrer sur clé USB -> ouvrir http://127.0.0.1:22
+D) Installer Java JDK 8 -> lancer java -jar n8n.jar -> ouvrir http://localhost:8080
+
+Q84. Dans le TD 1 sous n8n (liaison dynamique entre le nœud Edit Fields contenant user_question et le nœud Basic LLM Chain), quel piège de syntaxe et quelle bonne pratique sont enseignés ?
+A) Écrire {{ $json.User_question }} peut renvoyer undefined à la conception ; la bonne pratique (syntaxe absolue) est d'écrire {{ $('Edit Fields').item.json.user_question }}
+B) Il est impossible de relier deux nœuds dynamiquement dans n8n ; il faut copier-coller le texte à la main à chaque exécution
+C) La syntaxe absolue s'écrit en SQL pur : SELECT user_question FROM Edit_Fields;
+D) Il faut toujours laisser le champ Prompt vide pour que Mistral devine la question
+
+Q85. Dans le TP 1 sous n8n (agent pour répondre automatiquement aux emails via Gmail), quelles deux précautions de sécurité Google sont indispensables pour connecter n8n sans clé API complexe ?
+A) Désactiver tous les mots de passe du compte Google et rendre la boîte mail publique
+B) Activer la validation en deux étapes sur le compte Google, générer un Mot de passe d'application (App Password) et supprimer les espaces de cette clé avant de l'insérer dans n8n
+C) Utiliser uniquement le protocole HTTP non chiffré sur le port 25
+D) Créer un serveur SMTP local en langage C
+
+Q86. Quelle est l'architecture logique du workflow n8n dans le TP 1 pour différencier les messages provenant de @univ-lorraine.fr et de @gmail.com ?
+A) Nœud Email Read (Trigger) -> nœud d'aiguillage logique IF -> Branche TRUE (réponse automatique « Université » : je vous réponds dans la journée) / Branche FALSE (réponse automatique « Externe » : j'essaie de traiter votre demande rapidement)
+B) Nœud Basic LLM Chain -> suppression automatique de tous les emails entrants
+C) Nœud Edit Fields -> envoi d'un SMS via VoIP sans lire l'expéditeur
+D) Nœud Directory Facilitator -> transfert de tous les emails vers un serveur COBOL
+
+Q87. Dans le TD de programmation en C (L3 Informatique), quel est l'objectif pédagogique et quelles sont les deux bibliothèques standards imposées pour éviter des milliers de lignes de code boilerplate ?
+A) Démystifier le fonctionnement d'un agent (formater une requête HTTP JSON, l'envoyer à un serveur local, parser la réponse JSON) en utilisant libcurl (pour le réseau) et cJSON (pour manipuler le JSON)
+B) Créer une interface graphique 3D en utilisant OpenGL et SDL2
+C) Écrire un pilote noyau Linux en assembleur x86 sans aucune bibliothèque externe
+D) Remplacer le langage C par du code no-code sous Sim.ai
+
+Q88. Quelle définition exacte du terme parsing (ou analyse syntaxique) est donnée dans le TD de programmation en C ?
+A) L'opération qui consiste à compresser un modèle de langage de 70 milliards de paramètres en 4 bits
+B) Le processus qui consiste à analyser un texte brut ou un flux de données pour le découper, vérifier sa structure selon des règles précises et le transformer en un format compréhensible et exploitable par une machine, comme un arbre de données ou du code
+C) Le chiffrement asymétrique des clés d'API avant leur envoi sur le réseau
+D) La mesure du taux de satisfaction client (CSAT) après déploiement en production
+
+Q89. Dans le projet CLion du TD 1 Agent Code (traducteur technique français -> anglais/espagnol), quelle est l'organisation exacte des fichiers du projet ?
+A) Un unique fichier main.c compilé à la main avec gcc main.c sans fichier d'en-tête
+B) Les fichiers réutilisables agent_api.c et agent_api.h (contenant la fonction boîte noire query_llm et la gestion mémoire dynamique MemoryBuffer / realloc), le fichier principal nommé agent_simple.c (et non main.c), et un fichier CMakeLists.txt
+C) Un projet Java Maven avec pom.xml et Main.java
+D) Un script Python agent.py utilisant uniquement requests
+
+Q90. Quel moteur local et quel modèle léger sont utilisés dans le TD 1 Agent Code en C, et comment modifie-t-on la langue cible de traduction ?
+A) GPT-5 via l'API cloud d'OpenAI ; il faut recompiler libcurl pour changer de langue
+B) Ollama en local avec le modèle qwen2.5:1.5b ; pour changer la langue de sortie, il suffit de modifier le prompt système formaté via snprintf (ex: remplacer anglais par espagnol technique avec la règle stricte de ne donner que la traduction)
+C) GPT4All avec un modèle de 120 Go ; il faut entraîner un nouveau modèle par fine-tuning pour chaque langue
+D) Mistral Large 2 sur un cluster GPU à 150 k€
+
+
+================================================================================
+CORRIGÉ COMPLET ET JUSTIFICATIONS (SLIDES DE RÉFÉRENCE)
+================================================================================
+
+Q1  : A | Slide 1 : Mémoire à long terme, Modèle de langage, Outils externes, Accès aux connaissances.
+Q2  : B | Slide 3 : Layer 5 Generative AI (creates, not analyzes), Layer 6 Agentic AI (acts, plans, executes), Layer 7 AGI (not here yet).
+Q3  : B | Slide 6 : Succession IA prédictive -> IA générative -> IA agentique (Wavestone, 2025) ; conformité dès la conception : CNIL, ANSSI, AI Act.
+Q4  : B | Slide 7 : Wavestone définit l'agentivité comme la capacité d'initiative pour interagir de manière autonome dans des environnements complexes jusqu'à l'atteinte du résultat.
+Q5  : B | Slides 8 & 14 : L'assistant se limite à des suggestions et nécessite le guidage humain, tandis que l'agent exécute directement les tâches et orchestre les processus.
+Q6  : B | Slide 9 : 3 attributs fondamentaux : autonomie encadrée, objectif explicite (SLA), traçabilité des actions.
+Q7  : B | Slide 10 : La fiabilité repose sur des tests unitaires, des règles de sortie et la reprise avec intervention humaine (handover).
+Q8  : C | Slides 12–13 : Le chatbot scripté repose sur des scripts/FAQ, dépend de la modélisation des intents et n'interagit pas avec les outils métiers.
+Q9  : B | Slide 16 : Pyramide de bas en haut : Modèle de langage -> Automatisation des flux de travail -> Accès aux données -> Interface intuitive.
+Q10 : B | Slide 23 : « Si on ne peut pas écrire le périmètre en cinq lignes, c'est qu'on ne sait pas encore ce qu'on veut. On ne lance pas. »
+Q11 : C | Slide 24 : Sans RAG propre ou base interne à jour, on hérite des hallucinations du modèle sans pouvoir prouver l'origine d'une réponse.
+Q12 : B | Slide 25 : Définir un taux d'échec accepté (5 %, 10 %, jamais zéro) et une procédure de repli (escalade humaine, attente, refus poli).
+Q13 : B | Slide 26 : « Si l'agent se trompe demain matin sur un client stratégique, qui est réveillé ou alerté, et que fait-on en moins de deux heures ? »
+Q14 : D | Slide 28 : « Ces cinq garde-fous ne remplacent pas votre DPO ou votre direction juridique. »
+Q15 : A | Slides 19–22 : Intégration VoIP/ITSM, principe « Chaque agent sa clé », et mention explicite de l'AI Act (144 pages, 112 articles, 13 annexes).
+Q16 : B | Slide 29 : Cycle de l'IA agentique en 4 fonctions : Percevoir, Raisonner, Agir, Apprendre.
+Q17 : B | Slide 30 : Objets O situés et passifs (perçus, créés, détruits, modifiés) ; Agents A = entités actives.
+Q18 : B | Slide 31 : Informations et résolutions de problèmes limitées, Pas de contrôle global, Données décentralisées, Calculs asynchrones.
+Q19 : B | Slide 32 : Agents + Interactions + Environnement -> Comportements émergents.
+Q20 : A | Slide 39 : Autonomie, Réactivité, Communication, Aptitude sociale, Pro-activité.
+Q21 : A | Slide 39 : Coopération = objectif commun ; Compétition = objectifs opposés / ressources limitées.
+Q22 : B | Slide 41 : L'agenda est réactif (oui), mais ni pro-actif (non) ni autonome (non).
+Q23 : B | Slide 42 : Dans un système ouvert (eBay/Amazon), l'agent s'inscrit dans l'annuaire (Pages Jaunes) et l'entremetteur (Broker) l'associe aux acheteurs.
+Q24 : B | Slide 43 : Géographique (flotte VTC Uber/Bolt), fonctionnelle (chaîne d'assemblage Usine 4.0), humaine (secours lors d'une inondation).
+Q25 : B | Slide 44 : Une multitude d'entités simples font émerger un comportement global intelligent sans super-ordinateur central.
+Q26 : C | Slide 45 : L'agentification greffe une capsule moderne (Wrapper) traduisant API/JSON/Web vers le système COBOL sans réécrire le vieux code.
+Q27 : B | Slide 46 : Les SE conseillent et raisonnent sans percevoir ni agir, ne sont ni autonomes ni adaptatifs ni distribués ; ils sont à l'origine des SMA.
+Q28 : B | Slides 47–48 : L'objet contrôle son état mais pas son comportement (refus impossible), contrairement à l'agent qui peut négocier ou refuser.
+Q29 : A | Slide 48 : L'action persistante tente de manière répétée d'accomplir un objectif sans contrôle externe explicite du succès/échec.
+Q30 : B | Slides 37–38 : Cognitifs = organisation/plans explicites (sociologie) et interaction élaborée ; Réactifs = organisation implicite et communication via l'environnement.
+Q31 : A | Slide 18 : Natural Language Understanding, Dialogue Manager (State Tracking + Dialogue Policy), Natural Language Generation.
+Q32 : B | Slide 50 : Agent purement réactif : Realiser : E -> A ; Agent général : Realiser : E* -> A.
+Q33 : B | Slide 51 : e1 ∈ E et e2 ∈ E sont équivalents pour l'agent ssi capter(e1) = capter(e2).
+Q34 : B | Slide 51 : Compiler : W x P -> W, Agir : W -> A, nouveau cycle : capter – compiler – agir.
+Q35 : B | Slide 34 : Tableau comparatif (réactif = stimulus-réponse, sans mémoire ni modèle, ultra-rapide ; délibératif = modèle interne, historique, planification, plus lent).
+Q36 : A | Slide 33 : « Beaucoup de SMA combinent une couche réactive (réponse rapide) et une couche cognitive (planification). »
+Q37 : B | Slide 53 : Étape 1 déduction (UnEtat |- Faire(a)) -> Étape 2 consistance (non UnEtat |- non Faire(a)) -> Étape 3 renvoyer null.
+Q38 : B | Slide 52 : R1 (si position(X,Y) et poussière(X,Y) alors faire(aspirer)) prime sur R2 (avancer).
+Q39 : B | Slide 55 : I ⊆ R x R est une relation d'ordre total ; b1 I b2 se lit « b1 inhibe b2 » (b1 prioritaire sur b2).
+Q40 : A | Slide 56 : activable := { (c,a) / (c,a) ∈ R et p ∈ c }.
+Q41 : B | Slide 58 : R1 obstacle -> R2 déposer au vaisseau -> R3 suivre signal -> R4 prendre pierres -> R5 déplacement aléatoire.
+Q42 : B | Slide 59 : Believes = faits courants, Desires = buts souhaités, Intentions = plans/buts instanciés choisis pour exécution.
+Q43 : B | Slide 60 : Réviser croyances (B) -> Déterminer nouveaux buts (D) -> Sélectionner buts à tenter (I) -> Renvoyer ACTION(UNPLAN(I)).
+Q44 : D | Slides 74 & 78 : L'agent basé sur l'utilité (U4) utilise U(s,a) et gère les compromis (trade-offs) entre objectifs.
+Q45 : B | Slide 79 : Le Critique mesure l'écart de performance / récompense pour mettre à jour les connaissances de l'agent L5.
+Q46 : B | Slide 61 : Un agent Orchestrateur (Planification & délais) coordonne les agents spécialisés (transport, hébergement, administratif, activités, finances).
+Q47 : B | Slide 63 : Les 4 limites du tout centralisé : Saturation, Fragilité (Single Point of Failure), Latence, Manque d'expertise locale.
+Q48 : B | Slide 64 : Les 4 piliers de l'IA distribuée : Robustesse, Évolutivité, Parallélisme, Spécialisation.
+Q49 : A | Slide 65 : Géographie éparpillée, Spécialisation fragmentée, Informations disjointes, Logique d'opérations étalées.
+Q50 : B | Slide 67 : Le Directory Facilitator (DF) est l'équivalent des « pages jaunes » pour l'enregistrement, la découverte et le routage dynamique.
+Q51 : B | Slide 69 : Chaîne de gestion : Boîte aux lettres -> Boucle d'événements -> Comportement.
+Q52 : A | Slide 69 : Découplage temporel (asynchronisme), file d'attente de type FIFO, souvent thread-safe.
+Q53 : B | Slides 70 & 73 : Évite la chute de performances liée à la création de milliers de threads et protège l'état interne de toute corruption de données.
+Q54 : B | Slide 70 : Si mailbox.est_vide(): attendre_evenement_ou_timeout() pour éviter la saturation CPU.
+Q55 : B | Slide 71 : One-Shot Behavior, Cyclic Behavior, Sequential / Finite State Machine (FSM) Behavior.
+Q56 : B | Slide 71 : Exemple explicite du cours pour le Cyclic Behavior : « S'exécute à chaque tour de boucle (ex: lire les capteurs) ».
+Q57 : B | Slide 72 : Utilisation de filtres / gabarits de messages (message templates), ex: protocole contract-net et type propose.
+Q58 : B | Slide 73 : 1) L'asynchronisme protège l'émetteur ; 2) La boucle d'événements protège le récepteur ; 3) Le danger est le blocage.
+Q59 : B | Slide 73 : Un code mal écrit avec sleep() ou une boucle infinie paralyse l'agent tout entier.
+Q60 : B | Slide 44 : L'agent Carrefour A coopère directement avec l'agent Carrefour B en amont pour fluidifier le trafic sans contrôleur central.
+Q61 : B | Slide 81 : Sans humain = UX confuse et rejet par les équipes ; avec humain = implication humaine = adoption, efficacité et résultats.
+Q62 : B | Slide 82 : Managé comme un collaborateur « à risque » avec politique de privilèges minimaux (MoIP) et traçabilité absolue.
+Q63 : A | Slide 84 : 4 briques : LLM, boucle de planification, ensemble d'outils exposés, mémoire court et long terme.
+Q64 : B | Slide 84 : Niveau 1 (Assistant RAG sans action externe), Niveau 2 (Agent à outils, 1–2 tours), Niveau 3 (Agent autonome multi-actions avec HITL).
+Q65 : B | Slide 85 : Ordre exact : Cadrer -> Cartographier -> Choisir LLM -> RAG/Fine-tuning/Hybride -> Outils via MCP -> Déployer -> Mesurer.
+Q66 : B | Slide 86 : Livrable sur une page A4 répondant rigoureusement à 6 questions.
+Q67 : B | Slide 87 : L'agent doit impérativement hériter des permissions d'accès (ACL) existantes et ne jamais les contourner.
+Q68 : A | Slide 88 : Mistral (Large 2, Medium 3) = choix souverain européen pour secteur public et industries régulées (SecNumCloud, HDS).
+Q69 : A | Slide 88 : L'usage de modèles légers (« Small ») via un routeur dynamique divise la facture par 10 à 30 sans perte de qualité.
+Q70 : B | Slide 89 : Règle d'or 2026 : commencer par le RAG (simple réindexation) ; n'envisager le fine-tuning que pour un manque précis (style/format ou petit modèle).
+Q71 : A | Slide 90 : Le Model Context Protocol (MCP) est comparé au protocole LSP pour le code.
+Q72 : A | Slide 90 : Outils idempotents = pas de double transaction en cas de coupure/doublon ; Périmètre minimal = « un outil = une intention ».
+Q73 : B | Slide 91 : Cloud managé = choix par défaut pour 80 % des PME/scale-ups ; On-premise = cluster GPU à 50–150 k€ (vLLM / TGI).
+Q74 : A | Slide 91 : Prévoir dès le départ staging, secret manager, observability stack et un kill switch pour couper l'agent en 30 secondes.
+Q75 : B | Slide 92 : 50–500 tests pré-prod (Promptfoo, DeepEval, Ragas) ; 1–5 % trafic prod noté par LLM juge (Claude Opus 4.5 / GPT-5) ; dashboard Grafana/Metabase/Looker.
+Q76 : B | Slide 93 : Niveau 1 GPT4All -> Niveau 2 Mistral AI Console -> Niveau 3 Langflow/n8n -> Niveau 4 llama.cpp / C.
+Q77 : B | Slides 94–98 : Licence MIT, gratuit, multiplateforme, LocalDocs (1 base = 1 dossier), dépend de la RAM, n'est plus maintenu.
+Q78 : B | Slides 95 & 101 : Ne pas installer avec sudo sous Linux (erreur Qt), utiliser chmod u+x et ./gpt4all-installer-linux.Run ; alternatives : Jan.ai et LM Studio.
+Q79 : B | Slide 105 : /desactiver algoexpert et /activer algoexpert.
+Q80 : A | Slide 107 : temperature < 0.5 = mots les plus probables, proche de 1 = plus créatif ; max_tokens = limite réponse (1 token ≈ 4 caractères).
+Q81 : B | Slide 107 : Somme cumulative 0.5 + 0.3 = 0.8 < 0.9, donc le modèle continue jusqu'à atteindre 0.9 (conseillé de laisser à 1).
+Q82 : B | Slide 110 : n8n = puissance/flexibilité/contrôle total ; Sim.ai = rapide/intuitif/centré IA ; AgentKit (GPT) abandonné en 11/2026.
+Q83 : B | Slide 111 : Node.js LTS -> sudo npm install -g n8n -> n8n start -> http://localhost:5678.
+Q84 : A | Slide 114 : {{ $json.User_question }} peut renvoyer undefined ; bonne pratique : {{ $('Edit Fields').item.json.user_question }}.
+Q85 : B | Slide 119 : Activer la validation en deux étapes Google, créer un App Password et supprimer les espaces avant de le coller dans n8n.
+Q86 : A | Slides 116 & 120 : Email Read (Trigger) -> nœud IF -> Branche TRUE (@univ-lorraine.fr) / Branche FALSE (@gmail.com).
+Q87 : A | Slide 121 : Utiliser libcurl (réseau HTTP) et cJSON (manipulation JSON) pour démystifier le fonctionnement d'un agent en C.
+Q88 : B | Slide 121 : Définition textuelle du parsing (analyse syntaxique) donnée au 3e point de la diapositive.
+Q89 : B | Slide 123 : agent_api.c et agent_api.h (query_llm, MemoryBuffer / realloc), fichier principal agent_simple.c (et non main.c), CMakeLists.txt.
+Q90 : B | Slide 124 : Ollama local avec qwen2.5:1.5b et modification du prompt système via snprintf.
