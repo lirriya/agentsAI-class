@@ -517,19 +517,19 @@ export default function App() {
               <div className="quiz-top">
                 <div className="quiz-meta">
                   <span className="badge sand">{modeLabel}</span>
-                  <span className="badge lilac">Module {currentQ.module} ? {shortName(currentQ.module)}</span>
+                  <span className="badge lilac">Module {currentQ.module} · {shortName(currentQ.module)}</span>
                   {currentQ.isExtra && <span className="badge">Extra</span>}
-                  <span className="badge">{qType === 'multi' ? 'Choix multiple' : qType === 'tf' ? 'Vrai / Faux' : qType === 'fill' ? '? compl?ter' : 'QCM'}</span>
+                  <span className="badge">{qType === 'multi' ? 'Choix multiple' : qType === 'tf' ? 'Vrai / Faux' : qType === 'fill' ? 'À compléter' : 'QCM'}</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
                   {mode === 'exam' ? (
                     <div className={`timer ${timeLeft <= 60 ? 'danger' : timeLeft <= 180 ? 'warn' : ''}`}>
-                      <span className="timer-icon">?</span>
+                      <span className="timer-icon">◷</span>
                       <span>{formatTime(timeLeft)}</span>
                     </div>
                   ) : (
                     <div className="timer">
-                      <span className="timer-icon" style={{ color: 'var(--ink-muted)' }}>?</span>
+                      <span className="timer-icon" style={{ color: 'var(--ink-muted)' }}>◷</span>
                       <span style={{ color: 'var(--ink-soft)' }}>{formatTime(elapsedTotal)}</span>
                     </div>
                   )}
@@ -541,14 +541,14 @@ export default function App() {
                 <div className="progress-bar"><div className="progress-fill" style={{ width: `${progressPct}%` }} /></div>
                 <div className="progress-labels">
                   <span>Question {qi + 1} / {total}</span>
-                  <span>{correctCount} correcte{correctCount > 1 ? 's' : ''} ? {wrongCount} fausse{wrongCount > 1 ? 's' : ''}</span>
+                  <span>{correctCount} correcte{correctCount > 1 ? 's' : ''} · {wrongCount} fausse{wrongCount > 1 ? 's' : ''}</span>
                 </div>
               </div>
 
               <div className="question-area">
                 <div className="q-module">
                   <span className="q-num">Q{currentQ.num}</span>
-                  <span>?</span>
+                  <span>·</span>
                   <span>{shortName(currentQ.module)}</span>
                 </div>
                 <h2 className="q-text">
@@ -558,13 +558,13 @@ export default function App() {
 
                 {qType === 'fill' ? (
                   <div className="fill-block">
-                    <label className="fill-label" htmlFor="fill-answer">Ta r?ponse</label>
+                    <label className="fill-label" htmlFor="fill-answer">Ta réponse</label>
                     <div className="fill-row">
                       <input
                         id="fill-answer"
                         className={`text-input fill-input ${revealed ? (answers[currentQ.id]?.correct ? 'is-correct' : 'is-wrong') : ''}`}
                         type="text"
-                        placeholder="?cris le mot ou l'expression attendue..."
+                        placeholder="Écris le mot ou l'expression attendue..."
                         value={fillValue}
                         onChange={e => setFillValue(e.target.value)}
                         disabled={revealed}
@@ -578,7 +578,7 @@ export default function App() {
                     </div>
                     {revealed && !answers[currentQ.id]?.correct && (
                       <div className="fill-correct-answer">
-                        R?ponse attendue : <strong>{(currentQ.acceptedAnswers || [])[0]}</strong>
+                        Réponse attendue : <strong>{(currentQ.acceptedAnswers || [])[0]}</strong>
                       </div>
                     )}
                   </div>
@@ -604,7 +604,7 @@ export default function App() {
                           disabled={revealed}
                           onClick={() => qType === 'multi' ? toggleMulti(displayIdx) : commitSingle(displayIdx)}
                         >
-                          <span className="option-letter">{qType === 'multi' ? (isSelected ? '?' : '?') : letter(displayIdx)}</span>
+                          <span className="option-letter">{qType === 'multi' ? (isSelected ? '☑' : '☐') : letter(displayIdx)}</span>
                           <span className="option-text">{currentQ.options[origIdx]}</span>
                         </button>
                       )
@@ -614,7 +614,7 @@ export default function App() {
 
                 {qType === 'multi' && !revealed && (
                   <div className="multi-hint-row">
-                    <span className="field-hint" style={{ margin: 0 }}>Plusieurs r?ponses possibles. S?lectionne toutes les bonnes r?ponses puis valide.</span>
+                    <span className="field-hint" style={{ margin: 0 }}>Plusieurs réponses possibles. Sélectionne toutes les bonnes réponses puis valide.</span>
                     <button className="btn-primary" style={{ width: 'auto', marginTop: 0 }} disabled={!canValidateMulti} onClick={commitMulti}>
                       Valider mon choix
                     </button>
@@ -624,27 +624,27 @@ export default function App() {
                 {revealed && (
                   <div className={`feedback ${answers[currentQ.id]?.correct ? 'correct' : 'wrong'}`}>
                     <div className="feedback-head">
-                      <span className="feedback-icon">{answers[currentQ.id]?.correct ? '?' : '?'}</span>
-                      <span>{answers[currentQ.id]?.correct ? 'Bonne r?ponse !' : 'R?ponse incorrecte'}</span>
+                      <span className="feedback-icon">{answers[currentQ.id]?.correct ? '✓' : '✕'}</span>
+                      <span>{answers[currentQ.id]?.correct ? 'Bonne réponse !' : 'Réponse incorrecte'}</span>
                     </div>
                     <div className="feedback-body">
                       {!answers[currentQ.id]?.correct && qType !== 'fill' && (
                         <p style={{ marginBottom: 8 }}>
-                          <strong>Bonne r?ponse :</strong>{' '}
+                          <strong>Bonne réponse :</strong>{' '}
                           {qType === 'multi'
                             ? getCorrectIndices(currentQ).map(i => currentQ.options[i]).join(' | ')
                             : `${letter(currentOrder.findIndex(i => i === currentQ.correctIndex))}) ${currentQ.options[currentQ.correctIndex!]}`}
                         </p>
                       )}
                       <p><strong>Pourquoi :</strong> {currentQ.explanation}</p>
-                      {currentQ.takeaway && <p style={{ marginTop: 10 }}><strong>? retenir :</strong> {currentQ.takeaway}</p>}
-                      {currentQ.pitfall && <p style={{ marginTop: 8 }}><strong>Pi?ge fr?quent :</strong> {currentQ.pitfall}</p>}
+                      {currentQ.takeaway && <p style={{ marginTop: 10 }}><strong>À retenir :</strong> {currentQ.takeaway}</p>}
+                      {currentQ.pitfall && <p style={{ marginTop: 8 }}><strong>Piège fréquent :</strong> {currentQ.pitfall}</p>}
                     </div>
                     <div className="feedback-meta">
                       <span className="badge">Slide {currentQ.slideRef}</span>
                       <span className="badge">Module {currentQ.module}</span>
                       {currentQ.isExtra && <span className="badge lilac">Question extra</span>}
-                      <span className="badge">{qType === 'multi' ? 'Choix multiple' : qType === 'tf' ? 'Vrai / Faux' : qType === 'fill' ? '? compl?ter' : 'QCM'}</span>
+                      <span className="badge">{qType === 'multi' ? 'Choix multiple' : qType === 'tf' ? 'Vrai / Faux' : qType === 'fill' ? 'À compléter' : 'QCM'}</span>
                     </div>
                   </div>
                 )}
@@ -652,14 +652,14 @@ export default function App() {
                 <div className="question-actions">
                   <div className="question-actions-left">
                     <button className={`btn-ghost ${flaggedMap[currentQ.id] ? 'active' : ''}`} onClick={toggleFlag}>
-                      {flaggedMap[currentQ.id] ? '? Marqu?e' : '? Marquer'}
+                      {flaggedMap[currentQ.id] ? '★ Marquée' : '☆ Marquer'}
                     </button>
-                    {!revealed && qType !== 'multi' && qType !== 'fill' && <span style={{ fontSize: 12, color: 'var(--ink-muted)', alignSelf: 'center' }}>Choisis une r?ponse pour voir l'explication.</span>}
+                    {!revealed && qType !== 'multi' && qType !== 'fill' && <span style={{ fontSize: 12, color: 'var(--ink-muted)', alignSelf: 'center' }}>Choisis une réponse pour voir l'explication.</span>}
                   </div>
                   <div style={{ display: 'flex', gap: 10 }}>
                     {revealed && (
                       <button className="btn-primary" style={{ width: 'auto', marginTop: 0 }} onClick={goNext}>
-                        {qi < total - 1 ? 'Question suivante ?' : 'Voir les r?sultats ?'}
+                        {qi < total - 1 ? 'Question suivante →' : 'Voir les résultats →'}
                       </button>
                     )}
                   </div>
@@ -684,13 +684,13 @@ export default function App() {
                     <div className="pct-label">score</div>
                   </div>
                 </div>
-                <h2>{pct >= 85 ? 'Excellent travail.' : pct >= 70 ? 'Bon progr?s, continue.' : pct >= 50 ? 'Base en cours de construction.' : 'On reprend les bases, calmement.'}</h2>
+                <h2>{pct >= 85 ? 'Excellent travail.' : pct >= 70 ? 'Bon progrès, continue.' : pct >= 50 ? 'Base en cours de construction.' : 'On reprend les bases, calmement.'}</h2>
                 <p>
                   {pct >= 85
-                    ? "Tu es sur une tr?s bonne trajectoire. Fais encore une session en mode Examen pour consolider la vitesse."
+                    ? "Tu es sur une très bonne trajectoire. Fais encore une session en mode Examen pour consolider la vitesse."
                     : pct >= 70
-                      ? "Tu connais d?j? une bonne partie du cours. Cible les modules faibles et refais tes erreurs."
-                      : "Le plus important : comprendre pourquoi chaque r?ponse est juste. Utilise le mode ?tude sur les modules les plus faibles."}
+                      ? "Tu connais déjà une bonne partie du cours. Cible les modules faibles et refais tes erreurs."
+                      : "Le plus important : comprendre pourquoi chaque réponse est juste. Utilise le mode Étude sur les modules les plus faibles."}
                 </p>
               </div>
 
@@ -698,22 +698,22 @@ export default function App() {
                 <div className="stat-card">
                   <div className="stat-label">Score</div>
                   <div className={`stat-value ${pct >= 70 ? 'good' : pct < 50 ? 'bad' : ''}`}>{correctCount}/{total}</div>
-                  <div className="stat-sub">{pct}% de bonnes r?ponses</div>
+                  <div className="stat-sub">{pct}% de bonnes réponses</div>
                 </div>
                 <div className="stat-card">
                   <div className="stat-label">Correctes</div>
                   <div className="stat-value good">{correctCount}</div>
-                  <div className="stat-sub">r?ponses justes</div>
+                  <div className="stat-sub">réponses justes</div>
                 </div>
                 <div className="stat-card">
-                  <div className="stat-label">? retravailler</div>
+                  <div className="stat-label">À retravailler</div>
                   <div className="stat-value bad">{wrongCount + unanswered}</div>
-                  <div className="stat-sub">{wrongCount} fausses{unanswered > 0 ? ` + ${unanswered} non r?pondues` : ''}</div>
+                  <div className="stat-sub">{wrongCount} fausses{unanswered > 0 ? ` + ${unanswered} non répondues` : ''}</div>
                 </div>
                 <div className="stat-card">
                   <div className="stat-label">Temps moyen</div>
                   <div className="stat-value">{avgTime}s</div>
-                  <div className="stat-sub">par question r?pondue</div>
+                  <div className="stat-sub">par question répondue</div>
                 </div>
               </div>
 
@@ -721,7 +721,7 @@ export default function App() {
                 <div className="section-head">
                   <div>
                     <h3>Performance par module</h3>
-                    <p>Rep?re les zones ? consolider en priorit? (objectif : ? 80% par module).</p>
+                    <p>Repère les zones à consolider en priorité (objectif : ≥ 80% par module).</p>
                   </div>
                 </div>
                 <div className="module-bars">
@@ -743,12 +743,12 @@ export default function App() {
               <div className="section-block">
                 <div className="section-head">
                   <div>
-                    <h3>Questions les plus probl?matiques</h3>
-                    <p>Les questions rat?es dans cette session (? refaire en priorit?).</p>
+                    <h3>Questions les plus problématiques</h3>
+                    <p>Les questions ratées dans cette session (à refaire en priorité).</p>
                   </div>
                 </div>
                 {problematic.length === 0 ? (
-                  <p style={{ color: 'var(--ink-soft)', fontSize: 14, padding: '10px 0' }}>Aucune erreur sur cette session. Excellent signe ? refais un examen chronom?tr? pour confirmer.</p>
+                  <p style={{ color: 'var(--ink-soft)', fontSize: 14, padding: '10px 0' }}>Aucune erreur sur cette session. Excellent signe — refais un examen chronométré pour confirmer.</p>
                 ) : (
                   <div className="problem-list">
                     {problematic.map(({ q, histWrong, time }: any) => (
@@ -756,9 +756,9 @@ export default function App() {
                         <div className="problem-q">Q{q.num}</div>
                         <div className="problem-body">
                           <div className="problem-text">{q.question}</div>
-                          <div className="problem-meta">M{q.module} ? {shortName(q.module)} ? Slide {q.slideRef}{time ? ` ? ${time}s` : ''}{histWrong > 1 ? ` ? rat?e ${histWrong}x au total` : ''}</div>
+                          <div className="problem-meta">M{q.module} · {shortName(q.module)} · Slide {q.slideRef}{time ? ` · ${time}s` : ''}{histWrong > 1 ? ` · ratée ${histWrong}x au total` : ''}</div>
                         </div>
-                        <div className="problem-count">? revoir</div>
+                        <div className="problem-count">À revoir</div>
                       </div>
                     ))}
                   </div>
@@ -768,8 +768,8 @@ export default function App() {
               <div className="section-block">
                 <div className="section-head">
                   <div>
-                    <h3>Analyse & plan d'am?lioration</h3>
-                    <p>Des actions concr?tes pour gagner des points au prochain QCM.</p>
+                    <h3>Analyse & plan d'amélioration</h3>
+                    <p>Des actions concrètes pour gagner des points au prochain QCM.</p>
                   </div>
                 </div>
                 <div className="reco-grid">
@@ -786,8 +786,8 @@ export default function App() {
 
               <div className="results-actions">
                 <button className="btn-primary" onClick={() => startQuiz()}>Relancer une session</button>
-                <button className="btn-soft" onClick={() => startQuiz({ onlyWeak: true, onlyFlagged: false, mode: 'study', modules: MODULES.map(m => m.num), count: 'all', typeFilter: 'all' })}>R?viser mes erreurs</button>
-                <button className="btn-secondary" onClick={quitToHome}>Retour ? l'accueil</button>
+                <button className="btn-soft" onClick={() => startQuiz({ onlyWeak: true, onlyFlagged: false, mode: 'study', modules: MODULES.map(m => m.num), count: 'all', typeFilter: 'all' })}>Réviser mes erreurs</button>
+                <button className="btn-secondary" onClick={quitToHome}>Retour à l'accueil</button>
               </div>
             </div>
           )}
